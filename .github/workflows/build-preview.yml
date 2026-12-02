@@ -5,6 +5,8 @@ on:
     paths:
       - 'scripts/**'
       - 'data/**'
+      - 'tests/**'
+      - 'package.json'
       - '.github/workflows/build-preview.yml'
   workflow_dispatch:
 permissions:
@@ -21,6 +23,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: testing
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -36,4 +39,14 @@ jobs:
           git add manifest.json catalog/
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Update TMDB preview catalogs'
-          git push origin HEAD:testing
+          for attempt in 1 2 3; do
+            git fetch origin testing
+            if ! git diff --quiet HEAD^ origin/testing -- scripts/ data/ tests/ package.json .github/workflows/build-preview.yml; then
+              echo 'Build inputs changed; newer build must regenerate outputs.'
+              exit 1
+            fi
+            git rebase origin/testing
+            if git push origin HEAD:testing; then exit 0; fi
+            sleep 3
+          done
+          exit 1
