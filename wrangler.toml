@@ -1,0 +1,3 @@
+name = "tmdb-anime-catalog-preview"
+main = "worker/index.js"
+compatibility_date = "2026-12-02"
