@@ -4,11 +4,6 @@ test('season continuation',()=>assert.equal(seasonal({seasons:[{season_number:2,
 test('special excluded',()=>assert.equal(seasonal({seasons:[{season_number:0,air_date:'2026-10-01'}]},seasons(2026)[0]),false));
 test('airing date and exclusions',()=>{const x={id:1,status:'Returning Series',last_episode_to_air:{air_date:'2026-12-01'}};assert.equal(airing(x,'2026-12-02'),true);assert.equal(airing(x,'2026-12-02',[1]),false);assert.equal(airing(x,'2026-11-30'),false)});
 
-import {rankAiring} from '../scripts/build.mjs';
-const now=Date.parse('2026-12-02T12:00:00Z');
-const row=(id,popularity=1)=>({id,name:'Anime '+id,popularity,last_episode_to_air:{air_date:'2026-12-02',season_number:2,episode_number:13}});
-const mapping=(id,a)=>({anilist_id:a,themoviedb_id:{tv:id},season:{tmdb:2},episode_offset:{tmdb:12}});
-const event=(a,episode,time)=>({mediaId:a,episode,airingAt:Date.parse(time)/1000});
-test('exact schedule beats popularity',()=>{const r=rankAiring([row(1,999),row(2)],[mapping(1,10),mapping(2,20)],[event(10,1,'2026-12-02T09:00:00Z'),event(20,1,'2026-12-02T11:00:00Z')],now);assert.deepEqual(r.rows.map(x=>x.id),[2,1]);assert.equal(r.report[0].source,'anilist')});
-test('future episode and missing mapping are not promoted',()=>{const r=rankAiring([row(1),row(2),row(3)],[mapping(1,10),mapping(2,20)],[event(10,1,'2026-12-02T13:00:00Z'),event(20,1,'2026-12-02T11:00:00Z')],now);assert.equal(r.rows[0].id,2);assert.equal(r.report.find(x=>x.id===1).sortTime,null);assert.equal(r.report.find(x=>x.id===3).sortTime,null)});
-test('wrong season or episode cannot supply exact time',()=>{const m=mapping(1,10);m.season.tmdb=1;const r=rankAiring([row(1),row(2)],[m,mapping(2,20)],[event(10,1,'2026-12-02T09:00:00Z'),event(20,2,'2026-12-02T11:00:00Z')],now);assert.ok(r.report.every(x=>x.source!=='anilist'))});
+import {plan} from '../scripts/build-airing.mjs';
+test('AniList schedule independent of TMDB dates; dedup and exclusions',()=>{const a=[1,2,3,4,5].map(id=>({id}));const m=[[1,10],[2,10],[3,20],[4,30],[5,40],[5,41]].map(([anilist_id,tv])=>({anilist_id,themoviedb_id:{tv}}));const e=[{mediaId:1,episode:1,airingAt:50},{mediaId:2,episode:2,airingAt:90},{mediaId:3,episode:1,airingAt:110},{mediaId:4,episode:1,airingAt:99}];const p=plan(a,m,e,[30],100);assert.deepEqual(p.rows.map(x=>[x.id,x.airingAt]),[[10,90],[20,0]]);assert.equal(p.ambiguous.length,1)});
+test('cache preserves previous episode',()=>{const p=plan([{id:1}],[{anilist_id:1,themoviedb_id:{tv:10}}],[],[],100,{1:{episode:2,airingAt:80}});assert.equal(p.rows[0].airingAt,80)});
