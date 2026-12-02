@@ -141,26 +141,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:289728",
-      "type": "series",
-      "name": "Gekkan! Nanmono Anime",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ba0MKdAiNoSTdWdK4RArvOoTCeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dt45OGo8IyJBhRdjNXdrn0oCyzH.jpg",
-      "description": "A new short anime series based on the characters \"Nandemo Ikimono\" created by illustrator and character designer Yuri Yokomizo. The stories follow the lives of any and all things, from animals and plants to food and objects.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:337456",
-      "type": "series",
-      "name": "YU-SANCHi! from YU-HACHi",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hrtFhQtCZiwmFhpN6pze0B5vqwW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/48UTYa2IarFeN3u16XpLtSBiQSw.jpg",
-      "description": "From \"Big Bee\", a short, stocky, and mysterious creature, to \"Pisu-chan\", a silent fish hanging inside a convenience store, and an unreliable, clumsy raccoon dog - what kind of zany daily life will these quirky, endearing oddballs weave alongside humans? Step into a strangely addictive world with this new slice-of-life comedy short anime, guaranteed to make you chuckle and help you unwind.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:60761",
       "type": "series",
       "name": "Ace of the Diamond",
@@ -231,26 +211,6 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:306721",
-      "type": "series",
-      "name": "Star Detective Precure!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hvCZ64xKMJvFQDgW3RypLnzzS32.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bOgsRcvQcetWXtVnPgKtYYf9aSV.jpg",
-      "description": "On her 14th birthday, Anna Akechi meets a magical fairy and suddenly time-slips from 2027 to 1999! There, she befriends Mikuru, a spirited girl who dreams of becoming a detective. When mysterious thefts stir rumors of the Phantom Thieves, the two transform into Detective Precure, using courage, deduction, and friendship to solve cases and uncover the secret of Anna's journey through time.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:285797",
-      "type": "series",
-      "name": "Koupen-chan",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3nm8laFJMcJ4QsGfqWmJtuVStLr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cWELfrOJoS7E4X4vFeC2cP5bOmN.jpg",
-      "description": "Koupen-chan is an adorable baby emperor penguin who spreads positivity and cheer.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:333622",
       "type": "series",
       "name": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
@@ -258,16 +218,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/jPItUZ3PnbkGii2JS0QCeyNgLxt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
       "description": "In a world where magical Gifts determine your destiny, Lent’s rare ability lets him lend his magic points to others. He forms an adventuring party called the Skypiercers with his friends, helping them become powerful heroes, only to be later cast aside as dead weight. Furious, Lent awakens the true power of his Gift: Forced Collection, the power to repossess magic. His revenge starts now.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:286361",
-      "type": "series",
-      "name": "Magical Sisters LuluttoLilly",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/chPe9BygRFDHWHLr1GpIo1OMjzV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8z6AOYD2nofxafAZDhuzkQQFdnC.jpg",
-      "description": "Two distant sisters gain secret powers for a year, transforming into idols as they chase dreams, unaware they share the same hidden fate.",
       "releaseInfo": "2026"
     },
     {
@@ -279,26 +229,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/1Ik6i72QjVRNQ3N475uxiFxRrv9.jpg",
       "description": "The best hotels must meet certain standards, including the finest cuisine, ways to relax, and entertainment. Of course, they also need the best selection of weapons, reliable ways to falsify one's identity, and ways to dispose of evidence. In this hotel at the border of death stand two concierges, Ikuro Hoshi and Sara Haizaki. What kinds of requests will the assassins have for them next?",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:212385",
-      "type": "series",
-      "name": "Umayuru",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/pUpKGE68wUTQTS3sw0JvyQqHmmK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a6QmaqwvTgXjJrFSOio8GPuwxEF.jpg",
-      "description": "The Umamusume are up to their usual hijinks—in teeny-tiny chibi form! Each 3-minute short in this miniseries is packed with silly fun, where you can't help but cheer ALL the racers on!",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:227218",
-      "type": "series",
-      "name": "Odekake Kozame",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/64qo6XZ1wr8AOwpnaeIs0onjmbP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy8dtXYm7DO1eIehbyDpZ4r9bmh.jpg",
-      "description": "The story follows a little shark character, Kozame-chan's adventures in Yauo town, which smells \"nostalgic.\" From radio exercises to festival stalls to meeting with friends, Kozame-chan has a variety of heartwarming experiences in the town.",
-      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:335194",
@@ -359,54 +289,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/kn0Vt7Zft7cDIp5YKwLkoNWJbJy.jpg",
       "description": "By day, Mitsutaka Oji is the handsome, dependable boss everyone admires. By night, he dotes on his favorite mascot, Pugtaro, and indulges his secret obsession with all things cute! He's kept his double life hidden for years—but one unexpected encounter turns everything upside down and forces Oji to face his feelings head-on!",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:312123",
-      "type": "series",
-      "name": "Onegai AiPri",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jLmoLyNogj8EoZoX263391UYHS.jpg",
-      "description": "Konomi Inori, who had just moved to Onegai Town, is a first-year middle school student who absolutely loves singing and dancing to AiPri! While praying to the goddess statue in the plaza, she happens to run into the popular AiPri idol Aoi Yumemiya and the stuffed animal plushie Fortu.\n\nAoi is searching for an AiPri who can grant Fouchuu's wishes. By that, opening the special Mirror Pact given by Aoi... Inori, makes her her long-awaited AiPri debut!\n\nAlthough Aoi and Fortu felt destiny in their encounter with Inori... What kind of encounters await them in AiPri from now on?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337290",
-      "type": "series",
-      "name": "Tanuki and Kitsune",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/a2oeAbJ1njIbh2YBTpnjQFP35wG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2SRjaHJd4eW6aJ1rwUgGuXytps2.jpg",
-      "description": "",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:315682",
-      "type": "series",
-      "name": "Pop Pap Polters",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/eC3pwrZkMKPALvYpf9ALIQEFxLz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cX0Aj9cpdhexxWBXO4GzuXIq5Vi.jpg",
-      "description": "The remote control seems to have been moved. The sweets have disappeared without a trace... In fact, it may be the work of a mischievous ghost...\n\nThis lives within the walls of a certain house. Three little ghost brothers, Pop Pap Polters. A slightly strange story that will make you chuckle.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337299",
-      "type": "series",
-      "name": "Yuruyuru Zukan",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/46yezKNjJ1WPKhImfCqkyS2qTS2.jpg",
-      "description": "Gakken's hugely popular illustrated encyclopedia series, which everyone can enjoy with its laid-back four-panel comics, is finally being adapted into a TV anime!\n\nDiscover surprising aspects and fun facts about living creatures—full of secrets that will make you say, \"Wow!\"\n\nEnjoy this new kind of anime that makes even scary things fun and easy to watch, with its cute art style.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:324301",
-      "type": "series",
-      "name": "クレヨンしんちゃん",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/qTW3lU85NG83hXWtAdC3qwOgeDO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ecYulqPoYRFyttKyxaTpSEqDUbo.jpg",
-      "description": "",
-      "releaseInfo": "1992"
     },
     {
       "id": "tmdb:105009",
@@ -479,16 +361,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:299144",
-      "type": "series",
-      "name": "Rilakkuma",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/yZHlb3AQl0tkJ2m0W6hSzRLxyV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lHIfDwuhQcLVI8bncg2gXATgINz.jpg",
-      "description": "No matter what your day brings, Rilakkuma—always by your side—is stepping out of the everyday and into a laid-back, expansive world of animation. A moment that makes your heart feel light and carefree. Wherever you are, whatever you’re doing, keep Rilakkuma close by. An exciting new story is about to unfold.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:301139",
       "type": "series",
       "name": "#I'm Looking for a Zombie",
@@ -496,16 +368,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/c26lzZbNEJTX5zxhlLSYEZerS3V.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yeRnq9N1HkZHXRxeyUec5lTLpfp.jpg",
       "description": "It may be a ruined city ravaged by zombies, but to Aki and her friends, it's amazing! Having grown up only hearing stories of the old world and the mysterious outbreak that wiped out humanity, she sets off with her childhood friends in search of her missing father. Things quickly become a fight for survival outside the safety of their small village, yet they've never felt more alive.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:308977",
-      "type": "series",
-      "name": "KERORO☆",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/eeifwBNM0Uf7b86KrJ22y0aQLI0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qPJ7HP6w73k3FzsYsvnKHMfil8M.jpg",
-      "description": "Sergeant Keroro lands on Earth with one mission: conquer it! But after he's captured by middle schooler Fuyuki and his older sister, Natsumi, he's stuck living with the Hinata family instead. As Keroro plots world domination and befriends Fuyuki, his grand invasion takes an unexpected turn, launching him into a hilarious new life and adventure on Earth!",
       "releaseInfo": "2026"
     },
     {
@@ -526,26 +388,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/pDVlDfr5RxSltpU2RMKV1ugAQRk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9SR35fCLp6VmuPPxRjfPQLucyU5.jpg",
       "description": "Not all urban legends are myths. Some are real, and they’re coming to life. Fushigi roams Japan in a red hood, sealing them inside his magical notebook, with Jimmy, his human-faced dog, by his side. Each phenomenon brings him one step closer to capturing Himitsu, the girl responsible for manifesting the supernatural beings.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:299962",
-      "type": "series",
-      "name": "Little Mouse's Red Vest",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jci1UzaAZeT38UpakXIGvE9lGlC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d6sITUCgpGm6TOZvqZvldAcBxJd.jpg",
-      "description": "",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:327228",
-      "type": "series",
-      "name": "Babies of Bread",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/gBNB83kkOlpoxy1gxUdUE9lpuny.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i8bvB0SFpWOJv1jYZnFrLDxfMVe.jpg",
-      "description": "A bakery in the middle of the night, when everyone is asleep, bread doughs, commonly known as \"baby bread,\" are quietly resting in the refrigerator.\n\nActually, they'd secretly get up, gather together, chat, clean, and even argue. Alternatively, they bask in the sun on the roof during the day. Because it's still \"dough\" before it's baked, it can change and has endless possibilities.\n\nThis is an everyday adventure story about ignorant, timid, and sometimes brave baby bread.",
       "releaseInfo": "2026"
     },
     {
@@ -639,16 +481,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:219816",
-      "type": "series",
-      "name": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hKlys6GllFBL2Wdo1TKD9P40pfP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n6uozB4OnJ571yjsgPFcDqqF3nL.jpg",
-      "description": "The slapstick comedy manga follows humanity's last Master Ritsuka Fujimaru. Fujimaru played a large part in restoring humanity, but his flaw is said to be his meekness.",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:284580",
       "type": "series",
       "name": "A Certain Dark Item",
@@ -687,16 +519,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/3Yl6mfqbyRPRKCHBmWoqANKrxPw.jpg",
       "description": "Lua is a saintess candidate who possesses the power of healing. But her ability had one flaw: she could only heal others by transferring their wounds onto herself. Because of this, others bullied her, calling her the \"Fallen Saintess.\" But it didn't bother Lua because her best friend Arianne always stood up for her.\n\nOne day, Lua's crush, Commander Garrett, was on the brink of death from a beast attack. Lua healed him, which left her on the verge of death. When she woke up, she learned that all the credit was given to Arianne, and she finally saw her best friend's true color. Devastated, Lua is lost and helpless when the second prince appears in front of her with a tempting offer. What would happen to Lua as she begins her new life as a villainess?",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:309202",
-      "type": "series",
-      "name": "PANDOROBO",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1vhGbttw7Pf4QYwd4GngBiMsjGu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tZy81uEJH83fqqj9Q8glYXePdRq.jpg",
-      "description": "The picture books center on a piece of bread that also steals bread from bakeries in the city.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:326247",
@@ -769,36 +591,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:287971",
-      "type": "series",
-      "name": "PetitCure ~Precure Fairies~",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/gFOHk8WTmEMvVh2QGL9CuhgGuAn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2FMxYPOOLcpjmKB7uVTn9Y5K0K9.jpg",
-      "description": "Get all Cure and Relaxed with PetitCure, Precure's first series featuring \"Little Friends.\"",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:339014",
-      "type": "series",
-      "name": "Girls und Panzer - Operation: More Love Love!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/8OqPFD6zktmAqagok3BuCHNojv6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xDS1bQ1JJKTcbYgVeFNYutgWaSw.jpg",
-      "description": "Girls und Panzer - Operation: More Love Love!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:221725",
-      "type": "series",
-      "name": "Chibi Godzilla Raids Again",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rERVVCfVOy93YhLOsMQcBZ3gyA6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hOhHzMu6R1sVs80gLfaMSJ8jGgg.jpg",
-      "description": "Welcome back, Chibi Godzilla! Everyone’s favorite little monster has made its return with the new anime series Chibi Godzilla Raids Again!",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:117061",
       "type": "series",
       "name": "The Detective Is Already Dead",
@@ -839,16 +631,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:308934",
-      "type": "series",
-      "name": "mofusand the animation",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/fhPSt1SEVqrtoD4vk5bM8YAyNNd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yr4tIZq3dkwpYZcTW1qjY4P2kv8.jpg",
-      "description": "Shark Meow is an orange tabby kitty who wears a shark suit. A little clumsy and always taking things at their own cozy pace, but every day with their best kitty friends—and the rescued baby kitty, Little Meow—is filled with unexpected little mishaps and sweet adventures.  A sunny warm spot in the park, the sparkle of the sea, steam rising from freshly roasted sweet potatoes, the fluttery feeling of the first snowfall… These small everyday moments fill their world with warmth and delight.  You can’t help but smile and think, “So true!” A soft and snuggly kitty anime that brings joy to everyday moments.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:303272",
       "type": "series",
       "name": "Magic Knight Rayearth",
@@ -876,36 +658,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fvzlpOEJS2eIPtcIwQi4oYcBwdh.jpg",
       "description": "“Find Senki,” those were the final words of Kairi’s grandfather and now his mission. DARK MACHINE, a new and captivating eSport game, transformed Japan’s economy. The most powerful player controls it with the title Senki. Now, on the seventh Senki, Kairi plays to finally meet them and ultimately take claim. Will he be able to hold his own, though?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:326697",
-      "type": "series",
-      "name": "Chikyuu Daisuki! Kikkun",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5DeX1qTH98C52Tmlxc0QxFVPwyp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uTKlQPzUP4DK0fFuFJcB2UUkN81.jpg",
-      "description": "The anime centers on Kikkun, an extraterrestrial life form who came from a distant planet to invade Earth. But the invasion team members assigned in Japan finds the country comfortable, and now wants to protect Japan and Earth, forgetting their original motive.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:309774",
-      "type": "series",
-      "name": "GelPiyo",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/8myEBNdQ915VnEbRo3sOa4IjIIY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6rhjUZj0PxUwHB1ymb583A1ai9Q.jpg",
-      "description": "Gelpiyo and and his friends contain the \"Alpha Gel\" quality that allow them to bounce back after any setback. They are sent out by Alpha Industry to the mysterious Geltown to further the company's plot of world domination. There, they plan to raise trouble, even though they constantly get involved in events in the town.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:339181",
-      "type": "series",
-      "name": "Mazenchu",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/8pFPVfTzTKONHVQmyDisDAItBVe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/21B81rqTg0Z0pHTswsI5BX34fPy.jpg",
-      "description": "Mazenchu is set in a school where all kinds of food can live out their youth and form friendships, rivalries, and bittersweet romances.",
       "releaseInfo": "2026"
     },
     {
@@ -937,46 +689,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/1uuWlEEAZHnPX1VnwqJc7pfo2YM.jpg",
       "description": "Third-year middle school student Yu-yu Kondo lives in Kanazawa city of the country of Kaga. Being unable to reject requests, Yu-yu often gets caught up in his sister's hobbies. When Yu-yu could no longer bear it and ran away from home, he was saved by Megumi Okura. Megumi invites Yu-yu to the Night Amusement Park \"Wonder Hill\" where her friends gather. The amusement park is where many youths of the Vanguard-centric group \"Team Blackout\" gather. And this is how Yu-yu encounters Vanguard and was drawn in by the appeal of Vanguard and the world and friends he had never seen before.",
       "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:320594",
-      "type": "series",
-      "name": "名侦探柯南（中配）",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xEMs8q1GgOiwigsNPsfESr9FCzh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fnltkd97ZcZbEmcFaAtNmrOvmn3.jpg",
-      "description": "",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "tmdb:334103",
-      "type": "series",
-      "name": "Ghost Meets Gal!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lmckivRH2w5KDzCaX3jc9EWAFPj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tRKExfBgUi4LzZ4z1bZ0W7RRg6w.jpg",
-      "description": "Cardfight!! Vanguard spin-off centered on two girls aiming to become idols.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:318963",
-      "type": "series",
-      "name": "Loveez",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/e0zHS6ge3ZdgNCA09WsxY8ZfsHZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/el6C1BSaWgBtO7rvEAu2p7sKFRK.jpg",
-      "description": "Lonely Sumoppi and tsundere Pyonchi. This short animation, which gently depicts the slightly bittersweet and hilarious, loving daily lives of these two, has become hugely popular, especially on social media!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:289422",
-      "type": "series",
-      "name": "Yu-Gi-Oh! CARD GAME THE CHRONICLES",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/13u5x10nDI1ls8kU8C1yztDB0Ow.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cR6dVPZfA1ZC7iceXtguhGT6Lzq.jpg",
-      "description": "The stories that lie within the cards come to life...",
-      "releaseInfo": "2025"
     }
   ]
 }
