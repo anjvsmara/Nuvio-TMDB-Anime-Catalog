@@ -1,0 +1,781 @@
+{
+  "metas": [
+    {
+      "id": "tmdb:60761",
+      "type": "series",
+      "name": "Ace of the Diamond",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wh9dA4w0iUMVpY7htFSiLDhLTYJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
+      "description": "Scouted for his potential, brash left-handed pitcher Eijun Sawamura joins baseball powerhouse Seido High to become the undisputed ace of the team.",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tmdb:72517",
+      "type": "series",
+      "name": "Classroom of the Elite",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ejzwSIch2VEoQL5pyUWfEJ8vh8R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d3yNn379emGP8xztqeOsB9oLNG2.jpg",
+      "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system.",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tmdb:91801",
+      "type": "series",
+      "name": "Welcome to Demon School! Iruma-kun",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/msqjiRwQiaGQpPdnG0Y4OYjDqL9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d8bAI2EDM7L2q94wDZfjb82KRoh.jpg",
+      "description": "Fourteen-year-old Iruma Suzuki has just been abandoned and sold to a demon by his irresponsible parents! Surprisingly, the next thing he knows he's living with the demon who has adopted him as his new grandson and has been transferred into a school in the Netherworld where his new demon grandfather works as the principal. Thus begins the cowardly Iruma-kun's extraordinary school life among the otherworldly as he faces his true self, takes on challenges, and rises to become someone great.",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:82684",
+      "type": "series",
+      "name": "That Time I Got Reincarnated as a Slime",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/pzujcdPAoH361NObVrtbA7zACE7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg",
+      "description": "Corporate worker Mikami Satoru is stabbed by a random killer, and is reborn to an alternate world. But he turns out to be reborn a slime! Thrown into this new world with the name Rimuru, he begins his quest to create a world that’s welcoming to all races.",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tmdb:216467",
+      "type": "series",
+      "name": "Mission: Yozakura Family",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dTtXbR0DenriganfBidZxFLk4Xx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+      "description": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:91768",
+      "type": "series",
+      "name": "Ascendance of a Bookworm",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/aVGueAM88cc4sX6PeMvuAPObDc4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2ta3O7D1Nh42nTZof9qxJCVAvwk.jpg",
+      "description": "When a sickly young girl suddenly becomes obsessed with inventing new things, her family and friends are all puzzled. \"What has gotten into Myne?\" they wondered, never dreaming that the answer is not a \"What\" but a \"Who\": Urano Motosu, a book-loving apprentice librarian who died in an earthquake in Tokyo who somehow found herself in Myne's body! And since Myne's world is still in a medieval stage, where books can only be owned by the elite, the new Myne intends to do everything she can to bring her beloved books to the masses in the time she has left.",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:283428",
+      "type": "series",
+      "name": "The Ramparts of Ice",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/x7o4iZDnwCZphxkWzFyW3RujLMO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:273467",
+      "type": "series",
+      "name": "The Warrior Princess and the Barbaric King",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xVRpdsYlQR6hsapwFbwxVnFXDBH.jpg",
+      "description": "Serafina, the West’s fiercest knight, expected torture when captured by barbarians. Instead, she got a marriage proposal! Marrying her sworn enemy is a hard no! But after seeing her wedding captor’s culture and very pretty face, she may be tempted to swap her sword for a wedding veil. Get ready for the ultimate enemies-to-maybe-lovers arc.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:94404",
+      "type": "series",
+      "name": "Dorohedoro",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zSMmRTopPIRr6913KX8pyiV6zsK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sASxGVO6wioRG6jNM2LHOjBAgWu.jpg",
+      "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat.",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:154743",
+      "type": "series",
+      "name": "The Angel Next Door Spoils Me Rotten",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/twCEEzmZZkgQIPXzw0JF350GO0P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xT61K3zhGTix0O3H5BEcDLGDkk9.jpg",
+      "description": "Amane lives alone in an apartment, and the most beautiful girl in school, Mahiru, lives just next door. They've almost never spoken—until the day he sees her in distress on a rainy day and lends her his umbrella. To return the favour, she offers him help around the house, and a relationship slowly begins to blossom as the distance between them closes…",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:245842",
+      "type": "series",
+      "name": "Wistoria: Wand and Sword",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5n0IZQA9MiXn5JBKZibtNhhFSAZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n4VljCX22hbw3RwfxaY8FX8eLzN.jpg",
+      "description": "In a world where magic reigns, Will Serfort can’t cast a spell. Though hardworking, Will’s classmates think less of him for it. However, he has a secret strength: his sword. Can Will defy expectations with muscle over magic and blade over wand? Find out in this epic sword-and-sorcery adventure!",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:213326",
+      "type": "series",
+      "name": "The Most Heretical Last Boss Queen: From Villainess to Savior",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wF5WI4cAPmqfjVFPhW3WeFjdMbF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mhlT8wIYlsjKK5tRASsALxePkLG.jpg",
+      "description": "Pride Royal Ivy is only eight years old when she realizes that she's been reincarnated, destined to become the future wicked queen and final boss of an otome game. She's got it all in this new life: razor-sharp wit, boss-tier powers, and influence over the kingdom as crown princess. Determined to sow despair and destruction across the land, she... Wait, what kind of a rotten future is that?! Princess Pride decides to drop the maniacal villainess plan and protect the male love interests instead, cheating her way to saving everyone she can! Will this final boss end up earning the adoration of her kingdom?",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:297438",
+      "type": "series",
+      "name": "Akane-banashi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wqpVouqT0vX8CQ0hO3DUdDQbZcP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tD1pMgt3DNGoJn2M0QaDyaN3FfJ.jpg",
+      "description": "As a child, Akane witnesses a shocking event during her father's career-defining show. Now in high school, she vows to reach the art's highest rank.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:274671",
+      "type": "series",
+      "name": "The Beginning After the End",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/u0QWnKUhxcxecQSclMBNnO5MXh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/epPoqwhas9lhZasJ9yVYJod2GQa.jpg",
+      "description": "After a mysterious death, King Grey is reborn as Arthur Leywin on the magical continent of Dicathen. Although he enters his second life as a baby, his previous wisdom remains. He begins to master magic and forge his own path as the years go by, seeking to correct the mistakes of his past life.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:260463",
+      "type": "series",
+      "name": "Daemons of the Shadow Realm",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vIE1llfr1lcmzlsV4xn8vhgtlQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qc30hdrxHQgN5wiopU4bkRZow5L.jpg",
+      "description": "Yuru, a young hunter, lives in a small village deep in the mountains, hunting wild game and leading a humble life with Asa, his younger twin sister. Their peaceful lives are torn apart when a dragon’s roar echoes across the sky. What secrets lurk within their village? What fate awaits them?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:196950",
+      "type": "series",
+      "name": "Witch Hat Atelier",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/78m1Tv3suHmUryTI9VNPwKLKjHZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5NmmaK9dt38UXOwzPC2t9yR3HTv.jpg",
+      "description": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:196285",
+      "type": "series",
+      "name": "Farming Life in Another World",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/n8rforZjHAB9uxqbwy7g6EdertA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6XJ0XJbL14YkThOe1iU5TJKU5l3.jpg",
+      "description": "After Hiraku dies of a serious illness, God brings him back to life, gives his health and youth back, and sends him to a fantasy world of his choice. In order to enjoy his second shot, God bestows upon him the almighty farming tool! Watch as Hiraku digs, chops, and ploughs in another world in this laidback farming fantasy!",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:80867",
+      "type": "series",
+      "name": "I Want You to Make a Disgusted Face and Show Me Your Underwear",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ljmg6AiM56PlV9aGLtIqfGOamUA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2rU19tjs3h2b9a3ShQ6KFp4cuck.jpg",
+      "description": "A project where a number of women in different costumes show their panties while they make a disgusted face.",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tmdb:300126",
+      "type": "series",
+      "name": "LIAR GAME",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/w8yyntTxZlDlZ2TR8kb4C92pmcO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Ag6VnSAb1g02YWHYxYFKRUiBtnc.jpg",
+      "description": "When Nao Kanzaki receives a strange letter and a suitcase containing 100 million yen, she learns that she has been selected to participate in the LIAR GAME. In this high-stakes psychological battle, lies, deception, and betrayal reign supreme. Naïve and honest, Nao turns to Shinichi Akiyama, a brilliant former con artist, to survive the twisted game. In a game built on lies, can honesty prevail?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:290019",
+      "type": "series",
+      "name": "I Made Friends with the Second Prettiest Girl in My Class",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/giE27J6RyPMob0fUFxrCQuCs8k1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sLLcDWhWCTWPn6hJgLcVtk9dhr.jpg",
+      "description": "Maki Maehara, the class outcast, finally makes his first friend: Umi Asanagi, the second-prettiest girl in class and the center of everyone’s attention. He’s convinced she’s out of his league, but as their unlikely friendship grows, Maki starts to wonder…could there be more than just friendship between them?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:286361",
+      "type": "series",
+      "name": "Magical Sisters LuluttoLilly",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/chPe9BygRFDHWHLr1GpIo1OMjzV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8z6AOYD2nofxafAZDhuzkQQFdnC.jpg",
+      "description": "Two distant sisters gain secret powers for a year, transforming into idols as they chase dreams, unaware they share the same hidden fate.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:301944",
+      "type": "series",
+      "name": "Marriage Toxin",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2b1akkaoutSo3xbykjAKnEb92Rs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/edyP3Y3j5M1aponwAtDEUtTlPIA.jpg",
+      "description": "For centuries, the deadly arts have been perfected by Masters, and Five Great Families hold the greatest power and influence. Hikaru Gero, an heir to the Gero family, lives in the underworld as an elite assassin. When his sister is pressured to produce an heir, Hikaru asks Mei Kinosaki, a brilliant marriage swindler, to find him a bride. The most challenging mission of his life begins!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:295999",
+      "type": "series",
+      "name": "MAO",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kdti4Dm7XPV0Os2Jjzd188AWTQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c72O2edMsD5QrbEGijBURiZIxk8.jpg",
+      "description": "Eight years ago, Nanoka Kiba was saved from the wreckage of a fatal accident at Gogyō Town Shopping Center. Drawn to the abandoned passage of storefronts on her walk home from school in present day, she becomes inexplicably transported to Japan's Taishō period where she meets the mysterious Mao, a fellow traveler whose arrival at a ghost-inhabited village is simultaneous with hers. Together, they investigate the bizarre events that begin to occur around them, and Nanoka soon pieces together her broken memories of the accident and how she and Mao may have something more sinister in common.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:288590",
+      "type": "series",
+      "name": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xlpYhXiyX52t6Dtg1fFN0CqLbK4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/esmoeVNjHb4SAXRQJpkSoPX4nFB.jpg",
+      "description": "Bertia is reincarnated into her favorite otome game—not as the heroine, but as the villainess engaged to the perfect Crown Prince Cecil! Fully aware that her role is to sabotage his future romance, she’s determined to bloom as a wicked flower and wither away according to the story. But no matter how hard she tries to scheme, her “evil” plans only make her more endearing!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312474",
+      "type": "series",
+      "name": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/sM7zYE6xOmaNwC28LR7cEneAtuN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/seKQ4siIyJZAt3Xubijt5iXfjvA.jpg",
+      "description": "A revolution sparked by nuclear war, natural disaster, and misrule leads to the collapse of Japanese society. The country splits into three nations vying for hegemony, and the Sangoku era begins. Aoteru Misumi, a former agricultural officer, vows to reunify Japan. He rises through the ranks with only his knowledge and eloquence. Witness the legend of the man later hailed as a genius strategist.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:274622",
+      "type": "series",
+      "name": "Go for It, Nakamura-kun!!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yh3OEp0PSrns1QN0jDMfiIC4TBm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wpsLsjCcIf3QexYO6pCaLm9PI0Z.jpg",
+      "description": "Nakamura falls for his classmate Hirose instantly, but they've never spoken. Can his bumbling attempts to say hello lead to a real connection?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:297557",
+      "type": "series",
+      "name": "The Classroom of a Black Cat and a Witch",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/e850NPQg3a4ZJDWE2EmxmjGa6Ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tR8AoRgTCLS0y0iI1Eou8vZylfq.jpg",
+      "description": "Spica Virgo dreams of joining a magical academy, but there’s one problem: She can’t use magic! With no mentor or connections, her chances seem slim—until a mysterious talking black cat appears. A powerful mage cursed into feline form, he agrees to teach her in exchange for help breaking the spell. As their secret pact begins, Spica steps into a world of magic, mystery, and unexpected surprises.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:306121",
+      "type": "series",
+      "name": "The Drops of God",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/e0HIphKTbM0YjWCASdCsjYtESHG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dWhXUMlQuSoASikDLbUfKyPtGeB.jpg",
+      "description": "When world-renowned wine critic Toyotaka Kanzaki passes away, he leaves behind an enviable collection. The will promises his estate to whoever correctly guesses the brand and year of the 12 greatest wines he selected, and the legendary wine that stands atop them all, \"Drops of God.\" The challengers are Toyotaka's son, Shizuku Kanzaki, and a young critic, Issei Tomine, who was adopted by Toyotaka.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:284568",
+      "type": "series",
+      "name": "Even a Replica Can Fall in Love",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9mL33JeCwLMg1tHJHV8Be2cxADL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hsQqoqeZOofjBlrCah67sIkJi2y.jpg",
+      "description": "Nao is a replica created to be Sunao Aikawa’s perfect double, stepping in whenever Sunao skips school. She studies, plays sports, and lives each day for the original—until one day, Nao falls in love. Suddenly, her quiet, borrowed life blooms with secret dates and shy promises. But the more she cherishes them, the more she must hide from Sunao, who’s starting to notice the changes in her replica.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:296870",
+      "type": "series",
+      "name": "Kusunoki's Garden of Gods",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fZgfrsmBPFkZLmhVilfFjPDSsF6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cXPaWWolacjHHKYvLlpOQ0j8o0X.jpg",
+      "description": "Minato Kusunoki is assigned to manage his family’s haunted, abandoned countryside estate. However, thanks to his overwhelming spiritual power, Minato accidentally purifies the entire place, turning the once-cursed property into a peaceful haven for wandering gods and deities! As Minato settles in, he finds himself surrounded by quirky divine neighbors and the lively chaos of life among the gods.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:285818",
+      "type": "series",
+      "name": "Mistress Kanan Is Devilishly Easy",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dtHxVfPw44U1FqODiIu3LTC2x0x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mCJWUo6Np2y5daruzt7fhh5TiIA.jpg",
+      "description": "Kanan the “Gourmet Devil” has descended upon the human world with one goal: to gorge herself on youthful souls. Her first target is high schooler Youji Kyougi—except her plan backfires horribly! Instead of her meal, he’s now her…boyfriend?! Even though she’s lived for thousands of years, Kanan has never known love! Can a devil survive the dangers of dates, hand-holding, and her very first romance?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:299144",
+      "type": "series",
+      "name": "Rilakkuma",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yZHlb3AQl0tkJ2m0W6hSzRLxyV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lHIfDwuhQcLVI8bncg2gXATgINz.jpg",
+      "description": "No matter what your day brings, Rilakkuma—always by your side—is stepping out of the everyday and into a laid-back, expansive world of animation. A moment that makes your heart feel light and carefree. Wherever you are, whatever you’re doing, keep Rilakkuma close by. An exciting new story is about to unfold.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:295357",
+      "type": "series",
+      "name": "Fist of the North Star: HOKUTO NO KEN",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fVJfKk7MkRlw90FWeLdduOeTxcp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mVH9xKyA0ETdejTrCLKQI0mGJay.jpg",
+      "description": "In the year 199X, the world was engulfed in nuclear fire!! Yet...humanity somehow survived!! A lone man with seven scars on his chest emerges. His name is Kenshiro, heir to Hokuto Shinken. In a world where only the strong survive, Kenshiro forges a path with his iron fists!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:283905",
+      "type": "series",
+      "name": "Botan Kamiina Fully Blossoms When Drunk",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bYwXdvv8o2csyVXDRmSgeWIij0f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/krbKWrBEOjPdUmp1CGRgRVnLsrs.jpg",
+      "description": "New university life, new dormmates…and a whole new world of drinks! Botan Kamiina takes her first sip of alcohol after spotting the quiet dorm leader, Ibuki Tonami, enjoying a highball alone. From shochu to whisky, Botan shares the joy of drinking with friends, while Ibuki slowly learns that some pleasures are better when shared.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:293697",
+      "type": "series",
+      "name": "I Want to End This Love Game",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fUl0cRLINKHxZlwABmoWQkoEs0r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rep8uV9N7jSYpxpxH7glSP6qOmp.jpg",
+      "description": "Childhood friends Yukiya and Miku share everything…except their feelings. Ever since sixth grade, they've played a \"love game\": they take turns saying \"I love you\" and whoever gets flustered first loses. Now in high school, their hearts are closer than ever—but will they finally find the courage to confess?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:303870",
+      "type": "series",
+      "name": "Kirio Fan Club",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jVTHFZnK5ApZqrLLabWjKnI6Jza.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5XnCFHGrBCDsZCH4Aihr4PsNXBe.jpg",
+      "description": "What would you do if your crush had ear-splitting farts? For Aimi and Nami, the answer is to cry tears of joy for being able to pinpoint at a distance the object of their affections, Kirio, from a single toot. These are the kinds of deep, philosophical questions the two friends/rivals in romance pose to each other to prove their love for this boy who hardly seems to know they exist. That won't stop them from conducting nightly rituals to entice him into their dreams, though, or listing out what exactly they like about him, down to the very last organ. But when push comes to shove, will they choose their hilarious friendship over a shot at love?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:305567",
+      "type": "series",
+      "name": "Eren the Southpaw",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/AkhxnKGDcNKikr1xDP4mi1wpfEr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lfbfiNYyiM27U6BwT94taynXXH.jpg",
+      "description": "As high school reaches its midpoint, Koichi Asakura—who dreams of studying design at art school—has his plans shaken by explosive graffiti on a museum wall. The artist is Eren Yamagishi, a left-handed girl who buried her talent after a past incident. Drawn together by art, Koichi pursues design as Eren returns to painting, but fear, ambition, and old scars threaten their paths.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:283888",
+      "type": "series",
+      "name": "Kujima: Why Sing, When You Can Warble?",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/am0zWCJlM322efltkGmPbGMtwHF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xXuog5n4JCsPvkfnsLOSgjBvXnE.jpg",
+      "description": "In the fall of his first year of middle school, Arata Kouda meets Kujima, a strange, talkative creature that’s neither bird nor human. What begins as a small act of kindness turns into an unexpected stay at the Kouda household. Meant to be only until spring, Kujima’s clumsy warmth, soft cries, and gentle mystery quietly become part of the family’s days, weaving tender, fleeting bonds.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:300131",
+      "type": "series",
+      "name": "KILL BLUE",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/lqly2Kha1aFu2lJ3e82ZxllEjBj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jOxZVOYxghHw6ofH1QFG6ZQUt2V.jpg",
+      "description": "Legendary hitman Juzo Ogami has never failed an assignment. But after a mission, he’s stung by a mysterious wasp and wakes up in the body of a 13-year-old boy! And to make things even weirder, he receives a bizarre new order: infiltrate a middle school. Now the once-feared assassin must balance the chaos of school life with his deadly work, all while searching for a way to regain his adult body!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:296232",
+      "type": "series",
+      "name": "SNOWBALL EARTH",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/cF09k4csKKjzr9C1Qw1S2WlK8YJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5Jhaxj3sBDGB5oLj9snBz2bdqBG.jpg",
+      "description": "Ten years after saving Earth with his robot friend Yukio, Tetsuo returns to a planet of endless ice and snow.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312522",
+      "type": "series",
+      "name": "My Ribdiculous Reincarnation",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/cMWbu2oD199St13sQEIxBMGzPHV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zheGPQDo6pOM4Dg1sE6GB246Usp.jpg",
+      "description": "A man stuck in endless reincarnation avoids long waits for heroic roles by rebirthing into absurd forms—from a hermit crab to a vegetable and even an explosive.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:303796",
+      "type": "series",
+      "name": "GHOST CONCERT : missing Songs",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/sHOwV97JOd8zCyCIOTiadPPXAfY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/heV7FqcSbz9zWerL0Uj8dAoyIXP.jpg",
+      "description": "The year is 2045. Singing is forbidden, and an AI system called MiucS creates music in place of people. Seria Aiba, a high school girl who can see spirits, lives quietly under these rules—until one day, she hears a real human voice singing. Following the song, Seria discovers the source: a ghost. Now Seria must decide whether to stay silent or risk everything to bring music back to the world.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:261780",
+      "type": "series",
+      "name": "Petals of Reincarnation",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/t9gN6vGTBgcjLJMJUnHuM7JTaCe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8H2USYTxhAmsKxzwhNkciDGecSN.jpg",
+      "description": "Toya Senji is talentless. He's tried everything but he can't seem to excel at anything no matter how hard he tries. Then he meets Haito, a Kendo champion and... humanity's protector? She uses the Stem of Reincarnation to draw on the abilities of her past lives, but it only works when she slits her own throat. And now she wants Toya to join her?!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:304820",
+      "type": "series",
+      "name": "Always a Catch!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rPXtyRafus1WNEULCoiYJXCclbZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yczDaFhOEmNe0omdvGpYLu050dg.jpg",
+      "description": "Born into a legendary ducal family, martial prodigy Maria “Mimi” Annovazzi loses her claim as heir and is suddenly ordered to marry into prestige. With no options left in her homeland, she transfers to a neighboring kingdom—only to be publicly dumped at graduation by a prince she’s never met over an engagement she didn’t even know she had! Will Maria be doomed to the life of a spinster?!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:291403",
+      "type": "series",
+      "name": "A Hundred Scenes of AWAJIMA",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/eERJlc9GSMtyEkQwxRddMfgJcqY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4u7uvGbu1RCZDX8IIFMljG8U9Zb.jpg",
+      "description": "At Awajima Opera School, girls from across Japan strive to earn a place on stage. Wakana is driven by her love of musical theater, while Kinue studies with quiet discipline. Scholarship student Emi draws attention from all—but especially from Keiko, who struggles with admiration and comparison. Through shifting perspectives, their intertwined days explore ambition, friendship, and self-discovery.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:295751",
+      "type": "series",
+      "name": "Ichijyoma Mankitsu Gurashi!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bG0etHcKsp2J1znAr2ipNmbeUF0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/syTjpyKFGKeoWglpowdZHPrc81s.jpg",
+      "description": "Meiko Morita is chosen to transfer into an elite all-girls academy and moves to Tokyo to live in the student dormitory. To her surprise, the dorm also operates as a manga cafe - and she finds herself working there alongside the other residents. This is the beginning of Meiko's new life in a tiny one-tatami room!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:309163",
+      "type": "series",
+      "name": "Gals Can't Be Kind to Otaku!?",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bFVMNqlziHY4O41A5J3C382oXZc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7837uc8fhaREbOVnqIwXrFu335o.jpg",
+      "description": "Takuya Seo is a quiet otaku who keeps a low profile at school—until two gals from his class start talking to him. The cool but scatterbrained Kei Amane and the cheerful, energetic Kotoko Ijichi couldn’t be more different, but the three soon bond over anime, games, and shared fandom. But one question remains: do nice gals who hang out with otaku really exist?!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:288551",
+      "type": "series",
+      "name": "The Klutzy Class Monitor and the Girl with the Short Skirt",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/v2BbxAm4O6UgEXauSnnmI0ppwR8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8EaA5ffwNJv4uBwmfUWT06WY5ee.jpg",
+      "description": "Every morning, Sakuradaimon-kun enforces the rules at the school gate, stopping Poem-chan for her too-short skirt. But when they’re thrown together in remedial class, she discovers his secret—the serious, uptight Sakuradaimon-kun is hopeless at studying! As they clash, bicker, and stumble through school life together, the two opposites slowly draw closer and form an unexpected friendship.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:303460",
+      "type": "series",
+      "name": "The Strongest Job Is Apparently Not a Hero or a Sage, But an Appraiser (Provisional)!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/87ZIlbgDSVMCN9ThYHjxJIhAyg9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8nKINQCBmp3uvA393G8VIc6wOub.jpg",
+      "description": "High schooler Hibiki is transported to a monster-filled fantasy world, where he possesses only non-combat skills. However, through key encounters, he discovers hidden powers and embarks on an epic adventure.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:305329",
+      "type": "series",
+      "name": "NEEDY GIRL OVERDOSE",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bC6by4FdWsjG3ZesalPHRwPykeR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dot1NI6F5IrLck8xWIOn74ieaDH.jpg",
+      "description": "In a world where likes are currency and every viewer is a judge, OMGkawaiiAngel—also known as KAngel—is determined to become the ultimate \"Internet Angel.\" Yet beneath her pastel smile and lively streams, there's more than meets the eye.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:296436",
+      "type": "series",
+      "name": "The Oblivious Saint Can't Contain Her Power",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xrgC96oAFYSSjCysOg8oCAVzVSg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5JJNvKX3OEJ29If8RQTTaY45nFp.jpg",
+      "description": "Overshadowed by her saintly sister Flora, plain Carolina seizes a chance to be useful by agreeing to political marriage with a prince rumored to be cruel. But the prince is nothing as expected—he’s a gentleman, and Carolina feels valued for once in her life. As Carolina blossoms, she discovers a sense of self-worth and a mysterious power, while Flora’s perfect life back home starts to crumble.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:280405",
+      "type": "series",
+      "name": "Summoning a BL Fan to Another World: Mini Anime",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2TN8i7YRlzCiNlcZjKD0V2kPvno.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qoP3tymBKhh300SqNQibbEba6Cs.jpg",
+      "description": "Kotone is a fudanshi. One day while he was buying BL manga outside of a manga stand, a truck loses control and kills him with BL manga all over him. To his surprise, he wakes up in an Asian ancient-looking palace. A man named Nagi, that is half serpent, tells him that he is now his Miko. They need to have sex in order for Nagi to become a higher being and become a Dragon. Kotone knows everything about BL and he realizes that he will be the bottom. Kotone will use his knowledge of BL to not fall in love and not a bottom in this Isekai world.",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:306790",
+      "type": "series",
+      "name": "Pardon the Intrusion, I'm Home!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/k8CKkFlVFUlrjSaeguTqMt3Lc9d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytpYtFoZ7nZGvNHySLYufTFpZB9.jpg",
+      "description": "Rinko, a quiet office worker and secret otaku, just wants to enjoy her anime in peace. But when a neighbor keeps banging on the wall, she asks her other neighbor, Satsuki, for help. Their attempt to resolve the issue goes wrong, leaving a hole in the wall that reveals…Usaharu-sensei, the creator of Rinko’s favorite manga?! Now with nowhere to hide, their lives begin to overlap in surprising ways!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312123",
+      "type": "series",
+      "name": "Onegai AiPri",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jLmoLyNogj8EoZoX263391UYHS.jpg",
+      "description": "Konomi Inori, who had just moved to Onegai Town, is a first-year middle school student who absolutely loves singing and dancing to AiPri! While praying to the goddess statue in the plaza, she happens to run into the popular AiPri idol Aoi Yumemiya and the stuffed animal plushie Fortu.\n\nAoi is searching for an AiPri who can grant Fouchuu's wishes. By that, opening the special Mirror Pact given by Aoi... Inori, makes her her long-awaited AiPri debut!\n\nAlthough Aoi and Fortu felt destiny in their encounter with Inori... What kind of encounters await them in AiPri from now on?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:315816",
+      "type": "series",
+      "name": "Marika's Love Meter Malfunction",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/goTRtjrMg5vpSmJXioMbis9RFG1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fxkcclraLCONUZEJLylKACAgRdt.jpg",
+      "description": "Now I can see how much my crush likes me. I lack the courage to confess to my childhood friend, Marika. One day, I make a strong wish upon a shooting star: To read someone's feelings like in a dating sim. The very next day, much to my surprise, that wish came true…?! Lovemeters now appear over the girls in my class. Confused by this surreal sight, I check Marika's, only to find her meter's plummeted to the rotten depths of hell...?! Marika, if you hate me, then why were you always so kind...? What are Marika's hidden true feelings? Does she really hate me, or...?!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:316424",
+      "type": "series",
+      "name": "Haibara's Teenage New Game+",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gle4UrLJK0s8YkkJEb7XUtdnTTy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4QRcFqAJq0Jpi5jfQ2ExxVJtWCv.jpg",
+      "description": "Natsuki Haibara thought his high school years were a complete failure—until he suddenly wakes up as a freshman again, armed with all he learned in college. Determined to rewrite his school days, he joins the popular crowd, makes friends he never had, and grows closer to his crush. But second chances aren’t as easy as hitting “Restart.” Can Natsuki turn his regrets into a rainbow-colored youth?!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:299134",
+      "type": "series",
+      "name": "The Food Diary of Miss Maid",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/thVXzzbKX2oFMDmMoZznIZkUK1O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z53MYSiEOGvQ3tcD51I3Sb35Frx.jpg",
+      "description": "After a mysterious incident drives her from her job at a British mansion, Suzume moves into a small apartment and begins a new life in Japan. Curious about her new surroundings, she dives into the country’s vibrant food culture. From local diners to street stalls, Suzume discovers new flavors, meets colorful people, and finds joy in life one meal at a time.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:284447",
+      "type": "series",
+      "name": "Yowayowa Sensei",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1WDp9RjN7odYw490WLNw79iceLa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dKA8y1HxEq09M11p896hBkZsku1.jpg",
+      "description": "Hiyori Hiwamura is known as the \"Scary Teacher,\" and if you offend her, she'll put a curse on you! Or at least that's what everyone believes. She's secretly a total softy who's deeply misunderstood, and once you see her sweet side, she'll put a different kind of spell on you.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312383",
+      "type": "series",
+      "name": "Candy Caries",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/a7sm6GnT2NfO9l7N4e8JGpYw7eN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7UywPXaiCJ43zysmaq82RKoGIEi.jpg",
+      "description": "Ame is a child who loves sweets. Living inside her mouth is a cavity named Caries! Caries calls Ame \"Mom,\" turns teeth into furniture, and even hijacks her body. Ame is always being pushed around by this free-spirited cavity. \"I'm not your Mom!\" Ame cries. \"Yes you are! You gave me a room and feed me sweets,\" retorts Caries. Enjoy this slapstick comedy about a slightly strange parent-child pair!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:316427",
+      "type": "series",
+      "name": "Ingoku Danchi: Deviant's Apartment Complex",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oEGZCXMAqa4aGZTwmXigdHiihCU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hhi4eb4Rx8gwUcTXbFneFyKK7VG.jpg",
+      "description": "Yoshida is a tiny, frail high school graduate who became an unwilling manager of an apartment complex when his father, the former manager, injured himself. Unbeknownst to him, this apartment complex houses quite a few women with very... unusual sexual preferences. This becomes a problem when a mysterious entity begins giving \"Libido Cloth\" to these women—skimpy outfits that give them superpowers and cause them to go on lewd rampages! Will Yoshida be able to stop them?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:316973",
+      "type": "series",
+      "name": "Dandelion",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v8dnBVnuINt8g1n0NvEADxZ3NXV.jpg",
+      "description": "At an afterlife agency where angels guide lingering souls, Tetsuo and Misaki take on any challenge to help the dead find peace in their own offbeat style.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312293",
+      "type": "series",
+      "name": "Killed Again, Mr. Detective.",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/appBVX9NZFCUb8gnp49Tlqel5OM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6PsEfFrk7kQJgiV7Ae83nOjqgRT.jpg",
+      "description": "Sakuya Otsuki is the son of a legendary detective, following in his father's footsteps with his assistant, Lilithea. However, something's different about this high-school sleuth. Wherever he goes, he always manages to get himself entangled in his cases—as a murder victim. When Sakuya is tasked to infiltrate a luxury cruise ship, he finds himself killed once again. But every time he reopens his eyes, Lilithea is there by his side, ready to help him get to the bottom of the mystery…",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:299962",
+      "type": "series",
+      "name": "Little Mouse's Red Vest",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jci1UzaAZeT38UpakXIGvE9lGlC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d6sITUCgpGm6TOZvqZvldAcBxJd.jpg",
+      "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:310921",
+      "type": "series",
+      "name": "Monster Eater",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/x94rK6guvTJ0XhStGho1Bjpis2U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uKGWyKucpzWHMPSUQXeIf03oxO5.jpg",
+      "description": "Rudd, an E-rank adventurer.His only skill, \"Status Ailment Nullification,\" is a niche ability considered useful only for gathering medicinal herbs in miasma-choked dungeons. With virtually zero combat prowess, his fellow adventurers mock him with the nickname \"Miasma Scavenger.\" In a desperate bid to change his life, Rudd ventures into a new dungeon—only to be betrayed by his party and left for dead. With his supplies gone and his life fading, he makes a forbidden choice: to consume the flesh of a monster. So begins the tale of Rudd’s \"Monster Devouring\" adventure, where he gains new skills by simply consuming his foes!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:318478",
+      "type": "series",
+      "name": "Beyond Twilight",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wDQzkX6Fd60zQSQVkyaD9YgwRD8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ekBMDoocqr5u0dBZRK9VFakyVBx.jpg",
+      "description": "Ritsu inherited his sixth sense from his grandfather, along with a demon guardian named Blue Storm. Strange things just seem to happen around these two, and it's left to them to get to the bottom of all these mysterious events. Each story is independent but features recurring characters you'll come to know and appreciate as they, each in their own way, try to deal with things 'not of this world'.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:317727",
+      "type": "series",
+      "name": "Komekami! Girls",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/nRRmaCqvKABY2jD6AHzCKPfyuvt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8PWC78SkH72cFKCxVlSUOZpXHmK.jpg",
+      "description": "This is the story of the seven-sister unit \"Komekami! Girls,\" children of the rice deity, born from the tradition: \"In a single grain of rice, seven gods reside.\"\n\nWhen their mother (the deity of rice, or the rice-god queen) was called back in haste to the celestial realm and no longer able to return to the earthly realm they search for her traces using Usa City (Oita Prefecture) as their base, and teleport to Hachiman shrines throughout Kyushu island. As they solve local problems, they learn about food, take part in cooking battles, and grow.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:323102",
+      "type": "series",
+      "name": "聖闘士星矢",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/k72FTZRJPGxhD6g96UUBvctiFmA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zzyUiG3fPmqAdMwHuS7oLIgQZfK.jpg",
+      "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:313395",
+      "type": "series",
+      "name": "The Regression of Great Sage Riddle",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/nI42iJ6GAWN6U4MkJgLq75vGNmx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wwYoyiPWgYiVQU36vHeIqgsiTTG.jpg",
+      "description": "Reclaim everything you lost—in your second run through the world. The mysterious group “Box of Malice” has taken everything from the young man Ryddel—his companions, his world, his future. Standing at the edge of despair, he grasps one final idea: What if I could return to the time before everything was destroyed? Having survived a thousand years and transformed into an inhuman being, Ryddel finally succeeds in reversing time. “This time… I will stop it all!” Carrying a millennium of knowledge and experience back into his youthful body, the great sage Ryddel begins his journey of time reversal!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:242747",
+      "type": "series",
+      "name": "Kumarba",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/h05Ndn5Yu3BKlLVCpvAr5X8Iy8J.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pDvongHxyF3CwNK1IFdAAMfHYrK.jpg",
+      "description": "",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:321147",
+      "type": "series",
+      "name": "That Nerd is my Brother in Law Animated Version",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oXw4surtRTe3tJwwyODNNsc7oxr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vzkLCsS8aVacR5KRlFK6OQZDFtm.jpg",
+      "description": "A Boys' Love story where a popular student and a gloomy one become stepbrothers after their parents remarry—and their relationship slowly turns into romance.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:318963",
+      "type": "series",
+      "name": "Loveez",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/e0zHS6ge3ZdgNCA09WsxY8ZfsHZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/el6C1BSaWgBtO7rvEAu2p7sKFRK.jpg",
+      "description": "Lonely Sumoppi and tsundere Pyonchi. This short animation, which gently depicts the slightly bittersweet and hilarious, loving daily lives of these two, has become hugely popular, especially on social media!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:318460",
+      "type": "series",
+      "name": "Pino & Shinoby",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5h98NHd3nwUS9K8LiVGUPQEelfi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dmPYWflCnFWeADviu9RSeXk3hQ3.jpg",
+      "description": "“Shinoby” and an Italian boy “Pino” make all kinds of discoveries through everyday adventures!\n\nTravel back and forth between Japan and Italy with them, and learn about the cultural differences in food, sports, arts, games, and more from both countries!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:323711",
+      "type": "series",
+      "name": "The Bloody Mary",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zr8Tx7XJPDokRcIN6pfl66DPR9c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wu4DH0WPwnBf5APE6nNvuvnFyml.jpg",
+      "description": "Betty, a girl with a passion for the occult, and Seeka, a demon, take on odd jobs to make money. This time, they head to a mansion rumored to be haunted by Bloody Mary... But what is it that really awaits them inside?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:329623",
+      "type": "series",
+      "name": "大きい女の子は好きですか？",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ie6qSDIcakMFzsadycoT0jsWlh5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1fRfFIvoWd3IuRLoarfPbsUouem.jpg",
+      "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:319455",
+      "type": "series",
+      "name": "Shou 3 Ashibe QQ Goma-chan",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yHyY02Slc2NMnr4u7IsNZTCZgqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6xFW6WBy6dcn1OlNpGCsoAxyoYK.jpg",
+      "description": "Ashibe, Sugao, and the rest are now in third grade. Keep an eye on them as they’ve grown up just a little! And of course, Goma-chan is back in action!!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:321038",
+      "type": "series",
+      "name": "名侦探柯南剧场版合集",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ztmR9sUL6k5rPxF3TwI2Qg8k2sB.jpg",
+      "description": "",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "tmdb:336174",
+      "type": "series",
+      "name": "NIKKE Outpost: Off-Duty Tales",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/txvr9AlCRoqEe4P8J70aBvRoX3p.jpg",
+      "description": "Commander, there's no need to sortie today.\n\nNo emergency missions. No roaring gunfire.\n\nAt this moment in the Outpost, all that remains are the Nikkes' everyday moments, laughter, and little unexpected happenings.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:320988",
+      "type": "series",
+      "name": "283 Production XXXX Performance XXX= S/N-GUL4R1TY",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/6VbAilTVsGwMiXkfveHVHLgsRgi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vpOmPs0ycx4HOcA2z8TNYBj9U9J.jpg",
+      "description": "",
+      "releaseInfo": "2026"
+    }
+  ]
+}

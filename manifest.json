@@ -1,0 +1,69 @@
+{
+  "id": "com.anjvsmara.nuvio.tmdb.anime.preview",
+  "version": "0.1.0",
+  "name": "TMDB Anime Catalog (Preview)",
+  "description": "Anime discovery powered by TMDB. Metadata resolved by configured addons.",
+  "types": [
+    "series",
+    "movie"
+  ],
+  "resources": [
+    "catalog"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "currently-airing",
+      "name": "Airing Now",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "fall-2026",
+      "name": "Fall 2026",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "summer-2026",
+      "name": "Summer 2026",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "spring-2026",
+      "name": "Spring 2026",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "winter-2026",
+      "name": "Winter 2026",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "top-rated",
+      "name": "Top Rated Anime",
+      "extra": []
+    },
+    {
+      "type": "movie",
+      "id": "top-rated-movies",
+      "name": "Top Rated Anime Movies",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "upcoming",
+      "name": "Upcoming Anime",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "popular",
+      "name": "Popular Anime",
+      "extra": []
+    }
+  ]
+}
