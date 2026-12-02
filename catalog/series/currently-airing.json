@@ -1,6 +1,96 @@
 {
   "metas": [
     {
+      "id": "tmdb:230050",
+      "type": "series",
+      "name": "A Returner's Magic Should Be Special",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/svwCvfLCUqc5tn85lijkKqTXQLF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
+      "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:323937",
+      "type": "series",
+      "name": "Dandivine",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hQQ3kZQxPC7Y2m6jEfDYhoIOgVY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v4HLZ8FsBeYPjMBQZ1JFgrhkhG8.jpg",
+      "description": "Twenty years have passed since the combining robot Dandivine repelled the mysterious enemy known as the Aposdoll. The world was at peace, but the toy manufacturer Kasuga, which once took the world by storm through its Dandivine toy line, was in a steady decline due to an over-reliance on the franchise. Genjuro Shijima, the president of Kasga, now yearns for the resurrection of Dandivine, even if it means disturbing the peace of the world. As if his desire reached the heavens, an Aposdoll appears in Tokyo once again.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:205493",
+      "type": "series",
+      "name": "The Prince of Tennis II U-17 WORLD CUP",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mEOTBBxaJ7h4B4Q7rN9MWZ8kkMZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x3kTIGpx66VUTlUsPASyfjAlp98.jpg",
+      "description": "The story follows the unfolding of the U-17 World Cup, which takes place at the KCC Arena, in Melbourne, Australia. A total of 32 countries are participating in this long-awaited competition, and only 16 of them will manage to qualify for the final stages…",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:303272",
+      "type": "series",
+      "name": "Magic Knight Rayearth",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ypWyKHE9Db1y81lMvyRTjDJMAO0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
+      "description": "A school trip to Tokyo Tower turns into a battle for another world when Hikaru, Umi, and Fuu are summoned to Cefiro! With Princess Emeraude captured, the magical world teeters on the brink of collapse. To save her, the three girls must awaken their powers, become the Legendary Magic Knights, and face deadly enemies before Cefiro is lost forever!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:321518",
+      "type": "series",
+      "name": "The World's Strongest Witch",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
+      "description": "Cast out by her aristocratic family after manifesting a seemingly useless skill, Lorna discovers her ability, “Internet,” is an SSS-rank cheat that grants her access to the entirety of the world’s knowledge. All Lorna wants is a peaceful life, but as she collects rare gear and potent items, the “world’s weakest witch” suddenly becomes very powerful, landing in one chaotic adventure after another.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:206630",
+      "type": "series",
+      "name": "Sasaki and Peeps",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kVp4PsyB8V839mGQjkn6kevBwKV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
+      "description": "Sasaki is a middle-aged office worker living in Japan. Feeling drained by the vapid corporate world, he heads to the pet shop in search of a new companion. There he finds an adorable bird named Peeps and takes him home. But Sasaki quickly learns that Peeps isn’t your average bird…he’s a powerful mage from another world! Together, they embark on a magical adventure filled with swords and sorcery.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:117061",
+      "type": "series",
+      "name": "The Detective Is Already Dead",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
+      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:314054",
+      "type": "series",
+      "name": "Red River",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oD8VpMBVPorNso6y4TEKZBnfn92.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pHzcs5Ru1lwoVcQsPA5lNYlxJy2.jpg",
+      "description": "After a mysterious hand drags her beneath a puddle, modern Japanese teenager Yuri awakens in the Hittite Empire of the 14th century BCE. Thrust into a deadly struggle for the throne, she joins Prince Kail to battle assassins, outwit royal conspiracies, and survive a world at war. As her exploits earn her renown as the goddess Ishtar, Yuri must choose between her old life and an uncertain future.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:313346",
+      "type": "series",
+      "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+      "description": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:285710",
       "type": "series",
       "name": "Suikoden: The Anime",
@@ -21,16 +111,6 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:316551",
-      "type": "series",
-      "name": "Battle Spirits [Re] ZEKKAI NO KU",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9V4zVVKqy7g2n6Vxts2DmXxuPiU.jpg",
-      "description": "Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu's journey—and sets history in motion.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:327765",
       "type": "series",
       "name": "Super Psychic Policeman Chojo",
@@ -38,6 +118,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/nyKhYyqk9f5ttGV0qMTPYLeFkyP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ru9Nc9HBAUjTVjngbgNUCdKRNa0.jpg",
       "description": "The ultimate police duo is here to keep the peace! Rookie officer Nao just joined the force. She’s got a black belt in judo and earned the nickname “Gorilla” for her insane strength. Then there’s her partner Chojo, who wields every psychic power imaginable. But for a guy who can read minds, he still can’t seem to read the room. Now, these two are taking on crime together in Chinjuku.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:316551",
+      "type": "series",
+      "name": "Battle Spirits [Re] ZEKKAI NO KU",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9V4zVVKqy7g2n6Vxts2DmXxuPiU.jpg",
+      "description": "Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu's journey—and sets history in motion.",
       "releaseInfo": "2026"
     },
     {
@@ -71,16 +161,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:316694",
-      "type": "series",
-      "name": "So What's Wrong with Getting Reborn as a Goblin?",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
-      "description": "When office worker Akira Yagami gives his life saving a child, he awakens in another world as a weak goblin. But luckily, he’s granted a unique skill that extends his lifespan decades beyond their species limit and allows him to inherit the abilities of fallen goblins. In a realm of powerful races like demons and elves, Akira’s rise to becoming the strongest goblin begins.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:313068",
       "type": "series",
       "name": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
@@ -88,46 +168,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
       "description": "Rose, a lone witch who lives quietly by the lake, is asked by the knight she secretly loves to brew a love potion—for someone else. Though heartbroken, she cannot refuse him, choosing instead to treasure the fleeting time they spend together gathering ingredients. And as the days quietly slip by, Rose finds herself clinging to each shared moment, dreading the day the potion is finally complete.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:335790",
-      "type": "series",
-      "name": "I'm Dating a Dark Summoner",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
-      "description": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:336654",
-      "type": "series",
-      "name": "My Girlfriend's Friend",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-      "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:334779",
-      "type": "series",
-      "name": "Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/y3gE67auOFwfS4zLTFKu4VZvb1a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uvSNKam9amQ20clsZZf55ziGC5J.jpg",
-      "description": "One day during class, Takumi— an otaku — notices his mouse cursor has sprung out of the screen.\n\nPanicked, he asks his childhood friend Mone, sitting next to him, to take a look, only to be brushed off...\n\nOnce Takumi realizes he could actually control it himself, he uses the mouse cursor— visible only to him— to slip it in between Mone's clothes and starts clicking away...\n\nHere's Japan’s (probably) first new genre of romcom, \"Clicking Away at a Gyaru Who's Mean to Otakus with a Mouse Cursor\"!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:305313",
-      "type": "series",
-      "name": "Romelia War Chronicle",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xOhx5KpSAlrEbqsu9TaCdmdIb72.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
-      "description": "Victory over the Demon King should have been Romelia’s triumph. Instead, her fiance, Prince Henri, breaks off their engagement and sends her home in disgrace to a province in ruins. With no aid in sight, Romelia vows to raise an army, rebuild the ruined towns, and restore a struggling kingdom as new conflicts arise. The war may be over, but her story’s just begun.",
       "releaseInfo": "2026"
     },
     {
@@ -221,6 +261,16 @@
       "releaseInfo": "2013"
     },
     {
+      "id": "tmdb:126437",
+      "type": "series",
+      "name": "Aoashi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uvWHFUtgD0V8Xy5lolwijRAN82O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+      "description": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tmdb:216467",
       "type": "series",
       "name": "Mission: Yozakura Family",
@@ -231,14 +281,14 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:126437",
+      "id": "tmdb:207347",
       "type": "series",
-      "name": "Aoashi",
+      "name": "Blue Box",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/uvWHFUtgD0V8Xy5lolwijRAN82O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-      "description": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
-      "releaseInfo": "2022"
+      "poster": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:333622",
@@ -259,36 +309,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg",
       "description": "Akane Tendo meets her new fiancé, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water.",
       "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:207347",
-      "type": "series",
-      "name": "Blue Box",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
-      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:335194",
-      "type": "series",
-      "name": "Magical Explorer",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jQ90m50ZKL3m6bdt5V3xbIV4YL6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
-      "description": "Reborn in his favorite bishojo game, Kousuke gets the worst role possible: the forgettable sidekick. But armed with his knowledge of the game and this world’s largest mana pool, he might even surpass the hero! Now Kousuke must rewrite his fate and battle his way toward the heroines’ happy endings!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:330505",
-      "type": "series",
-      "name": "Uncle's Obsession with Cute Things",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mYsHzAdPXhlhqkcaxF6YiSmIoY0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kn0Vt7Zft7cDIp5YKwLkoNWJbJy.jpg",
-      "description": "By day, Mitsutaka Oji is the handsome, dependable boss everyone admires. By night, he dotes on his favorite mascot, Pugtaro, and indulges his secret obsession with all things cute! He's kept his double life hidden for years—but one unexpected encounter turns everything upside down and forces Oji to face his feelings head-on!",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:307903",
@@ -361,16 +381,6 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:280042",
-      "type": "series",
-      "name": "A Wild Last Boss Appeared!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xh9lu8gDgzwMBiByTRtTsclluZf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
-      "description": "An MMO gamer awakens as the Black-Winged Tyrant, Lufas Maphaahl, rising from her sealed fate—only to find this is very real. Her defeat 200 years ago unleashed monsters of death, and the legend is one of terror. Now, trapped in the body of history's most feared conqueror, he must survive a world that wants her dead…and uncover why he's here.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:307585",
       "type": "series",
       "name": "Please Excuse My Younger Brothers",
@@ -378,16 +388,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/x280gtjgwPxsVFqYmMEKXPjFgBr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/YZQGBP5nXPG3JjLoccdA13Oeea.jpg",
       "description": "High school sophomore Ito was excited for a new dad when her mom remarried, but she may have gained more than she bargained for when she found four younger stepbrothers waiting at home. There’s blunt but secretly caring Gen, calm Raku, reclusive Syu, and cheerful little Rui. Now, Ito must go from the quiet of being an only child to learning how to be the eldest sister of a lively household.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:285899",
-      "type": "series",
-      "name": "A Tale of the Secret Saint",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1ETsQwBbwtaPN9SeczbQzg2mo0n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg",
-      "description": "Fia always dreamed of being a great knight, despite her lack of talent as a swordswoman. Then, a brush with death in battle awakens memories of her past life as the legendary Saint who defeated the Demon King. Her powers return, but so do the enemies who killed her once before. Fia vows to conceal her true identity to survive. But how can a knight resist using her powers to help those in need?",
       "releaseInfo": "2026"
     },
     {
@@ -431,16 +431,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:328010",
-      "type": "series",
-      "name": "Devils' Crest",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fA6eLsm6xEBK90IK3UNWoVPZBn7.jpg",
-      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:220150",
       "type": "series",
       "name": "Pokémon Horizons",
@@ -471,26 +461,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:45790",
-      "type": "series",
-      "name": "JoJo's Bizarre Adventure",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
-      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:324502",
-      "type": "series",
-      "name": "Overgeared",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
-      "description": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can't seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he's leveling up and crafting some seriously god-tier goods.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:302020",
       "type": "series",
       "name": "TETSURYO! Meet with Tetsudou Musume",
@@ -498,66 +468,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/rvByMyqAdcziOnJQkQYa8ghNueF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
       "description": "Misaki wants to escape her everyday life and set out on a journey somewhere. And while she doesn’t yet know what she will be in the future, Misaki knows for certain that she wants to find something she is passionate about. Soon after arriving on campus to start her college life, she meets the members of the Railway Travel Club. Misaki’s heart now beats with excitement for the new world that lies ahead on the railway.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:335788",
-      "type": "series",
-      "name": "Welsh & Shedar",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dmOW3kfhfm4BOqINfsifY6QL64o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8iJ4IPl8BPVOL7C6lFKq2zeLdDs.jpg",
-      "description": "Zabelle Sheran Sharm, queen of Bonta and guardian of the Ebony Dofus, dreams of uniting the nations of the World of Twelve. But her tyrannical reign and thirst for power have plunged the lands into misery. A prophecy, proclaimed by her son Shedar, foretells her fall and that a boy with azure blue eyes will bring an end to her power.\n\nThis boy is Welsh, a young cook from Brassica. His life is upended when a black dragon, Asalar, attacks his village. To save his world, Welsh must find the Ivory Dofus, the only artifact capable of defeating Zabelle. Accompanied by his faithful friend Béchamel and the adventurers Joris and Khan Karkass, Welsh discovers his true origins and embraces his fate as a hero. Together, they must face unsuspected dangers to free the World of Twelve from Zabelle's clutches.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:293124",
-      "type": "series",
-      "name": "With Vengeance, Sincerely, Your Broken Saintess",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hAjtpAeDK389pBGzssHEw82DLip.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3Yl6mfqbyRPRKCHBmWoqANKrxPw.jpg",
-      "description": "Lua is a saintess candidate who possesses the power of healing. But her ability had one flaw: she could only heal others by transferring their wounds onto herself. Because of this, others bullied her, calling her the \"Fallen Saintess.\" But it didn't bother Lua because her best friend Arianne always stood up for her.\n\nOne day, Lua's crush, Commander Garrett, was on the brink of death from a beast attack. Lua healed him, which left her on the verge of death. When she woke up, she learned that all the credit was given to Arianne, and she finally saw her best friend's true color. Devastated, Lua is lost and helpless when the second prince appears in front of her with a tempting offer. What would happen to Lua as she begins her new life as a villainess?",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:311842",
-      "type": "series",
-      "name": "FX Fighter Kurumi-chan",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/deXU3vulNCrUHp4EGPbI91hWBDF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
-      "description": "Buy! Sell! Profit...or lose it all! University student Kurumi Fukuga jumps into the fast-moving world of foreign exchange trading to recover the 20 million yen her late mother lost. Together with fellow FX enthusiasts Mochiko, Mebuki, and Yasuko, she’ll battle volatile markets where every decision can lead to fortune—or disaster!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:326247",
-      "type": "series",
-      "name": "Fool Night",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:230050",
-      "type": "series",
-      "name": "A Returner's Magic Should Be Special",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/svwCvfLCUqc5tn85lijkKqTXQLF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
-      "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:323937",
-      "type": "series",
-      "name": "Dandivine",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hQQ3kZQxPC7Y2m6jEfDYhoIOgVY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v4HLZ8FsBeYPjMBQZ1JFgrhkhG8.jpg",
-      "description": "Twenty years have passed since the combining robot Dandivine repelled the mysterious enemy known as the Aposdoll. The world was at peace, but the toy manufacturer Kasuga, which once took the world by storm through its Dandivine toy line, was in a steady decline due to an over-reliance on the franchise. Genjuro Shijima, the president of Kasga, now yearns for the resurrection of Dandivine, even if it means disturbing the peace of the world. As if his desire reached the heavens, an Aposdoll appears in Tokyo once again.",
       "releaseInfo": "2026"
     },
     {
@@ -571,103 +481,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:134667",
+      "id": "tmdb:311842",
       "type": "series",
-      "name": "Reincarnated as a Sword",
+      "name": "FX Fighter Kurumi-chan",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg",
-      "description": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:205493",
-      "type": "series",
-      "name": "The Prince of Tennis II U-17 WORLD CUP",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mEOTBBxaJ7h4B4Q7rN9MWZ8kkMZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x3kTIGpx66VUTlUsPASyfjAlp98.jpg",
-      "description": "The story follows the unfolding of the U-17 World Cup, which takes place at the KCC Arena, in Melbourne, Australia. A total of 32 countries are participating in this long-awaited competition, and only 16 of them will manage to qualify for the final stages…",
-      "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:303272",
-      "type": "series",
-      "name": "Magic Knight Rayearth",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ypWyKHE9Db1y81lMvyRTjDJMAO0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
-      "description": "A school trip to Tokyo Tower turns into a battle for another world when Hikaru, Umi, and Fuu are summoned to Cefiro! With Princess Emeraude captured, the magical world teeters on the brink of collapse. To save her, the three girls must awaken their powers, become the Legendary Magic Knights, and face deadly enemies before Cefiro is lost forever!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:206630",
-      "type": "series",
-      "name": "Sasaki and Peeps",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/kVp4PsyB8V839mGQjkn6kevBwKV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
-      "description": "Sasaki is a middle-aged office worker living in Japan. Feeling drained by the vapid corporate world, he heads to the pet shop in search of a new companion. There he finds an adorable bird named Peeps and takes him home. But Sasaki quickly learns that Peeps isn’t your average bird…he’s a powerful mage from another world! Together, they embark on a magical adventure filled with swords and sorcery.",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tmdb:321518",
-      "type": "series",
-      "name": "The World's Strongest Witch",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
-      "description": "Cast out by her aristocratic family after manifesting a seemingly useless skill, Lorna discovers her ability, “Internet,” is an SSS-rank cheat that grants her access to the entirety of the world’s knowledge. All Lorna wants is a peaceful life, but as she collects rare gear and potent items, the “world’s weakest witch” suddenly becomes very powerful, landing in one chaotic adventure after another.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:117061",
-      "type": "series",
-      "name": "The Detective Is Already Dead",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
-      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
-      "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:314054",
-      "type": "series",
-      "name": "Red River",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oD8VpMBVPorNso6y4TEKZBnfn92.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pHzcs5Ru1lwoVcQsPA5lNYlxJy2.jpg",
-      "description": "After a mysterious hand drags her beneath a puddle, modern Japanese teenager Yuri awakens in the Hittite Empire of the 14th century BCE. Thrust into a deadly struggle for the throne, she joins Prince Kail to battle assassins, outwit royal conspiracies, and survive a world at war. As her exploits earn her renown as the goddess Ishtar, Yuri must choose between her old life and an uncertain future.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:313346",
-      "type": "series",
-      "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
-      "description": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:306565",
-      "type": "series",
-      "name": "DARK MACHINE THE ANIMATION",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fvzlpOEJS2eIPtcIwQi4oYcBwdh.jpg",
-      "description": "“Find Senki,” those were the final words of Kairi’s grandfather and now his mission. DARK MACHINE, a new and captivating eSport game, transformed Japan’s economy. The most powerful player controls it with the title Senki. Now, on the seventh Senki, Kairi plays to finally meet them and ultimately take claim. Will he be able to hold his own, though?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:334504",
-      "type": "series",
-      "name": "The Lonely Snow Widow and the Cursed Ring",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dYJOSnFf9O9hDcTbSyZPQb5Xnb8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fo8rXXfSluWR6vHTslFiT10uSp3.jpg",
-      "description": "Satoru Takahashi, a young man who inherits his late father's apartment complex in a modern world where humans and yokai (supernatural creatures) coexist.",
+      "poster": "https://image.tmdb.org/t/p/w500/deXU3vulNCrUHp4EGPbI91hWBDF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
+      "description": "Buy! Sell! Profit...or lose it all! University student Kurumi Fukuga jumps into the fast-moving world of foreign exchange trading to recover the 20 million yen her late mother lost. Together with fellow FX enthusiasts Mochiko, Mebuki, and Yasuko, she’ll battle volatile markets where every decision can lead to fortune—or disaster!",
       "releaseInfo": "2026"
     },
     {
@@ -681,14 +501,54 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:106301",
+      "id": "tmdb:297903",
       "type": "series",
-      "name": "CARDFIGHT!! VANGUARD",
+      "name": "PSYREN",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/arGGGiyE2CK4CJ0hPfoyR0Knkvh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1uuWlEEAZHnPX1VnwqJc7pfo2YM.jpg",
-      "description": "Third-year middle school student Yu-yu Kondo lives in Kanazawa city of the country of Kaga. Being unable to reject requests, Yu-yu often gets caught up in his sister's hobbies. When Yu-yu could no longer bear it and ran away from home, he was saved by Megumi Okura. Megumi invites Yu-yu to the Night Amusement Park \"Wonder Hill\" where her friends gather. The amusement park is where many youths of the Vanguard-centric group \"Team Blackout\" gather. And this is how Yu-yu encounters Vanguard and was drawn in by the appeal of Vanguard and the world and friends he had never seen before.",
-      "releaseInfo": "2021"
+      "poster": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg",
+      "description": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:37854",
+      "type": "series",
+      "name": "One Piece",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tmdb:34860",
+      "type": "series",
+      "name": "Ninja Boy Rantaro",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4fVwc77cov2q9i0szzYhlkAaqza.jpg",
+      "description": "Rantarō, Shinbei and Kirimaru are ninja  apprentices in the Ninja Gakuen, where first grade ones are called  \"Nintamas\". They must learn  everything a ninja must know, but as for our heroes, money, food or  playing are more interesting. The series show the everyday adventures of  our heroes.",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "tmdb:56389",
+      "type": "series",
+      "name": "Go! Anpanman",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dz2Hzfbgdh6lGV0gMbzYZRpKPX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c8db6dTAt0uLjYyQ4kyJrgZpmjQ.jpg",
+      "description": "Anpanman is a superhero who dedicates himself to the cause of justice, aiding the plight of unfortunate souls. Anpanman will go anywhere to help anyone in trouble, to drive away villains, and to save people from starvation by allowing them to eat his face. What? Let his face be eaten? No need to worry. His face is made with sweet anpan (bread filled with bean jam), hence the name Anpanman. Anpanman's very life depends on allowing others to eat, and once eaten, Anpanman can restore himself endlessly. He does not look handsome or strong, but he never fears any adventure and is continuously flying to aid the hungry people and the children with difficulties. Anpanman is the hero of the new age, glowing with friendship, endeavour and justice.",
+      "releaseInfo": ""
+    },
+    {
+      "id": "tmdb:152271",
+      "type": "series",
+      "name": "Ninjala the Animation",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2EkTiYPBvW3R1221Sk4436PkoHt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k2yStztk0X68RfSkexEXg9DpqkD.jpg",
+      "description": "After years of experiments, three researchers finally create Ninja-Gum. This substance awakens dormant power within people descended from ninjas, but its creation isn’t without consequences and will lead them to the mysterious Ninjala Tournament.",
+      "releaseInfo": "2022"
     }
   ]
 }
