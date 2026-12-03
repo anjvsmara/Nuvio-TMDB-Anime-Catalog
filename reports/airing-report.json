@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T16:08:18.000Z",
+  "generatedAt": "2026-12-03T05:42:26.000Z",
   "active": 71,
-  "output": 55,
+  "output": 52,
   "scheduled": 51,
   "missing": [
     {
@@ -44,8 +44,11 @@
     65733,
     306721,
     226688,
+    34860,
     308977,
     57775,
+    56389,
+    152271,
     312123
   ],
   "rows": [
@@ -568,36 +571,6 @@
       "popularity": 774839,
       "tmdbTitle": "One Piece",
       "rank": 52
-    },
-    {
-      "id": 34860,
-      "anilistId": 1199,
-      "title": "Nintama Rantarou",
-      "episode": null,
-      "airingAt": 0,
-      "popularity": 2264,
-      "tmdbTitle": "Ninja Boy Rantaro",
-      "rank": 53
-    },
-    {
-      "id": 56389,
-      "anilistId": 1960,
-      "title": "Sore Ike! Anpanman",
-      "episode": null,
-      "airingAt": 0,
-      "popularity": 1455,
-      "tmdbTitle": "Go! Anpanman",
-      "rank": 54
-    },
-    {
-      "id": 152271,
-      "anilistId": 142274,
-      "title": "Ninjala the Animation",
-      "episode": null,
-      "airingAt": 0,
-      "popularity": 1437,
-      "tmdbTitle": "Ninjala the Animation",
-      "rank": 55
     }
   ]
 }

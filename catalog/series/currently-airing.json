@@ -519,36 +519,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
       "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
       "releaseInfo": "1999"
-    },
-    {
-      "id": "tmdb:34860",
-      "type": "series",
-      "name": "Ninja Boy Rantaro",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4fVwc77cov2q9i0szzYhlkAaqza.jpg",
-      "description": "Rantarō, Shinbei and Kirimaru are ninja  apprentices in the Ninja Gakuen, where first grade ones are called  \"Nintamas\". They must learn  everything a ninja must know, but as for our heroes, money, food or  playing are more interesting. The series show the everyday adventures of  our heroes.",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "tmdb:56389",
-      "type": "series",
-      "name": "Go! Anpanman",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dz2Hzfbgdh6lGV0gMbzYZRpKPX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c8db6dTAt0uLjYyQ4kyJrgZpmjQ.jpg",
-      "description": "Anpanman is a superhero who dedicates himself to the cause of justice, aiding the plight of unfortunate souls. Anpanman will go anywhere to help anyone in trouble, to drive away villains, and to save people from starvation by allowing them to eat his face. What? Let his face be eaten? No need to worry. His face is made with sweet anpan (bread filled with bean jam), hence the name Anpanman. Anpanman's very life depends on allowing others to eat, and once eaten, Anpanman can restore himself endlessly. He does not look handsome or strong, but he never fears any adventure and is continuously flying to aid the hungry people and the children with difficulties. Anpanman is the hero of the new age, glowing with friendship, endeavour and justice.",
-      "releaseInfo": ""
-    },
-    {
-      "id": "tmdb:152271",
-      "type": "series",
-      "name": "Ninjala the Animation",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2EkTiYPBvW3R1221Sk4436PkoHt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k2yStztk0X68RfSkexEXg9DpqkD.jpg",
-      "description": "After years of experiments, three researchers finally create Ninja-Gum. This substance awakens dormant power within people descended from ninjas, but its creation isn’t without consequences and will lead them to the mysterious Ninjala Tournament.",
-      "releaseInfo": "2022"
     }
   ]
 }
