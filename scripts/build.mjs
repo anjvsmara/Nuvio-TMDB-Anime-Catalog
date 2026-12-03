@@ -15,7 +15,7 @@ export async function build(){const year=new Date().getUTCFullYear();const outpu
 for(const s of seasons(year)){const rows=await details(await discover('tv',{'air_date.gte':s.start,'air_date.lte':s.end}));add('series',s.id,s.name,rows.filter(x=>seasonal(x,s)).sort((a,b)=>b.popularity-a.popularity))}
 catalogs.push({type:'series',id:'top-rated',name:'Top Rated Anime',extra:[]},{type:'movie',id:'top-rated-movies',name:'Top Rated Anime Movies',extra:[]});
 catalogs.push({type:'series',id:'popular',name:'Popular Anime',extra:[]});
-outputs['manifest.json']={id:'com.anjvsmara.nuvio.tmdb.anime.preview',version:'0.1.0',name:'TMDB Anime Catalog (Preview)',description:'Anime discovery powered by TMDB. Metadata resolved by configured addons.',types:['series','movie'],resources:['catalog'],catalogs};
+outputs['manifest.json']={id:'com.anjvsmara.nuvio.tmdb.anime.preview',version:'1.0.0',name:'TMDB Anime Catalog',description:'Anime discovery powered by TMDB. Metadata resolved by configured addons.',types:['series','movie'],resources:['catalog'],catalogs};
 for(const [path,value] of Object.entries(outputs)){if(value.metas&&!value.metas.length)throw Error('Unexpected empty catalog '+path);if(value.metas?.some(x=>!x.name||!/^tmdb:\d+$/.test(x.id)))throw Error('Invalid meta '+path)}
 for(const [path,value] of Object.entries(outputs)){if(path.includes('/'))await mkdir(path.slice(0,path.lastIndexOf('/')),{recursive:true});await writeFile(path,JSON.stringify(value,null,2)+'\n')}}
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)await build();

@@ -1,7 +1,7 @@
 {
   "id": "com.anjvsmara.nuvio.tmdb.anime.preview",
-  "version": "0.1.0",
-  "name": "TMDB Anime Catalog (Preview)",
+  "version": "1.0.0",
+  "name": "TMDB Anime Catalog",
   "description": "Anime discovery powered by TMDB. Metadata resolved by configured addons.",
   "types": [
     "series",

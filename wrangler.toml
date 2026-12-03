@@ -3,8 +3,8 @@ main = "worker/index.js"
 compatibility_date = "2026-12-02"
 
 [vars]
-CATALOG_BRANCH = "testing"
-WATCHDOG_ENABLED = "false"
+CATALOG_BRANCH = "main"
+WATCHDOG_ENABLED = "true"
 
 [triggers]
 crons = ["*/15 * * * *"]
