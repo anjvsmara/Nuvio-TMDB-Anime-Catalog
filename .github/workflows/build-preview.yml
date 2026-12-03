@@ -8,21 +8,23 @@ on:
       - 'tests/**'
       - 'package.json'
       - '.github/workflows/build-preview.yml'
+  schedule:
+    - cron: '0 2,5,8,11,14,17,20,23 * * *'
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: tmdb-preview-build
+  group: tmdb-airing-${{ github.ref_name }}
   cancel-in-progress: false
 jobs:
   build:
-    if: github.ref == 'refs/heads/testing'
+    if: github.ref == 'refs/heads/testing' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: testing
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -36,17 +38,17 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add catalog/series/currently-airing.json reports/
+          git add catalog/series/currently-airing.json reports/airing-report.json reports/airing-cache.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Update TMDB preview catalogs'
           for attempt in 1 2 3; do
-            git fetch origin testing
-            if ! git diff --quiet HEAD^ origin/testing -- scripts/ data/ tests/ package.json .github/workflows/build-preview.yml; then
+            git fetch origin "$GITHUB_REF_NAME"
+            if ! git diff --quiet HEAD^ origin/"$GITHUB_REF_NAME" -- scripts/ data/ tests/ package.json .github/workflows/build-preview.yml; then
               echo 'Build inputs changed; newer build must regenerate outputs.'
               exit 1
             fi
-            git rebase origin/testing
-            if git push origin HEAD:testing; then exit 0; fi
+            git rebase origin/"$GITHUB_REF_NAME"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
             sleep 3
           done
           exit 1

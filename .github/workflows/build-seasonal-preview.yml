@@ -6,27 +6,31 @@ on:
       - 'scripts/build-seasonal.mjs'
       - 'data/airing-mapping-overrides.json'
       - '.github/workflows/build-seasonal-preview.yml'
+  schedule:
+    - cron: '0 18 * * 0'
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: tmdb-preview-build
+  group: tmdb-seasonal-${{ github.ref_name }}
   cancel-in-progress: false
 jobs:
   build:
-    if: github.ref == 'refs/heads/testing'
+    if: github.ref == 'refs/heads/testing' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: testing
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - run: npm test
-      - run: node scripts/build-seasonal.mjs
+      - run: |
+          node scripts/build.mjs
+          node scripts/build-seasonal.mjs
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
@@ -34,17 +38,17 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add catalog/series/{fall,summer,spring,winter}-*.json reports/{fall,summer,spring,winter}-*-report.json
+          git add manifest.json catalog/series/{fall,summer,spring,winter}-*.json reports/{fall,summer,spring,winter}-*-report.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Update Seasonal preview'
           for attempt in 1 2 3; do
-            git fetch origin testing
-            if ! git diff --quiet HEAD^ origin/testing -- scripts/ data/ tests/ package.json .github/workflows/build-seasonal-preview.yml; then
+            git fetch origin "$GITHUB_REF_NAME"
+            if ! git diff --quiet HEAD^ origin/"$GITHUB_REF_NAME" -- scripts/ data/ tests/ package.json .github/workflows/build-seasonal-preview.yml; then
               echo 'Build inputs changed; regenerate outputs.'
               exit 1
             fi
-            git rebase origin/testing
-            if git push origin HEAD:testing; then exit 0; fi
+            git rebase origin/"$GITHUB_REF_NAME"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
             sleep 3
           done
           exit 1

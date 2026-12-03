@@ -1,3 +1,10 @@
 name = "catalog-tmdb"
 main = "worker/index.js"
 compatibility_date = "2026-12-02"
+
+[vars]
+CATALOG_BRANCH = "testing"
+WATCHDOG_ENABLED = "false"
+
+[triggers]
+crons = ["*/15 * * * *"]
