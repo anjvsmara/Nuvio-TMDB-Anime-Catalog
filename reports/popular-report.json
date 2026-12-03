@@ -1,0 +1,1610 @@
+{
+  "generatedAt": "2026-12-03T06:13:14.320Z",
+  "source": "AniList popularity",
+  "scanned": 300,
+  "output": 200,
+  "missing": [],
+  "ambiguous": [],
+  "rows": [
+    {
+      "id": 1429,
+      "anilistId": 16498,
+      "title": "Attack on Titan",
+      "popularity": 1085448,
+      "rank": 1,
+      "tmdbTitle": "Attack on Titan"
+    },
+    {
+      "id": 85937,
+      "anilistId": 101922,
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "popularity": 1020432,
+      "rank": 2,
+      "tmdbTitle": "Demon Slayer: Kimetsu no Yaiba"
+    },
+    {
+      "id": 95479,
+      "anilistId": 113415,
+      "title": "JUJUTSU KAISEN",
+      "popularity": 1003091,
+      "rank": 3,
+      "tmdbTitle": "JUJUTSU KAISEN"
+    },
+    {
+      "id": 13916,
+      "anilistId": 1535,
+      "title": "Death Note",
+      "popularity": 989089,
+      "rank": 4,
+      "tmdbTitle": "Death Note"
+    },
+    {
+      "id": 65930,
+      "anilistId": 21459,
+      "title": "My Hero Academia",
+      "popularity": 895217,
+      "rank": 5,
+      "tmdbTitle": "My Hero Academia"
+    },
+    {
+      "id": 46298,
+      "anilistId": 11061,
+      "title": "Hunter x Hunter (2011)",
+      "popularity": 862704,
+      "rank": 6,
+      "tmdbTitle": "Hunter x Hunter"
+    },
+    {
+      "id": 63926,
+      "anilistId": 21087,
+      "title": "One-Punch Man",
+      "popularity": 784265,
+      "rank": 7,
+      "tmdbTitle": "One-Punch Man"
+    },
+    {
+      "id": 37854,
+      "anilistId": 21,
+      "title": "ONE PIECE",
+      "popularity": 774839,
+      "rank": 8,
+      "tmdbTitle": "One Piece"
+    },
+    {
+      "id": 61374,
+      "anilistId": 20605,
+      "title": "Tokyo Ghoul",
+      "popularity": 759136,
+      "rank": 9,
+      "tmdbTitle": "Tokyo Ghoul"
+    },
+    {
+      "id": 31911,
+      "anilistId": 5114,
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "popularity": 748518,
+      "rank": 10,
+      "tmdbTitle": "Fullmetal Alchemist: Brotherhood"
+    },
+    {
+      "id": 46260,
+      "anilistId": 20,
+      "title": "Naruto",
+      "popularity": 746065,
+      "rank": 11,
+      "tmdbTitle": "Naruto"
+    },
+    {
+      "id": 45782,
+      "anilistId": 11757,
+      "title": "Sword Art Online",
+      "popularity": 737144,
+      "rank": 12,
+      "tmdbTitle": "Sword Art Online"
+    },
+    {
+      "id": 114410,
+      "anilistId": 127230,
+      "title": "Chainsaw Man",
+      "popularity": 658510,
+      "rank": 13,
+      "tmdbTitle": "Chainsaw Man"
+    },
+    {
+      "id": 83097,
+      "anilistId": 101759,
+      "title": "The Promised Neverland",
+      "popularity": 646535,
+      "rank": 14,
+      "tmdbTitle": "The Promised Neverland"
+    },
+    {
+      "id": 67075,
+      "anilistId": 21507,
+      "title": "Mob Psycho 100",
+      "popularity": 643079,
+      "rank": 15,
+      "tmdbTitle": "Mob Psycho 100"
+    },
+    {
+      "id": 65942,
+      "anilistId": 21355,
+      "title": "Re:ZERO -Starting Life in Another World-",
+      "popularity": 642640,
+      "rank": 16,
+      "tmdbTitle": "Re:ZERO -Starting Life in Another World-"
+    },
+    {
+      "id": 62110,
+      "anilistId": 20755,
+      "title": "Assassination Classroom",
+      "popularity": 642565,
+      "rank": 17,
+      "tmdbTitle": "Assassination Classroom"
+    },
+    {
+      "id": 61663,
+      "anilistId": 20665,
+      "title": "Your lie in April",
+      "popularity": 628824,
+      "rank": 18,
+      "tmdbTitle": "Your Lie in April"
+    },
+    {
+      "id": 31910,
+      "anilistId": 1735,
+      "title": "Naruto: Shippuden",
+      "popularity": 627147,
+      "rank": 19,
+      "tmdbTitle": "Naruto Shippūden"
+    },
+    {
+      "id": 65249,
+      "anilistId": 21234,
+      "title": "ERASED",
+      "popularity": 619747,
+      "rank": 20,
+      "tmdbTitle": "ERASED"
+    },
+    {
+      "id": 42509,
+      "anilistId": 9253,
+      "title": "Steins;Gate",
+      "popularity": 610716,
+      "rank": 21,
+      "tmdbTitle": "Steins;Gate"
+    },
+    {
+      "id": 73223,
+      "anilistId": 97940,
+      "title": "Black Clover",
+      "popularity": 610344,
+      "rank": 22,
+      "tmdbTitle": "Black Clover"
+    },
+    {
+      "id": 60863,
+      "anilistId": 20464,
+      "title": "HAIKYU!!",
+      "popularity": 596647,
+      "rank": 23,
+      "tmdbTitle": "Haikyu!!"
+    },
+    {
+      "id": 82739,
+      "anilistId": 101291,
+      "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "popularity": 595814,
+      "rank": 24,
+      "tmdbTitle": "Rascal Does Not Dream of Bunny Girl Senpai"
+    },
+    {
+      "id": 120089,
+      "anilistId": 140960,
+      "title": "SPY x FAMILY",
+      "popularity": 587515,
+      "rank": 25,
+      "tmdbTitle": "SPY x FAMILY"
+    },
+    {
+      "id": 83121,
+      "anilistId": 101921,
+      "title": "Kaguya-sama: Love is War",
+      "popularity": 573733,
+      "rank": 26,
+      "tmdbTitle": "Kaguya-sama: Love Is War"
+    },
+    {
+      "id": 86031,
+      "anilistId": 105333,
+      "title": "Dr. STONE",
+      "popularity": 568996,
+      "rank": 27,
+      "tmdbTitle": "Dr. STONE"
+    },
+    {
+      "id": 88803,
+      "anilistId": 101348,
+      "title": "Vinland Saga",
+      "popularity": 564636,
+      "rank": 28,
+      "tmdbTitle": "Vinland Saga"
+    },
+    {
+      "id": 75214,
+      "anilistId": 21827,
+      "title": "Violet Evergarden",
+      "popularity": 561057,
+      "rank": 29,
+      "tmdbTitle": "Violet Evergarden"
+    },
+    {
+      "id": 110070,
+      "anilistId": 124080,
+      "title": "Horimiya",
+      "popularity": 560253,
+      "rank": 30,
+      "tmdbTitle": "Horimiya"
+    },
+    {
+      "id": 42916,
+      "anilistId": 4224,
+      "title": "Toradora!",
+      "popularity": 554741,
+      "rank": 31,
+      "tmdbTitle": "Toradora!"
+    },
+    {
+      "id": 61223,
+      "anilistId": 20613,
+      "title": "Akame ga Kill!",
+      "popularity": 552273,
+      "rank": 32,
+      "tmdbTitle": "Akame ga Kill!"
+    },
+    {
+      "id": 60808,
+      "anilistId": 19815,
+      "title": "No Game, No Life",
+      "popularity": 551779,
+      "rank": 33,
+      "tmdbTitle": "No Game No Life"
+    },
+    {
+      "id": 64710,
+      "anilistId": 20447,
+      "title": "Noragami",
+      "popularity": 549458,
+      "rank": 34,
+      "tmdbTitle": "Noragami"
+    },
+    {
+      "id": 30984,
+      "anilistId": 269,
+      "title": "Bleach",
+      "popularity": 541446,
+      "rank": 35,
+      "tmdbTitle": "Bleach"
+    },
+    {
+      "id": 62104,
+      "anilistId": 20789,
+      "title": "The Seven Deadly Sins",
+      "popularity": 541284,
+      "rank": 36,
+      "tmdbTitle": "The Seven Deadly Sins"
+    },
+    {
+      "id": 65844,
+      "anilistId": 21202,
+      "title": "KONOSUBA -God's blessing on this wonderful world!",
+      "popularity": 531884,
+      "rank": 37,
+      "tmdbTitle": "KONOSUBA - God's blessing on this wonderful world!"
+    },
+    {
+      "id": 31724,
+      "anilistId": 1575,
+      "title": "Code Geass: Lelouch of the Rebellion",
+      "popularity": 517310,
+      "rank": 38,
+      "tmdbTitle": "Code Geass: Lelouch of the Rebellion"
+    },
+    {
+      "id": 76121,
+      "anilistId": 99423,
+      "title": "DARLING in the FRANXX",
+      "popularity": 513223,
+      "rank": 39,
+      "tmdbTitle": "DARLING in the FRANXX"
+    },
+    {
+      "id": 61459,
+      "anilistId": 20623,
+      "title": "Parasyte -the maxim-",
+      "popularity": 512104,
+      "rank": 40,
+      "tmdbTitle": "Parasyte -the maxim-"
+    },
+    {
+      "id": 890,
+      "anilistId": 30,
+      "title": "Neon Genesis Evangelion",
+      "popularity": 509142,
+      "rank": 41,
+      "tmdbTitle": "Neon Genesis Evangelion"
+    },
+    {
+      "id": 209867,
+      "anilistId": 154587,
+      "title": "Frieren: Beyond Journey’s End",
+      "popularity": 504280,
+      "rank": 42,
+      "tmdbTitle": "Frieren: Beyond Journey's End"
+    },
+    {
+      "id": 88046,
+      "anilistId": 105310,
+      "title": "Fire Force",
+      "popularity": 496808,
+      "rank": 43,
+      "tmdbTitle": "Fire Force"
+    },
+    {
+      "id": 45790,
+      "anilistId": 14719,
+      "title": "JoJo's Bizarre Adventure (TV)",
+      "popularity": 492845,
+      "rank": 44,
+      "tmdbTitle": "JoJo's Bizarre Adventure"
+    },
+    {
+      "id": 30991,
+      "anilistId": 1,
+      "title": "Cowboy Bebop",
+      "popularity": 479117,
+      "rank": 45,
+      "tmdbTitle": "Cowboy Bebop"
+    },
+    {
+      "id": 82684,
+      "anilistId": 101280,
+      "title": "That Time I Got Reincarnated as a Slime",
+      "popularity": 478826,
+      "rank": 46,
+      "tmdbTitle": "That Time I Got Reincarnated as a Slime"
+    },
+    {
+      "id": 61901,
+      "anilistId": 20931,
+      "title": "Death Parade",
+      "popularity": 476461,
+      "rank": 47,
+      "tmdbTitle": "Death Parade"
+    },
+    {
+      "id": 94664,
+      "anilistId": 108465,
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "popularity": 475977,
+      "rank": 48,
+      "tmdbTitle": "Mushoku Tensei: Jobless Reincarnation"
+    },
+    {
+      "id": 83095,
+      "anilistId": 99263,
+      "title": "The Rising of the Shield Hero",
+      "popularity": 472789,
+      "rank": 49,
+      "tmdbTitle": "The Rising of the Shield Hero"
+    },
+    {
+      "id": 38464,
+      "anilistId": 9919,
+      "title": "Blue Exorcist",
+      "popularity": 469949,
+      "rank": 50,
+      "tmdbTitle": "Blue Exorcist"
+    },
+    {
+      "id": 127532,
+      "anilistId": 151807,
+      "title": "Solo Leveling",
+      "popularity": 467601,
+      "rank": 51,
+      "tmdbTitle": "Solo Leveling"
+    },
+    {
+      "id": 72305,
+      "anilistId": 98314,
+      "title": "Kakegurui",
+      "popularity": 465000,
+      "rank": 52,
+      "tmdbTitle": "Kakegurui"
+    },
+    {
+      "id": 72517,
+      "anilistId": 98659,
+      "title": "Classroom of the Elite",
+      "popularity": 460845,
+      "rank": 53,
+      "tmdbTitle": "Classroom of the Elite"
+    },
+    {
+      "id": 105009,
+      "anilistId": 120120,
+      "title": "Tokyo Revengers",
+      "popularity": 457513,
+      "rank": 54,
+      "tmdbTitle": "Tokyo Revengers"
+    },
+    {
+      "id": 42942,
+      "anilistId": 6547,
+      "title": "Angel Beats!",
+      "popularity": 452121,
+      "rank": 55,
+      "tmdbTitle": "Angel Beats!"
+    },
+    {
+      "id": 123249,
+      "anilistId": 132405,
+      "title": "My Dress-Up Darling",
+      "popularity": 447209,
+      "rank": 56,
+      "tmdbTitle": "My Dress-Up Darling"
+    },
+    {
+      "id": 63145,
+      "anilistId": 20997,
+      "title": "Charlotte",
+      "popularity": 444741,
+      "rank": 57,
+      "tmdbTitle": "Charlotte"
+    },
+    {
+      "id": 46671,
+      "anilistId": 10620,
+      "title": "The Future Diary",
+      "popularity": 440406,
+      "rank": 58,
+      "tmdbTitle": "The Future Diary"
+    },
+    {
+      "id": 65931,
+      "anilistId": 21311,
+      "title": "Bungo Stray Dogs",
+      "popularity": 430312,
+      "rank": 59,
+      "tmdbTitle": "Bungo Stray Dogs"
+    },
+    {
+      "id": 60728,
+      "anilistId": 18679,
+      "title": "Kill la Kill",
+      "popularity": 423227,
+      "rank": 60,
+      "tmdbTitle": "Kill la Kill"
+    },
+    {
+      "id": 64196,
+      "anilistId": 20832,
+      "title": "Overlord",
+      "popularity": 416220,
+      "rank": 61,
+      "tmdbTitle": "Overlord"
+    },
+    {
+      "id": 72636,
+      "anilistId": 97986,
+      "title": "Made in Abyss",
+      "popularity": 415712,
+      "rank": 62,
+      "tmdbTitle": "Made in Abyss"
+    },
+    {
+      "id": 62273,
+      "anilistId": 20923,
+      "title": "Food Wars!",
+      "popularity": 410713,
+      "rank": 63,
+      "tmdbTitle": "Food Wars! Shokugeki no Soma"
+    },
+    {
+      "id": 62745,
+      "anilistId": 20920,
+      "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+      "popularity": 406377,
+      "rank": 64,
+      "tmdbTitle": "Is It Wrong to Try to Pick Up Girls in a Dungeon?"
+    },
+    {
+      "id": 37305,
+      "anilistId": 3588,
+      "title": "Soul Eater",
+      "popularity": 404569,
+      "rank": 65,
+      "tmdbTitle": "Soul Eater"
+    },
+    {
+      "id": 45997,
+      "anilistId": 15809,
+      "title": "The Devil is a Part-Timer!",
+      "popularity": 403642,
+      "rank": 66,
+      "tmdbTitle": "The Devil Is a Part-Timer!"
+    },
+    {
+      "id": 240411,
+      "anilistId": 171018,
+      "title": "DAN DA DAN",
+      "popularity": 403287,
+      "rank": 67,
+      "tmdbTitle": "Dan Da Dan"
+    },
+    {
+      "id": 39434,
+      "anilistId": 9989,
+      "title": "Anohana: The Flower We Saw That Day",
+      "popularity": 401573,
+      "rank": 68,
+      "tmdbTitle": "Anohana: The Flower We Saw That Day"
+    },
+    {
+      "id": 42589,
+      "anilistId": 11111,
+      "title": "Another",
+      "popularity": 393909,
+      "rank": 69,
+      "tmdbTitle": "Another"
+    },
+    {
+      "id": 65676,
+      "anilistId": 14813,
+      "title": "My Teen Romantic Comedy SNAFU",
+      "popularity": 392834,
+      "rank": 70,
+      "tmdbTitle": "My Teen Romantic Comedy SNAFU"
+    },
+    {
+      "id": 21729,
+      "anilistId": 2001,
+      "title": "Gurren Lagann",
+      "popularity": 392086,
+      "rank": 71,
+      "tmdbTitle": "Gurren Lagann"
+    },
+    {
+      "id": 46261,
+      "anilistId": 6702,
+      "title": "Fairy Tail",
+      "popularity": 389122,
+      "rank": 72,
+      "tmdbTitle": "Fairy Tail"
+    },
+    {
+      "id": 83100,
+      "anilistId": 101347,
+      "title": "Dororo",
+      "popularity": 383996,
+      "rank": 73,
+      "tmdbTitle": "Dororo"
+    },
+    {
+      "id": 117465,
+      "anilistId": 128893,
+      "title": "Hell’s Paradise",
+      "popularity": 376903,
+      "rank": 74,
+      "tmdbTitle": "Hell's Paradise"
+    },
+    {
+      "id": 43865,
+      "anilistId": 13601,
+      "title": "PSYCHO-PASS",
+      "popularity": 363837,
+      "rank": 75,
+      "tmdbTitle": "Psycho-Pass"
+    },
+    {
+      "id": 45501,
+      "anilistId": 14741,
+      "title": "Love, Chunibyo & Other Delusions",
+      "popularity": 362514,
+      "rank": 76,
+      "tmdbTitle": "Love, Chunibyo & Other Delusions!"
+    },
+    {
+      "id": 65329,
+      "anilistId": 12189,
+      "title": "Hyouka",
+      "popularity": 359652,
+      "rank": 77,
+      "tmdbTitle": "Hyouka"
+    },
+    {
+      "id": 45845,
+      "anilistId": 10087,
+      "title": "Fate/Zero",
+      "popularity": 354873,
+      "rank": 78,
+      "tmdbTitle": "Fate/Zero"
+    },
+    {
+      "id": 30981,
+      "anilistId": 19,
+      "title": "Monster",
+      "popularity": 354526,
+      "rank": 79,
+      "tmdbTitle": "Monster"
+    },
+    {
+      "id": 46195,
+      "anilistId": 5081,
+      "title": "Bakemonogatari",
+      "popularity": 350130,
+      "rank": 80,
+      "tmdbTitle": "Monogatari"
+    },
+    {
+      "id": 220542,
+      "anilistId": 161645,
+      "title": "The Apothecary Diaries",
+      "popularity": 349717,
+      "rank": 81,
+      "tmdbTitle": "The Apothecary Diaries"
+    },
+    {
+      "id": 97860,
+      "anilistId": 115230,
+      "title": "Tower of God",
+      "popularity": 343015,
+      "rank": 82,
+      "tmdbTitle": "Tower of God"
+    },
+    {
+      "id": 203737,
+      "anilistId": 150672,
+      "title": "OSHI NO KO",
+      "popularity": 340691,
+      "rank": 83,
+      "tmdbTitle": "【OSHI NO KO】"
+    },
+    {
+      "id": 100565,
+      "anilistId": 116589,
+      "title": "86 EIGHTY-SIX",
+      "popularity": 337974,
+      "rank": 84,
+      "tmdbTitle": "86 EIGHTY-SIX"
+    },
+    {
+      "id": 131041,
+      "anilistId": 137822,
+      "title": "BLUE LOCK",
+      "popularity": 337579,
+      "rank": 85,
+      "tmdbTitle": "BLUE LOCK"
+    },
+    {
+      "id": 62255,
+      "anilistId": 20829,
+      "title": "Seraph of the End: Vampire Reign",
+      "popularity": 337143,
+      "rank": 86,
+      "tmdbTitle": "Seraph of the End"
+    },
+    {
+      "id": 69291,
+      "anilistId": 21776,
+      "title": "Miss Kobayashi's Dragon Maid",
+      "popularity": 336084,
+      "rank": 87,
+      "tmdbTitle": "Miss Kobayashi's Dragon Maid"
+    },
+    {
+      "id": 78457,
+      "anilistId": 99578,
+      "title": "Wotakoi: Love is Hard for Otaku",
+      "popularity": 335968,
+      "rank": 88,
+      "tmdbTitle": "Wotakoi: Love Is Hard for Otaku"
+    },
+    {
+      "id": 39218,
+      "anilistId": 9756,
+      "title": "Puella Magi Madoka Magica",
+      "popularity": 335835,
+      "rank": 89,
+      "tmdbTitle": "Puella Magi Madoka Magica"
+    },
+    {
+      "id": 84669,
+      "anilistId": 103572,
+      "title": "The Quintessential Quintuplets",
+      "popularity": 333852,
+      "rank": 90,
+      "tmdbTitle": "The Quintessential Quintuplets"
+    },
+    {
+      "id": 123876,
+      "anilistId": 133965,
+      "title": "Komi Can’t Communicate",
+      "popularity": 329966,
+      "rank": 91,
+      "tmdbTitle": "Komi Can't Communicate"
+    },
+    {
+      "id": 119495,
+      "anilistId": 130298,
+      "title": "The Eminence in Shadow",
+      "popularity": 329006,
+      "rank": 92,
+      "tmdbTitle": "The Eminence in Shadow"
+    },
+    {
+      "id": 97525,
+      "anilistId": 114535,
+      "title": "To Your Eternity",
+      "popularity": 325245,
+      "rank": 93,
+      "tmdbTitle": "To Your Eternity"
+    },
+    {
+      "id": 45950,
+      "anilistId": 11617,
+      "title": "High School DxD",
+      "popularity": 323142,
+      "rank": 94,
+      "tmdbTitle": "High School DxD"
+    },
+    {
+      "id": 85991,
+      "anilistId": 105334,
+      "title": "Fruits Basket (2019)",
+      "popularity": 318693,
+      "rank": 95,
+      "tmdbTitle": "Fruits Basket"
+    },
+    {
+      "id": 80564,
+      "anilistId": 100388,
+      "title": "BANANA FISH",
+      "popularity": 315502,
+      "rank": 96,
+      "tmdbTitle": "Banana Fish"
+    },
+    {
+      "id": 96316,
+      "anilistId": 113813,
+      "title": "Rent-a-Girlfriend",
+      "popularity": 314785,
+      "rank": 97,
+      "tmdbTitle": "Rent-a-Girlfriend"
+    },
+    {
+      "id": 82591,
+      "anilistId": 101165,
+      "title": "GOBLIN SLAYER",
+      "popularity": 310756,
+      "rank": 98,
+      "tmdbTitle": "Goblin Slayer"
+    },
+    {
+      "id": 24835,
+      "anilistId": 2167,
+      "title": "Clannad",
+      "popularity": 308210,
+      "rank": 99,
+      "tmdbTitle": "Clannad"
+    },
+    {
+      "id": 99778,
+      "anilistId": 116006,
+      "title": "The God of High School",
+      "popularity": 305481,
+      "rank": 100,
+      "tmdbTitle": "The God of High School"
+    },
+    {
+      "id": 57041,
+      "anilistId": 918,
+      "title": "Gintama",
+      "popularity": 303320,
+      "rank": 101,
+      "tmdbTitle": "Gintama"
+    },
+    {
+      "id": 204832,
+      "anilistId": 151801,
+      "title": "MASHLE: MAGIC AND MUSCLES",
+      "popularity": 301521,
+      "rank": 102,
+      "tmdbTitle": "MASHLE: MAGIC AND MUSCLES"
+    },
+    {
+      "id": 42410,
+      "anilistId": 6746,
+      "title": "Durarara!!",
+      "popularity": 299507,
+      "rank": 103,
+      "tmdbTitle": "Durarara!!"
+    },
+    {
+      "id": 61421,
+      "anilistId": 20661,
+      "title": "Terror in Resonance",
+      "popularity": 298619,
+      "rank": 104,
+      "tmdbTitle": "Terror in Resonance"
+    },
+    {
+      "id": 207468,
+      "anilistId": 153288,
+      "title": "Kaiju No. 8",
+      "popularity": 294981,
+      "rank": 105,
+      "tmdbTitle": "Kaiju No. 8"
+    },
+    {
+      "id": 65648,
+      "anilistId": 7054,
+      "title": "Maid-Sama!",
+      "popularity": 294793,
+      "rank": 106,
+      "tmdbTitle": "Maid Sama!"
+    },
+    {
+      "id": 45783,
+      "anilistId": 11771,
+      "title": "Kuroko's Basketball",
+      "popularity": 293843,
+      "rank": 107,
+      "tmdbTitle": "Kuroko's Basketball"
+    },
+    {
+      "id": 138357,
+      "anilistId": 141391,
+      "title": "Call of the Night",
+      "popularity": 293645,
+      "rank": 108,
+      "tmdbTitle": "Call of the Night"
+    },
+    {
+      "id": 56998,
+      "anilistId": 8074,
+      "title": "High School of the Dead",
+      "popularity": 293439,
+      "rank": 109,
+      "tmdbTitle": "High School of the Dead"
+    },
+    {
+      "id": 111255,
+      "anilistId": 124845,
+      "title": "WONDER EGG PRIORITY",
+      "popularity": 289953,
+      "rank": 110,
+      "tmdbTitle": "Wonder Egg Priority"
+    },
+    {
+      "id": 69346,
+      "anilistId": 21613,
+      "title": "Saga of Tanya the Evil",
+      "popularity": 288352,
+      "rank": 111,
+      "tmdbTitle": "Saga of Tanya the Evil"
+    },
+    {
+      "id": 1063,
+      "anilistId": 205,
+      "title": "Samurai Champloo",
+      "popularity": 287227,
+      "rank": 112,
+      "tmdbTitle": "Samurai Champloo"
+    },
+    {
+      "id": 42253,
+      "anilistId": 5680,
+      "title": "K-ON!",
+      "popularity": 286538,
+      "rank": 113,
+      "tmdbTitle": "K-ON!"
+    },
+    {
+      "id": 61695,
+      "anilistId": 18153,
+      "title": "Beyond the Boundary",
+      "popularity": 284696,
+      "rank": 114,
+      "tmdbTitle": "Beyond the Boundary"
+    },
+    {
+      "id": 50325,
+      "anilistId": 13759,
+      "title": "The Pet Girl of Sakurasou",
+      "popularity": 283089,
+      "rank": 115,
+      "tmdbTitle": "The Pet Girl of Sakurasou"
+    },
+    {
+      "id": 42671,
+      "anilistId": 226,
+      "title": "Elfen Lied",
+      "popularity": 282893,
+      "rank": 116,
+      "tmdbTitle": "Elfen Lied"
+    },
+    {
+      "id": 119100,
+      "anilistId": 130003,
+      "title": "BOCCHI THE ROCK!",
+      "popularity": 276267,
+      "rank": 117,
+      "tmdbTitle": "BOCCHI THE ROCK!"
+    },
+    {
+      "id": 97617,
+      "anilistId": 112301,
+      "title": "The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants",
+      "popularity": 274916,
+      "rank": 118,
+      "tmdbTitle": "The Misfit of Demon King Academy"
+    },
+    {
+      "id": 62640,
+      "anilistId": 18897,
+      "title": "Nisekoi",
+      "popularity": 274008,
+      "rank": 119,
+      "tmdbTitle": "Nisekoi"
+    },
+    {
+      "id": 105556,
+      "anilistId": 120697,
+      "title": "DON'T TOY WITH ME, MISS NAGATORO",
+      "popularity": 274007,
+      "rank": 120,
+      "tmdbTitle": "DON'T TOY WITH ME, MISS NAGATORO"
+    },
+    {
+      "id": 256721,
+      "anilistId": 178025,
+      "title": "Gachiakuta",
+      "popularity": 273113,
+      "rank": 121,
+      "tmdbTitle": "Gachiakuta"
+    },
+    {
+      "id": 67389,
+      "anilistId": 17895,
+      "title": "Golden Time",
+      "popularity": 272912,
+      "rank": 122,
+      "tmdbTitle": "Golden Time"
+    },
+    {
+      "id": 37863,
+      "anilistId": 121,
+      "title": "Fullmetal Alchemist",
+      "popularity": 272656,
+      "rank": 123,
+      "tmdbTitle": "Fullmetal Alchemist"
+    },
+    {
+      "id": 61415,
+      "anilistId": 19603,
+      "title": "Fate/stay night: Unlimited Blade Works",
+      "popularity": 271129,
+      "rank": 124,
+      "tmdbTitle": "Fate/stay night [Unlimited Blade Works]"
+    },
+    {
+      "id": 46041,
+      "anilistId": 14227,
+      "title": "My Little Monster",
+      "popularity": 268115,
+      "rank": 125,
+      "tmdbTitle": "My Little Monster"
+    },
+    {
+      "id": 50712,
+      "anilistId": 4898,
+      "title": "Black Butler",
+      "popularity": 266572,
+      "rank": 126,
+      "tmdbTitle": "Black Butler"
+    },
+    {
+      "id": 12971,
+      "anilistId": 813,
+      "title": "Dragon Ball Z",
+      "popularity": 266255,
+      "rank": 127,
+      "tmdbTitle": "Dragon Ball Z"
+    },
+    {
+      "id": 60833,
+      "anilistId": 20458,
+      "title": "The Irregular at Magic High School",
+      "popularity": 265729,
+      "rank": 128,
+      "tmdbTitle": "The Irregular at Magic High School"
+    },
+    {
+      "id": 62450,
+      "anilistId": 20872,
+      "title": "Plastic Memories",
+      "popularity": 265212,
+      "rank": 129,
+      "tmdbTitle": "Plastic Memories"
+    },
+    {
+      "id": 1043,
+      "anilistId": 853,
+      "title": "Ouran High School Host Club",
+      "popularity": 264380,
+      "rank": 130,
+      "tmdbTitle": "Ouran High School Host Club"
+    },
+    {
+      "id": 90937,
+      "anilistId": 107660,
+      "title": "BEASTARS",
+      "popularity": 262931,
+      "rank": 131,
+      "tmdbTitle": "BEASTARS"
+    },
+    {
+      "id": 1087,
+      "anilistId": 339,
+      "title": "Serial Experiments Lain",
+      "popularity": 261204,
+      "rank": 132,
+      "tmdbTitle": "Serial Experiments Lain"
+    },
+    {
+      "id": 12598,
+      "anilistId": 889,
+      "title": "Black Lagoon",
+      "popularity": 258900,
+      "rank": 133,
+      "tmdbTitle": "Black Lagoon"
+    },
+    {
+      "id": 68854,
+      "anilistId": 6045,
+      "title": "Kimi ni Todoke: From Me to You",
+      "popularity": 258805,
+      "rank": 134,
+      "tmdbTitle": "From Me to You: Kimi ni Todoke"
+    },
+    {
+      "id": 64706,
+      "anilistId": 20807,
+      "title": "Prison School",
+      "popularity": 254804,
+      "rank": 135,
+      "tmdbTitle": "Prison School"
+    },
+    {
+      "id": 42503,
+      "anilistId": 6880,
+      "title": "Deadman Wonderland",
+      "popularity": 254775,
+      "rank": 136,
+      "tmdbTitle": "Deadman Wonderland"
+    },
+    {
+      "id": 100049,
+      "anilistId": 116267,
+      "title": "TONIKAWA: Over The Moon For You",
+      "popularity": 253573,
+      "rank": 137,
+      "tmdbTitle": "TONIKAWA: Over the Moon for You"
+    },
+    {
+      "id": 46004,
+      "anilistId": 15583,
+      "title": "Date A Live",
+      "popularity": 253534,
+      "rank": 138,
+      "tmdbTitle": "Date A Live"
+    },
+    {
+      "id": 67154,
+      "anilistId": 21092,
+      "title": "Chivalry of a Failed Knight",
+      "popularity": 252477,
+      "rank": 139,
+      "tmdbTitle": "Chivalry of a Failed Knight"
+    },
+    {
+      "id": 73833,
+      "anilistId": 98436,
+      "title": "The Ancient Magus' Bride",
+      "popularity": 251320,
+      "rank": 140,
+      "tmdbTitle": "The Ancient Magus' Bride"
+    },
+    {
+      "id": 69295,
+      "anilistId": 21857,
+      "title": "Masamune-kun's Revenge",
+      "popularity": 250339,
+      "rank": 141,
+      "tmdbTitle": "Masamune-kun's Revenge"
+    },
+    {
+      "id": 62602,
+      "anilistId": 20596,
+      "title": "Blue Spring Ride",
+      "popularity": 250220,
+      "rank": 142,
+      "tmdbTitle": "Blue Spring Ride"
+    },
+    {
+      "id": 217766,
+      "anilistId": 159831,
+      "title": "Zom 100: Bucket List of the Dead",
+      "popularity": 249591,
+      "rank": 143,
+      "tmdbTitle": "Zom 100: Bucket List of the Dead"
+    },
+    {
+      "id": 44684,
+      "anilistId": 10165,
+      "title": "Nichijou - My Ordinary Life",
+      "popularity": 246259,
+      "rank": 144,
+      "tmdbTitle": "Nichijou: My Ordinary Life"
+    },
+    {
+      "id": 43125,
+      "anilistId": 10793,
+      "title": "Guilty Crown",
+      "popularity": 245862,
+      "rank": 145,
+      "tmdbTitle": "Guilty Crown"
+    },
+    {
+      "id": 95269,
+      "anilistId": 108463,
+      "title": "Toilet-bound Hanako-kun",
+      "popularity": 243390,
+      "rank": 146,
+      "tmdbTitle": "Toilet-Bound Hanako-kun"
+    },
+    {
+      "id": 60846,
+      "anilistId": 17265,
+      "title": "Log Horizon",
+      "popularity": 242962,
+      "rank": 147,
+      "tmdbTitle": "Log Horizon"
+    },
+    {
+      "id": 79166,
+      "anilistId": 100922,
+      "title": "Grand Blue Dreaming",
+      "popularity": 242160,
+      "rank": 148,
+      "tmdbTitle": "Grand Blue Dreaming"
+    },
+    {
+      "id": 12609,
+      "anilistId": 223,
+      "title": "Dragon Ball",
+      "popularity": 241201,
+      "rank": 149,
+      "tmdbTitle": "Dragon Ball"
+    },
+    {
+      "id": 66958,
+      "anilistId": 21647,
+      "title": "Orange",
+      "popularity": 241074,
+      "rank": 150,
+      "tmdbTitle": "Orange"
+    },
+    {
+      "id": 110309,
+      "anilistId": 124153,
+      "title": "SK8 the Infinity",
+      "popularity": 239295,
+      "rank": 151,
+      "tmdbTitle": "SK8 the Infinity"
+    },
+    {
+      "id": 49471,
+      "anilistId": 16592,
+      "title": "Danganronpa: The Animation",
+      "popularity": 237665,
+      "rank": 152,
+      "tmdbTitle": "Danganronpa: The Animation"
+    },
+    {
+      "id": 86034,
+      "anilistId": 100668,
+      "title": "Arifureta: From Commonplace to World's Strongest",
+      "popularity": 237536,
+      "rank": 153,
+      "tmdbTitle": "Arifureta: From Commonplace to World's Strongest"
+    },
+    {
+      "id": 60654,
+      "anilistId": 14513,
+      "title": "Magi: The Labyrinth of Magic",
+      "popularity": 237381,
+      "rank": 154,
+      "tmdbTitle": "Magi"
+    },
+    {
+      "id": 68129,
+      "anilistId": 21709,
+      "title": "Yuri!!! on ICE",
+      "popularity": 235614,
+      "rank": 155,
+      "tmdbTitle": "Yuri!!! on Ice"
+    },
+    {
+      "id": 207784,
+      "anilistId": 153518,
+      "title": "Delicious in Dungeon",
+      "popularity": 235514,
+      "rank": 156,
+      "tmdbTitle": "Delicious in Dungeon"
+    },
+    {
+      "id": 62327,
+      "anilistId": 20727,
+      "title": "Blood Blockade Battlefront",
+      "popularity": 235134,
+      "rank": 157,
+      "tmdbTitle": "Blood Blockade Battlefront"
+    },
+    {
+      "id": 117933,
+      "anilistId": 129201,
+      "title": "Summer Time Rendering",
+      "popularity": 233520,
+      "rank": 158,
+      "tmdbTitle": "Summer Time Rendering"
+    },
+    {
+      "id": 112613,
+      "anilistId": 113717,
+      "title": "Ranking of Kings",
+      "popularity": 229826,
+      "rank": 159,
+      "tmdbTitle": "Ranking of Kings"
+    },
+    {
+      "id": 70881,
+      "anilistId": 97938,
+      "title": "Boruto: Naruto Next Generations",
+      "popularity": 229636,
+      "rank": 160,
+      "tmdbTitle": "Boruto: Naruto Next Generations"
+    },
+    {
+      "id": 83103,
+      "anilistId": 103139,
+      "title": "Domestic Girlfriend",
+      "popularity": 228165,
+      "rank": 161,
+      "tmdbTitle": "Domestic Girlfriend"
+    },
+    {
+      "id": 78102,
+      "anilistId": 21127,
+      "title": "Steins;Gate 0",
+      "popularity": 228015,
+      "rank": 162,
+      "tmdbTitle": "Steins;Gate 0"
+    },
+    {
+      "id": 61379,
+      "anilistId": 20668,
+      "title": "Monthly Girls' Nozaki-kun",
+      "popularity": 226325,
+      "rank": 163,
+      "tmdbTitle": "Monthly Girls' Nozaki-kun"
+    },
+    {
+      "id": 62715,
+      "anilistId": 21175,
+      "title": "Dragon Ball Super",
+      "popularity": 224811,
+      "rank": 164,
+      "tmdbTitle": "Dragon Ball Super"
+    },
+    {
+      "id": 271607,
+      "anilistId": 181444,
+      "title": "The Fragrant Flower Blooms With Dignity",
+      "popularity": 224545,
+      "rank": 165,
+      "tmdbTitle": "The Fragrant Flower Blooms with Dignity"
+    },
+    {
+      "id": 115694,
+      "anilistId": 127911,
+      "title": "Shikimori's Not Just a Cutie",
+      "popularity": 223558,
+      "rank": 166,
+      "tmdbTitle": "Shikimori's Not Just a Cutie"
+    },
+    {
+      "id": 61461,
+      "anilistId": 20770,
+      "title": "Yona of the Dawn",
+      "popularity": 222874,
+      "rank": 167,
+      "tmdbTitle": "Yona of the Dawn"
+    },
+    {
+      "id": 80477,
+      "anilistId": 99629,
+      "title": "Angels of Death",
+      "popularity": 222804,
+      "rank": 168,
+      "tmdbTitle": "Angels of Death"
+    },
+    {
+      "id": 208891,
+      "anilistId": 155783,
+      "title": "Tengoku Daimakyo",
+      "popularity": 219753,
+      "rank": 169,
+      "tmdbTitle": "Tengoku Daimakyo"
+    },
+    {
+      "id": 65336,
+      "anilistId": 21366,
+      "title": "March comes in like a lion",
+      "popularity": 218490,
+      "rank": 170,
+      "tmdbTitle": "March Comes In Like a Lion"
+    },
+    {
+      "id": 235758,
+      "anilistId": 162804,
+      "title": "Alya Sometimes Hides Her Feelings in Russian",
+      "popularity": 217185,
+      "rank": 171,
+      "tmdbTitle": "Alya Sometimes Hides Her Feelings in Russian"
+    },
+    {
+      "id": 154494,
+      "anilistId": 143270,
+      "title": "Lycoris Recoil",
+      "popularity": 216910,
+      "rank": 172,
+      "tmdbTitle": "Lycoris Recoil"
+    },
+    {
+      "id": 121964,
+      "anilistId": 131646,
+      "title": "The Case Study of Vanitas",
+      "popularity": 216397,
+      "rank": 173,
+      "tmdbTitle": "The Case Study of Vanitas"
+    },
+    {
+      "id": 208067,
+      "anilistId": 154965,
+      "title": "My Love Story with Yamada-kun at Lv999",
+      "popularity": 215247,
+      "rank": 174,
+      "tmdbTitle": "My Love Story with Yamada-kun at Lv999"
+    },
+    {
+      "id": 88040,
+      "anilistId": 108430,
+      "title": "given",
+      "popularity": 215233,
+      "rank": 175,
+      "tmdbTitle": "given"
+    },
+    {
+      "id": 56568,
+      "anilistId": 877,
+      "title": "NANA",
+      "popularity": 214406,
+      "rank": 176,
+      "tmdbTitle": "NANA"
+    },
+    {
+      "id": 63323,
+      "anilistId": 20910,
+      "title": "SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist",
+      "popularity": 212370,
+      "rank": 177,
+      "tmdbTitle": "SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn't Exist"
+    },
+    {
+      "id": 118821,
+      "anilistId": 129898,
+      "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "popularity": 211731,
+      "rank": 178,
+      "tmdbTitle": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat"
+    },
+    {
+      "id": 80563,
+      "anilistId": 101004,
+      "title": "How NOT to Summon a Demon Lord",
+      "popularity": 211617,
+      "rank": 179,
+      "tmdbTitle": "How Not to Summon a Demon Lord"
+    },
+    {
+      "id": 42821,
+      "anilistId": 1210,
+      "title": "Welcome to the N-H-K",
+      "popularity": 209590,
+      "rank": 180,
+      "tmdbTitle": "Welcome to the N-H-K"
+    },
+    {
+      "id": 65950,
+      "anilistId": 21421,
+      "title": "Kiznaiver",
+      "popularity": 206831,
+      "rank": 181,
+      "tmdbTitle": "Kiznaiver"
+    },
+    {
+      "id": 70637,
+      "anilistId": 21700,
+      "title": "Akashic Records of Bastard Magic Instructor",
+      "popularity": 206199,
+      "rank": 182,
+      "tmdbTitle": "Akashic Records of Bastard Magic Instructor"
+    },
+    {
+      "id": 93256,
+      "anilistId": 105156,
+      "title": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
+      "popularity": 206148,
+      "rank": 183,
+      "tmdbTitle": "Cautious Hero: The Hero Is Overpowered but Overly Cautious"
+    },
+    {
+      "id": 42511,
+      "anilistId": 849,
+      "title": "The Melancholy of Haruhi Suzumiya",
+      "popularity": 205319,
+      "rank": 184,
+      "tmdbTitle": "The Melancholy of Haruhi Suzumiya"
+    },
+    {
+      "id": 80671,
+      "anilistId": 100977,
+      "title": "Cells at Work!",
+      "popularity": 205100,
+      "rank": 185,
+      "tmdbTitle": "Cells at Work!"
+    },
+    {
+      "id": 67043,
+      "anilistId": 21711,
+      "title": "91 Days",
+      "popularity": 202955,
+      "rank": 186,
+      "tmdbTitle": "91 Days"
+    },
+    {
+      "id": 63663,
+      "anilistId": 20994,
+      "title": "Gate",
+      "popularity": 202954,
+      "rank": 187,
+      "tmdbTitle": "Gate"
+    },
+    {
+      "id": 61460,
+      "anilistId": 20631,
+      "title": "TRINITY SEVEN",
+      "popularity": 202479,
+      "rank": 188,
+      "tmdbTitle": "Trinity Seven"
+    },
+    {
+      "id": 65945,
+      "anilistId": 21196,
+      "title": "Kabaneri of the Iron Fortress",
+      "popularity": 201884,
+      "rank": 189,
+      "tmdbTitle": "Kabaneri of the Iron Fortress"
+    },
+    {
+      "id": 205050,
+      "anilistId": 151970,
+      "title": "Shangri-La Frontier",
+      "popularity": 200152,
+      "rank": 190,
+      "tmdbTitle": "Shangri-La Frontier"
+    },
+    {
+      "id": 60834,
+      "anilistId": 20457,
+      "title": "Black Bullet",
+      "popularity": 199638,
+      "rank": 191,
+      "tmdbTitle": "Black Bullet"
+    },
+    {
+      "id": 223500,
+      "anilistId": 163270,
+      "title": "WIND BREAKER",
+      "popularity": 199076,
+      "rank": 192,
+      "tmdbTitle": "WIND BREAKER"
+    },
+    {
+      "id": 26867,
+      "anilistId": 457,
+      "title": "MUSHI-SHI",
+      "popularity": 198816,
+      "rank": 193,
+      "tmdbTitle": "Mushi-Shi"
+    },
+    {
+      "id": 45859,
+      "anilistId": 11843,
+      "title": "Daily Lives of High School Boys",
+      "popularity": 197695,
+      "rank": 194,
+      "tmdbTitle": "Daily Lives of High School Boys"
+    },
+    {
+      "id": 94404,
+      "anilistId": 105228,
+      "title": "Dorohedoro",
+      "popularity": 196024,
+      "rank": 195,
+      "tmdbTitle": "Dorohedoro"
+    },
+    {
+      "id": 30980,
+      "anilistId": 4654,
+      "title": "A Certain Magical Index",
+      "popularity": 195461,
+      "rank": 196,
+      "tmdbTitle": "A Certain Magical Index"
+    },
+    {
+      "id": 65944,
+      "anilistId": 21595,
+      "title": "Haven't You Heard? I'm Sakamoto",
+      "popularity": 194903,
+      "rank": 197,
+      "tmdbTitle": "Haven't You Heard? I'm Sakamoto"
+    },
+    {
+      "id": 45807,
+      "anilistId": 11887,
+      "title": "Kokoro Connect",
+      "popularity": 194695,
+      "rank": 198,
+      "tmdbTitle": "Kokoro Connect"
+    },
+    {
+      "id": 62568,
+      "anilistId": 20966,
+      "title": "Yamada and the Seven Witches",
+      "popularity": 194624,
+      "rank": 199,
+      "tmdbTitle": "Yamada-kun and the Seven Witches"
+    },
+    {
+      "id": 67676,
+      "anilistId": 98034,
+      "title": "The Disastrous Life of Saiki K. Season 2",
+      "popularity": 194451,
+      "rank": 200,
+      "tmdbTitle": "The Disastrous Life of Saiki K."
+    }
+  ]
+}
