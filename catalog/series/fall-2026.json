@@ -541,16 +541,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:284880",
-      "type": "series",
-      "name": "Duel Masters LOST",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/i7klsQKCFE9oQ66AnrBY0UGIy6j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vrP1OcW30lspdyd2nAkLwgestGz.jpg",
-      "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:293124",
       "type": "series",
       "name": "With Vengeance, Sincerely, Your Broken Saintess",
@@ -559,6 +549,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/3Yl6mfqbyRPRKCHBmWoqANKrxPw.jpg",
       "description": "Lua is a saintess candidate who possesses the power of healing. But her ability had one flaw: she could only heal others by transferring their wounds onto herself. Because of this, others bullied her, calling her the \"Fallen Saintess.\" But it didn't bother Lua because her best friend Arianne always stood up for her.\n\nOne day, Lua's crush, Commander Garrett, was on the brink of death from a beast attack. Lua healed him, which left her on the verge of death. When she woke up, she learned that all the credit was given to Arianne, and she finally saw her best friend's true color. Devastated, Lua is lost and helpless when the second prince appears in front of her with a tempting offer. What would happen to Lua as she begins her new life as a villainess?",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:284880",
+      "type": "series",
+      "name": "Duel Masters LOST",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/i7klsQKCFE9oQ66AnrBY0UGIy6j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vrP1OcW30lspdyd2nAkLwgestGz.jpg",
+      "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:330431",

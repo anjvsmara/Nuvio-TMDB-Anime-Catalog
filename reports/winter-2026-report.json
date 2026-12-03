@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:22:27.396Z",
+  "generatedAt": "2026-12-03T08:01:36.132Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 60,
   "matched": 36,
@@ -405,15 +405,15 @@
     },
     {
       "rank": 58,
-      "id": "tmdb:312822",
-      "title": "Playing Sister",
+      "id": "tmdb:308828",
+      "title": "CHOPPER's",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 59,
-      "id": "tmdb:308828",
-      "title": "CHOPPER's",
+      "id": "tmdb:312822",
+      "title": "Playing Sister",
       "anilistId": null,
       "popularity": null
     },

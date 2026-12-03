@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:22:14.072Z",
+  "generatedAt": "2026-12-03T08:01:23.123Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 68,
   "matched": 42,
@@ -384,15 +384,15 @@
     },
     {
       "rank": 55,
-      "id": "tmdb:284880",
-      "title": "Duel Masters LOST",
+      "id": "tmdb:293124",
+      "title": "With Vengeance, Sincerely, Your Broken Saintess",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 56,
-      "id": "tmdb:293124",
-      "title": "With Vengeance, Sincerely, Your Broken Saintess",
+      "id": "tmdb:284880",
+      "title": "Duel Masters LOST",
       "anilistId": null,
       "popularity": null
     },

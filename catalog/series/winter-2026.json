@@ -570,16 +570,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:312822",
-      "type": "series",
-      "name": "Playing Sister",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/co2Klo3rcKtkALR15IP0CwOhyjM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7NiF2Fbio0TlZXznmR5zFjjiIFf.jpg",
-      "description": "In the distant future, on the outskirts left behind by the rapid concentration of advanced science and technology in urban areas, lies a remote mountain village known as Kagami Village.\n\n\"Behave yourself, or a Double will come for you.\"\n\nSuch old folklore still lingers in this village.\n\nAkane Higure, a middle school student living in Kagami Village, has been eagerly awaiting the return of her older sister, Sui Higure, who is finally being discharged from the hospital after a year.\n\nHowever, not long after her sister comes home, Akane receives a single phone call.\n\n\"The girl at home with you… isn’t your sister.\"",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:308828",
       "type": "series",
       "name": "CHOPPER's",
@@ -587,6 +577,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/ypd37d9Q89Q8l86r3D8hh8WJnIn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o2FLPhVdkjrxUUEeuGsCHk9Fjeb.jpg",
       "description": "The mini anime will follow Chopper's daily life set in the real world.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312822",
+      "type": "series",
+      "name": "Playing Sister",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/co2Klo3rcKtkALR15IP0CwOhyjM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7NiF2Fbio0TlZXznmR5zFjjiIFf.jpg",
+      "description": "In the distant future, on the outskirts left behind by the rapid concentration of advanced science and technology in urban areas, lies a remote mountain village known as Kagami Village.\n\n\"Behave yourself, or a Double will come for you.\"\n\nSuch old folklore still lingers in this village.\n\nAkane Higure, a middle school student living in Kagami Village, has been eagerly awaiting the return of her older sister, Sui Higure, who is finally being discharged from the hospital after a year.\n\nHowever, not long after her sister comes home, Akane receives a single phone call.\n\n\"The girl at home with you… isn’t your sister.\"",
       "releaseInfo": "2026"
     },
     {
