@@ -14,7 +14,7 @@ async function details(rows){const out=[];for(let i=0;i<rows.length;i+=5)out.pus
 export async function build(){const year=new Date().getUTCFullYear();const outputs={};const catalogs=[{type:'series',id:'currently-airing',name:'Airing Now',extra:[]}];function add(type,id,name,rows){catalogs.push({type,id,name,extra:[]});outputs['catalog/'+type+'/'+id+'.json']={metas:rows.map(x=>meta(x,type))}}
 for(const s of seasons(year)){const rows=await details(await discover('tv',{'air_date.gte':s.start,'air_date.lte':s.end}));add('series',s.id,s.name,rows.filter(x=>seasonal(x,s)).sort((a,b)=>b.popularity-a.popularity))}
 for(const [kind,type,id,name] of [['tv','series','top-rated','Top Rated Anime'],['movie','movie','top-rated-movies','Top Rated Anime Movies']])add(type,id,name,await discover(kind,{'sort_by':'vote_average.desc','vote_count.gte':50},10));
-add('series','popular','Popular Anime',await discover('tv',{sort_by:'popularity.desc'},10));
+catalogs.push({type:'series',id:'popular',name:'Popular Anime',extra:[]});
 outputs['manifest.json']={id:'com.anjvsmara.nuvio.tmdb.anime.preview',version:'0.1.0',name:'TMDB Anime Catalog (Preview)',description:'Anime discovery powered by TMDB. Metadata resolved by configured addons.',types:['series','movie'],resources:['catalog'],catalogs};
 for(const [path,value] of Object.entries(outputs)){if(value.metas&&!value.metas.length)throw Error('Unexpected empty catalog '+path);if(value.metas?.some(x=>!x.name||!/^tmdb:\d+$/.test(x.id)))throw Error('Invalid meta '+path)}
 for(const [path,value] of Object.entries(outputs)){if(path.includes('/'))await mkdir(path.slice(0,path.lastIndexOf('/')),{recursive:true});await writeFile(path,JSON.stringify(value,null,2)+'\n')}}
