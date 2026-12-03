@@ -496,18 +496,8 @@
       "name": "Devils' Crest",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fA6eLsm6xEBK90IK3UNWoVPZBn7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
       "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:305313",
-      "type": "series",
-      "name": "Romelia War Chronicle",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xOhx5KpSAlrEbqsu9TaCdmdIb72.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
-      "description": "Victory over the Demon King should have been Romelia’s triumph. Instead, her fiance, Prince Henri, breaks off their engagement and sends her home in disgrace to a province in ruins. With no aid in sight, Romelia vows to raise an army, rebuild the ruined towns, and restore a struggling kingdom as new conflicts arise. The war may be over, but her story’s just begun.",
       "releaseInfo": "2026"
     },
     {
@@ -531,6 +521,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:305313",
+      "type": "series",
+      "name": "Romelia War Chronicle",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xOhx5KpSAlrEbqsu9TaCdmdIb72.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
+      "description": "Victory over the Demon King should have been Romelia’s triumph. Instead, her fiance, Prince Henri, breaks off their engagement and sends her home in disgrace to a province in ruins. With no aid in sight, Romelia vows to raise an army, rebuild the ruined towns, and restore a struggling kingdom as new conflicts arise. The war may be over, but her story’s just begun.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:316694",
       "type": "series",
       "name": "So What's Wrong with Getting Reborn as a Goblin?",
@@ -541,16 +541,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:293124",
-      "type": "series",
-      "name": "With Vengeance, Sincerely, Your Broken Saintess",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hAjtpAeDK389pBGzssHEw82DLip.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3Yl6mfqbyRPRKCHBmWoqANKrxPw.jpg",
-      "description": "Lua is a saintess candidate who possesses the power of healing. But her ability had one flaw: she could only heal others by transferring their wounds onto herself. Because of this, others bullied her, calling her the \"Fallen Saintess.\" But it didn't bother Lua because her best friend Arianne always stood up for her.\n\nOne day, Lua's crush, Commander Garrett, was on the brink of death from a beast attack. Lua healed him, which left her on the verge of death. When she woke up, she learned that all the credit was given to Arianne, and she finally saw her best friend's true color. Devastated, Lua is lost and helpless when the second prince appears in front of her with a tempting offer. What would happen to Lua as she begins her new life as a villainess?",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:284880",
       "type": "series",
       "name": "Duel Masters LOST",
@@ -559,6 +549,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/vrP1OcW30lspdyd2nAkLwgestGz.jpg",
       "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:293124",
+      "type": "series",
+      "name": "With Vengeance, Sincerely, Your Broken Saintess",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hAjtpAeDK389pBGzssHEw82DLip.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3Yl6mfqbyRPRKCHBmWoqANKrxPw.jpg",
+      "description": "Lua is a saintess candidate who possesses the power of healing. But her ability had one flaw: she could only heal others by transferring their wounds onto herself. Because of this, others bullied her, calling her the \"Fallen Saintess.\" But it didn't bother Lua because her best friend Arianne always stood up for her.\n\nOne day, Lua's crush, Commander Garrett, was on the brink of death from a beast attack. Lua healed him, which left her on the verge of death. When she woke up, she learned that all the credit was given to Arianne, and she finally saw her best friend's true color. Devastated, Lua is lost and helpless when the second prince appears in front of her with a tempting offer. What would happen to Lua as she begins her new life as a villainess?",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:330431",
@@ -591,16 +591,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:309202",
-      "type": "series",
-      "name": "PANDOROBO",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1vhGbttw7Pf4QYwd4GngBiMsjGu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tZy81uEJH83fqqj9Q8glYXePdRq.jpg",
-      "description": "The picture books center on a piece of bread that also steals bread from bakeries in the city.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:337069",
       "type": "series",
       "name": "Chocotto Yabacity",
@@ -608,6 +598,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/21B8lbtKam0H1qFLWQT5OaraVDn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qGOVjsR3AtPYU3AJO6TAeimI3u.jpg",
       "description": "Anime based on the mascot characters of the Mazimeni Yabacity YouTube commentary group.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:309202",
+      "type": "series",
+      "name": "PANDOROBO",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1vhGbttw7Pf4QYwd4GngBiMsjGu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tZy81uEJH83fqqj9Q8glYXePdRq.jpg",
+      "description": "The picture books center on a piece of bread that also steals bread from bakeries in the city.",
       "releaseInfo": "2026"
     },
     {
@@ -621,16 +621,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:315682",
-      "type": "series",
-      "name": "Pop Pap Polters",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/eC3pwrZkMKPALvYpf9ALIQEFxLz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cX0Aj9cpdhexxWBXO4GzuXIq5Vi.jpg",
-      "description": "The remote control seems to have been moved. The sweets have disappeared without a trace... In fact, it may be the work of a mischievous ghost...\n\nThis lives within the walls of a certain house. Three little ghost brothers, Pop Pap Polters. A slightly strange story that will make you chuckle.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:339014",
       "type": "series",
       "name": "Girls und Panzer - Operation: More Love Love!",
@@ -638,6 +628,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/8OqPFD6zktmAqagok3BuCHNojv6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xDS1bQ1JJKTcbYgVeFNYutgWaSw.jpg",
       "description": "Girls und Panzer - Operation: More Love Love!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:315682",
+      "type": "series",
+      "name": "Pop Pap Polters",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/eC3pwrZkMKPALvYpf9ALIQEFxLz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cX0Aj9cpdhexxWBXO4GzuXIq5Vi.jpg",
+      "description": "The remote control seems to have been moved. The sweets have disappeared without a trace... In fact, it may be the work of a mischievous ghost...\n\nThis lives within the walls of a certain house. Three little ghost brothers, Pop Pap Polters. A slightly strange story that will make you chuckle.",
       "releaseInfo": "2026"
     },
     {

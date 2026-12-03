@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:48:27.514Z",
+  "generatedAt": "2026-12-03T07:22:27.396Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 60,
   "matched": 36,
@@ -258,43 +258,43 @@
     },
     {
       "rank": 37,
+      "id": "tmdb:254492",
+      "title": "Hana-Kimi",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 38,
       "id": "tmdb:45790",
       "title": "JoJo's Bizarre Adventure",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": "tmdb:56559",
       "title": "Theatre of Darkness: Yamishibai",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 39,
+      "rank": 40,
       "id": "tmdb:106301",
       "title": "CARDFIGHT!! VANGUARD",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 40,
+      "rank": 41,
       "id": "tmdb:306762",
       "title": "Love Through a Prism",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "tmdb:300054",
       "title": "BAKI-DOU: The Invincible Samurai",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 42,
-      "id": "tmdb:254492",
-      "title": "Hana-Kimi",
       "anilistId": null,
       "popularity": null
     },
@@ -321,15 +321,15 @@
     },
     {
       "rank": 46,
-      "id": "tmdb:288589",
-      "title": "Easygoing Territory Defense by the Optimistic Lord",
+      "id": "tmdb:281161",
+      "title": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 47,
-      "id": "tmdb:281161",
-      "title": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
+      "id": "tmdb:288589",
+      "title": "Easygoing Territory Defense by the Optimistic Lord",
       "anilistId": null,
       "popularity": null
     },

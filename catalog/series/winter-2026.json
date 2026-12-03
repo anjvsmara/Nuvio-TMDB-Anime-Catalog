@@ -360,6 +360,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:254492",
+      "type": "series",
+      "name": "Hana-Kimi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
+      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:45790",
       "type": "series",
       "name": "JoJo's Bizarre Adventure",
@@ -410,16 +420,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:254492",
-      "type": "series",
-      "name": "Hana-Kimi",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
-      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:288659",
       "type": "series",
       "name": "Agents of the Four Seasons Dance of Spring",
@@ -450,16 +450,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:288589",
-      "type": "series",
-      "name": "Easygoing Territory Defense by the Optimistic Lord",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zwdmHsZIbFu9Bia6EvXMbG1lBBt.jpg",
-      "description": "Reborn as a marquis’ fourth son, Van was once hailed as a genius prodigy until he’s exiled to a nameless frontier village for possessing Production Magic, a useless type of magic in this world.\n\nBut when he uses his “useless” power to craft weapons, tools, and wonders beyond imagination, the village begins to thrive! What began as exile is now the start of a new life and a world-changing adventure!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:281161",
       "type": "series",
       "name": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
@@ -467,6 +457,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/zaZpbXyvH4M2Y6ICDuMtvVQyHwd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wThJAr5CYaLXH5qNhleCfbNrNSE.jpg",
       "description": "Noa’s past life as a young adult villager was nothing to write home about. But now he’s reborn as the 13th prince of an empire! His stats screen reveal that he’ll grow stronger proportionately to the number of people serving under him. To gain ultimate power, he’ll do whatever it takes to make sure that those who serve him shall serve him for life!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:288589",
+      "type": "series",
+      "name": "Easygoing Territory Defense by the Optimistic Lord",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zwdmHsZIbFu9Bia6EvXMbG1lBBt.jpg",
+      "description": "Reborn as a marquis’ fourth son, Van was once hailed as a genius prodigy until he’s exiled to a nameless frontier village for possessing Production Magic, a useless type of magic in this world.\n\nBut when he uses his “useless” power to craft weapons, tools, and wonders beyond imagination, the village begins to thrive! What began as exile is now the start of a new life and a world-changing adventure!",
       "releaseInfo": "2026"
     },
     {

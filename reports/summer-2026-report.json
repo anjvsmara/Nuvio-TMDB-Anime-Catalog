@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:48:18.753Z",
+  "generatedAt": "2026-12-03T07:22:18.528Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 73,
   "matched": 46,
@@ -328,64 +328,64 @@
     },
     {
       "rank": 47,
-      "id": "tmdb:56559",
-      "title": "Theatre of Darkness: Yamishibai",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 48,
       "id": "tmdb:254492",
       "title": "Hana-Kimi",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 48,
+      "id": "tmdb:56559",
+      "title": "Theatre of Darkness: Yamishibai",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 49,
-      "id": "tmdb:289324",
-      "title": "Star Wars: Visions Presents - The Ninth Jedi",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 50,
-      "id": "tmdb:212385",
-      "title": "Umayuru",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 51,
-      "id": "tmdb:312020",
-      "title": "The World Is Dancing",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 52,
       "id": "tmdb:302519",
       "title": "Victoria of Many Faces",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 53,
+      "rank": 50,
+      "id": "tmdb:289324",
+      "title": "Star Wars: Visions Presents - The Ninth Jedi",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 51,
+      "id": "tmdb:212385",
+      "title": "Umayuru",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 52,
       "id": "tmdb:110837",
       "title": "Bungo Stray Dogs Wan!",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 53,
+      "id": "tmdb:312020",
+      "title": "The World Is Dancing",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 54,
-      "id": "tmdb:284029",
-      "title": "The Cat and the Dragon",
+      "id": "tmdb:109805",
+      "title": "Anime AzurLane: Slow Ahead!",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 55,
-      "id": "tmdb:109805",
-      "title": "Anime AzurLane: Slow Ahead!",
+      "id": "tmdb:284029",
+      "title": "The Cat and the Dragon",
       "anilistId": null,
       "popularity": null
     },
@@ -405,15 +405,15 @@
     },
     {
       "rank": 58,
-      "id": "tmdb:325052",
-      "title": "KAMUI: He's Behind You",
+      "id": "tmdb:298994",
+      "title": "The Villager of Level 999",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 59,
-      "id": "tmdb:298994",
-      "title": "The Villager of Level 999",
+      "id": "tmdb:325052",
+      "title": "KAMUI: He's Behind You",
       "anilistId": null,
       "popularity": null
     },
@@ -454,15 +454,15 @@
     },
     {
       "rank": 65,
-      "id": "tmdb:326191",
-      "title": "Saved by the Ice Cold Prince's Embrace",
+      "id": "tmdb:334103",
+      "title": "Ghost Meets Gal!",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 66,
-      "id": "tmdb:334103",
-      "title": "Ghost Meets Gal!",
+      "id": "tmdb:326191",
+      "title": "Saved by the Ice Cold Prince's Embrace",
       "anilistId": null,
       "popularity": null
     },
@@ -475,15 +475,15 @@
     },
     {
       "rank": 68,
-      "id": "tmdb:304577",
-      "title": "The Lenticulars",
+      "id": "tmdb:328237",
+      "title": "Plannosaurus: Serious Paleontology Club",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 69,
-      "id": "tmdb:328237",
-      "title": "Plannosaurus: Serious Paleontology Club",
+      "id": "tmdb:304577",
+      "title": "The Lenticulars",
       "anilistId": null,
       "popularity": null
     },

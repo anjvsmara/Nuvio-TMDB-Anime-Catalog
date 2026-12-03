@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:48:23.143Z",
+  "generatedAt": "2026-12-03T07:22:22.956Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 78,
   "matched": 48,
@@ -363,15 +363,15 @@
     },
     {
       "rank": 52,
-      "id": "tmdb:288590",
-      "title": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+      "id": "tmdb:312474",
+      "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 53,
-      "id": "tmdb:312474",
-      "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "id": "tmdb:288590",
+      "title": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
       "anilistId": null,
       "popularity": null
     },
@@ -398,29 +398,29 @@
     },
     {
       "rank": 57,
-      "id": "tmdb:296436",
-      "title": "The Oblivious Saint Can't Contain Her Power",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 58,
       "id": "tmdb:280405",
       "title": "Summoning a BL Fan to Another World: Mini Anime",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 58,
+      "id": "tmdb:296436",
+      "title": "The Oblivious Saint Can't Contain Her Power",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 59,
-      "id": "tmdb:315816",
-      "title": "Marika's Love Meter Malfunction",
+      "id": "tmdb:299134",
+      "title": "The Food Diary of Miss Maid",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 60,
-      "id": "tmdb:299134",
-      "title": "The Food Diary of Miss Maid",
+      "id": "tmdb:316973",
+      "title": "Dandelion",
       "anilistId": null,
       "popularity": null
     },
@@ -433,15 +433,15 @@
     },
     {
       "rank": 62,
-      "id": "tmdb:316427",
-      "title": "Ingoku Danchi: Deviant's Apartment Complex",
+      "id": "tmdb:315816",
+      "title": "Marika's Love Meter Malfunction",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 63,
-      "id": "tmdb:316973",
-      "title": "Dandelion",
+      "id": "tmdb:316427",
+      "title": "Ingoku Danchi: Deviant's Apartment Complex",
       "anilistId": null,
       "popularity": null
     },
@@ -468,22 +468,22 @@
     },
     {
       "rank": 67,
-      "id": "tmdb:323102",
-      "title": "聖闘士星矢",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 68,
       "id": "tmdb:313395",
       "title": "The Regression of Great Sage Riddle",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 69,
+      "rank": 68,
       "id": "tmdb:242747",
       "title": "Kumarba",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 69,
+      "id": "tmdb:323102",
+      "title": "聖闘士星矢",
       "anilistId": null,
       "popularity": null
     },
@@ -503,15 +503,15 @@
     },
     {
       "rank": 72,
-      "id": "tmdb:318460",
-      "title": "Pino & Shinoby",
+      "id": "tmdb:323711",
+      "title": "The Bloody Mary",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 73,
-      "id": "tmdb:323711",
-      "title": "The Bloody Mary",
+      "id": "tmdb:318460",
+      "title": "Pino & Shinoby",
       "anilistId": null,
       "popularity": null
     },
@@ -538,15 +538,15 @@
     },
     {
       "rank": 77,
-      "id": "tmdb:336174",
-      "title": "NIKKE Outpost: Off-Duty Tales",
+      "id": "tmdb:320988",
+      "title": "283 Production XXXX Performance XXX= S/N-GUL4R1TY",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 78,
-      "id": "tmdb:320988",
-      "title": "283 Production XXXX Performance XXX= S/N-GUL4R1TY",
+      "id": "tmdb:336174",
+      "title": "NIKKE Outpost: Off-Duty Tales",
       "anilistId": null,
       "popularity": null
     }

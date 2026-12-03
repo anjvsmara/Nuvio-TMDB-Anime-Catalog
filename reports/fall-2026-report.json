@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:48:14.379Z",
+  "generatedAt": "2026-12-03T07:22:14.072Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 68,
   "matched": 42,
@@ -356,22 +356,22 @@
     },
     {
       "rank": 51,
-      "id": "tmdb:305313",
-      "title": "Romelia War Chronicle",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 52,
       "id": "tmdb:335194",
       "title": "Magical Explorer",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 53,
+      "rank": 52,
       "id": "tmdb:285899",
       "title": "A Tale of the Secret Saint",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 53,
+      "id": "tmdb:305313",
+      "title": "Romelia War Chronicle",
       "anilistId": null,
       "popularity": null
     },
@@ -384,15 +384,15 @@
     },
     {
       "rank": 55,
-      "id": "tmdb:293124",
-      "title": "With Vengeance, Sincerely, Your Broken Saintess",
+      "id": "tmdb:284880",
+      "title": "Duel Masters LOST",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 56,
-      "id": "tmdb:284880",
-      "title": "Duel Masters LOST",
+      "id": "tmdb:293124",
+      "title": "With Vengeance, Sincerely, Your Broken Saintess",
       "anilistId": null,
       "popularity": null
     },
@@ -419,15 +419,15 @@
     },
     {
       "rank": 60,
-      "id": "tmdb:309202",
-      "title": "PANDOROBO",
+      "id": "tmdb:337069",
+      "title": "Chocotto Yabacity",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 61,
-      "id": "tmdb:337069",
-      "title": "Chocotto Yabacity",
+      "id": "tmdb:309202",
+      "title": "PANDOROBO",
       "anilistId": null,
       "popularity": null
     },
@@ -440,15 +440,15 @@
     },
     {
       "rank": 63,
-      "id": "tmdb:315682",
-      "title": "Pop Pap Polters",
+      "id": "tmdb:339014",
+      "title": "Girls und Panzer - Operation: More Love Love!",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 64,
-      "id": "tmdb:339014",
-      "title": "Girls und Panzer - Operation: More Love Love!",
+      "id": "tmdb:315682",
+      "title": "Pop Pap Polters",
       "anilistId": null,
       "popularity": null
     },

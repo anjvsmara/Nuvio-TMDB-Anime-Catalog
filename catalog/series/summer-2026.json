@@ -106,7 +106,7 @@
       "name": "THE GHOST IN THE SHELL",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/nUXjSyXAQZhOf32e6lkLX6C6Rf3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2aZc3aNtycEDYkYbcuu6Q2QQ9bD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6kGBJUodBl7oP2BAlhqWUXDpZf7.jpg",
       "description": "2029, a near-future Japan. The full cyborg Motoko Kusanagi envisions a task force that preemptively strikes emerging threats. She and her team are scouted by Daisuke Aramaki as Public Security Section 9, AKA the \"Shell Squad.\" An international conspiracy hints at a hacker known as The \"Puppet Master.\" What fate awaits Kusanagi? What is the hacker's endgame?",
       "releaseInfo": "2026"
     },
@@ -186,7 +186,7 @@
       "name": "Grand Blue Dreaming",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/ii1yrluzWisy1rygSKz8lJkAkil.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/prHii5ULE8k9onzC3lFcb9RiITl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gitV0eHjJfuC0aW61QodENeXsWf.jpg",
       "description": "A college student joins the local diving club after meeting some rowdy upperclassmen. New adventures in booze and the ocean await.",
       "releaseInfo": "2018"
     },
@@ -461,6 +461,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:254492",
+      "type": "series",
+      "name": "Hana-Kimi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
+      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:56559",
       "type": "series",
       "name": "Theatre of Darkness: Yamishibai",
@@ -471,13 +481,13 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:254492",
+      "id": "tmdb:302519",
       "type": "series",
-      "name": "Hana-Kimi",
+      "name": "Victoria of Many Faces",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
-      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
+      "poster": "https://image.tmdb.org/t/p/w500/7Wci7R75gJDzVugs3EzHKGDhPLE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/az2Y3Cfy3JcDUuCicU2u3MnNUo4.jpg",
+      "description": "Betrayed by her own organization, Chloe flees her life as a spy and starts over under the new identity of Victoria in the Kingdom of Ashberry. Victoria wants a simple civilian life, but the locals have other plans, becoming enmeshed with an abandoned girl and a knight. As the trio bonds and Victoria’s past catches up to her, the skills she perfected as a spy prove useful in her new life.",
       "releaseInfo": "2026"
     },
     {
@@ -501,26 +511,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:312020",
-      "type": "series",
-      "name": "The World Is Dancing",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/swh5mYGuqixQYwkrfDXfOcltRcl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kF67uM6KikiWfuib1lze9t9fZeX.jpg",
-      "description": "In 1374, amid the turmoil of the Northern and Southern Courts' long running conflict, a boy named Oniyasha is born into a family of sarugaku theater performers. He spends his days in a kind of quiet gloom, haunted by a simple but persistent question: Why do people dance? Then, one day, he witnesses a dance that he feels to be “good”—and everything begins to change. This is the story of the beautiful young boy who would one day shape the art of Noh and be remembered as Zeami.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:302519",
-      "type": "series",
-      "name": "Victoria of Many Faces",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/7Wci7R75gJDzVugs3EzHKGDhPLE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/az2Y3Cfy3JcDUuCicU2u3MnNUo4.jpg",
-      "description": "Betrayed by her own organization, Chloe flees her life as a spy and starts over under the new identity of Victoria in the Kingdom of Ashberry. Victoria wants a simple civilian life, but the locals have other plans, becoming enmeshed with an abandoned girl and a knight. As the trio bonds and Victoria’s past catches up to her, the skills she perfected as a spy prove useful in her new life.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:110837",
       "type": "series",
       "name": "Bungo Stray Dogs Wan!",
@@ -531,13 +521,13 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:284029",
+      "id": "tmdb:312020",
       "type": "series",
-      "name": "The Cat and the Dragon",
+      "name": "The World Is Dancing",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
-      "description": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale.",
+      "poster": "https://image.tmdb.org/t/p/w500/swh5mYGuqixQYwkrfDXfOcltRcl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kF67uM6KikiWfuib1lze9t9fZeX.jpg",
+      "description": "In 1374, amid the turmoil of the Northern and Southern Courts' long running conflict, a boy named Oniyasha is born into a family of sarugaku theater performers. He spends his days in a kind of quiet gloom, haunted by a simple but persistent question: Why do people dance? Then, one day, he witnesses a dance that he feels to be “good”—and everything begins to change. This is the story of the beautiful young boy who would one day shape the art of Noh and be remembered as Zeami.",
       "releaseInfo": "2026"
     },
     {
@@ -549,6 +539,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/kuNbZYiODIgeSwf41ReSWtlcRIz.jpg",
       "description": "This is a slightly peculiar world where the shipgirls live in. A lively and enjoyable school life for girls from different factions will begin at the naval port of Azur Lane. Living out their lives to the fullest, these girls get into various shenanigans—slowly but surely!",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:284029",
+      "type": "series",
+      "name": "The Cat and the Dragon",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
+      "description": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:219816",
@@ -571,16 +571,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:325052",
-      "type": "series",
-      "name": "KAMUI: He's Behind You",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/eB3kUvHD5WLzkEHJNM32v2O8PCY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xpTBqtyMY6YZuWuvE3yMQ2G68Fq.jpg",
-      "description": "Shizuka is a normal high school girl with the ability to see ghosts. Due to her peculiar tendency to attract ghosts, she works as an assistant to Kamui, a famous psychic. Kamui takes pride in his top-notch psychic abilities, but the way he exorcises ghosts is rather unusual!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:298994",
       "type": "series",
       "name": "The Villager of Level 999",
@@ -588,6 +578,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/pXnQuQyt7LUb62ZF9J6vDAcymIW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ydWwc4NOeDb7t8pcR3tf6n12rLB.jpg",
       "description": "In Earthclear, everyone is born into a fixed role, and villagers are the weakest of all. Most never rise above Level 5—except Koji Kagami, who is Level...999?! On a monster hunt, he meets Alice, the Demon King's daughter, and discovers they share an impossible dream: coexistence between humans and demons. In a world destined for conflict, they charge into battle to defy fate and shatter the rules.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:325052",
+      "type": "series",
+      "name": "KAMUI: He's Behind You",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/eB3kUvHD5WLzkEHJNM32v2O8PCY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xpTBqtyMY6YZuWuvE3yMQ2G68Fq.jpg",
+      "description": "Shizuka is a normal high school girl with the ability to see ghosts. Due to her peculiar tendency to attract ghosts, she works as an assistant to Kamui, a famous psychic. Kamui takes pride in his top-notch psychic abilities, but the way he exorcises ghosts is rather unusual!",
       "releaseInfo": "2026"
     },
     {
@@ -641,16 +641,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:326191",
-      "type": "series",
-      "name": "Saved by the Ice Cold Prince's Embrace",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2UJ1RqmF6ONhFk7RFewJxhjvXuT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nAlhbPLo21MPBvXSjHfxUjBIVnM.jpg",
-      "description": "As the illegitimate daughter of a count and his maid, Katrina was born into miserable circumstances.  And now that she's lost her mother, the treatment from her stepsister and stepmother the countess has only grown worse.  One day, her stepsister receives a royal order to move to the northern outskirts due to her unseemly behavior at a recent party.  There, she is to learn proper conduct under the tutelage of the resident prince, rumored to be a cruel man.  Not wanting to subject her daughter to such punishment, the countess decides to send Katrina instead.  Katrina arrives in the north shaking in fear. But contrary to the stories, the \"merciless and cold-hearted\" prince is kinder than she believed.  Might the pure-hearted Katrina find love in the wintry countryside?",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:334103",
       "type": "series",
       "name": "Ghost Meets Gal!",
@@ -658,6 +648,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/lmckivRH2w5KDzCaX3jc9EWAFPj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tRKExfBgUi4LzZ4z1bZ0W7RRg6w.jpg",
       "description": "Cardfight!! Vanguard spin-off centered on two girls aiming to become idols.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:326191",
+      "type": "series",
+      "name": "Saved by the Ice Cold Prince's Embrace",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2UJ1RqmF6ONhFk7RFewJxhjvXuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nAlhbPLo21MPBvXSjHfxUjBIVnM.jpg",
+      "description": "As the illegitimate daughter of a count and his maid, Katrina was born into miserable circumstances.  And now that she's lost her mother, the treatment from her stepsister and stepmother the countess has only grown worse.  One day, her stepsister receives a royal order to move to the northern outskirts due to her unseemly behavior at a recent party.  There, she is to learn proper conduct under the tutelage of the resident prince, rumored to be a cruel man.  Not wanting to subject her daughter to such punishment, the countess decides to send Katrina instead.  Katrina arrives in the north shaking in fear. But contrary to the stories, the \"merciless and cold-hearted\" prince is kinder than she believed.  Might the pure-hearted Katrina find love in the wintry countryside?",
       "releaseInfo": "2026"
     },
     {
@@ -671,16 +671,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:304577",
-      "type": "series",
-      "name": "The Lenticulars",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lWl2JaPTYeHMMQeTDqZ0gXyVsZ6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ednbj8nPU6Ugnzh0uNR7TOVZuOt.jpg",
-      "description": "",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:328237",
       "type": "series",
       "name": "Plannosaurus: Serious Paleontology Club",
@@ -689,6 +679,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/mXQxUOdMqNZczWcajPbz4wkWxLx.jpg",
       "description": "Kanna, a second-year middle school student aiming to become an idol, goes to the paleontology club to complain about noise. There, she's forcibly challenged to a quiz battle by Tetori, a paleontology otaku, with her club membership as the stake! Did Tyrannosaurus Rex stand up like that monster? Or did it have feathers? What are the secrets of dinosaurs whose appearance changed with time!?",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:304577",
+      "type": "series",
+      "name": "The Lenticulars",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/lWl2JaPTYeHMMQeTDqZ0gXyVsZ6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ednbj8nPU6Ugnzh0uNR7TOVZuOt.jpg",
+      "description": "",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:327228",
