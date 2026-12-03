@@ -46,9 +46,11 @@ export default {
   if(request.method==='OPTIONS')return new Response(null,{headers:{...headers,'Access-Control-Allow-Methods':'GET, OPTIONS'}});
   if(request.method!=='GET')return new Response(null,{status:405,headers});
   if(!/^\/(manifest\.json|catalog\/(series|movie)\/[a-z0-9-]+\.json)$/.test(url.pathname))return new Response('{}',{status:404,headers});
-  const key=new Request(url.origin+url.pathname+'?branch='+branch),cache=caches.default,hit=await cache.match(key);
+  const key=new Request(url.origin+url.pathname+'?branch='+branch+'&cache=v2'),cache=caches.default,hit=await cache.match(key);
   if(hit)return new Response(hit.body,{headers:{...headers,'X-Catalog-Cache':'HIT'}});
-  const r=await fetch('https://raw.githubusercontent.com/'+REPO+'/'+branch+url.pathname,{cf:{cacheTtl:0}});
+  const upstream=new URL('https://raw.githubusercontent.com/'+REPO+'/'+branch+url.pathname);
+  upstream.searchParams.set('t',String(Date.now()));
+  const r=await fetch(upstream.toString(),{cache:'no-store',cf:{cacheTtl:0}});
   if(!r.ok)return new Response('{}',{status:r.status,headers});
   const body=await r.text();try{JSON.parse(body)}catch{return new Response('{}',{status:502,headers})}
   ctx.waitUntil(cache.put(key,new Response(body,{headers:{...headers,'Cache-Control':'public, max-age='+(url.pathname==='/manifest.json'?60:600)}})));
