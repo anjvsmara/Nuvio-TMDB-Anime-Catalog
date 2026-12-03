@@ -27,15 +27,22 @@ export async function watchdog(env,now=Date.now()){
  if(env.WATCHDOG_ENABLED!=='true'){console.log('Watchdog disabled');return}
  if(!env.GITHUB_TOKEN)throw Error('Missing GITHUB_TOKEN secret');
  const branch=branchOf(env);
+ const failures=[];
  for(const job of JOBS){
   const slot=dueSlot(job,now);if(now<slot+15*MIN)continue;
   const path='/actions/workflows/'+job.file;
-  const r=await github(env,path+'/runs?branch='+branch+'&per_page=20');
-  const data=await r.json();if(!Array.isArray(data.workflow_runs))throw Error('Invalid workflow runs');
-  if(!shouldDispatch(data.workflow_runs,slot,now))continue;
-  await github(env,path+'/dispatches',{method:'POST',body:JSON.stringify({ref:branch})});
-  console.log(JSON.stringify({action:'dispatched',job:job.name,branch,slot:new Date(slot).toISOString()}));return;
+  try {
+   const r=await github(env,path+'/runs?branch='+branch+'&per_page=20');
+   const data=await r.json();if(!Array.isArray(data.workflow_runs))throw Error('Invalid workflow runs');
+   if(!shouldDispatch(data.workflow_runs,slot,now))continue;
+   await github(env,path+'/dispatches',{method:'POST',body:JSON.stringify({ref:branch})});
+   console.log(JSON.stringify({action:'dispatched',job:job.name,branch,slot:new Date(slot).toISOString()}));return;
+  } catch(error){
+   console.error('Watchdog failed for '+job.name+' on '+branch,error);
+   failures.push(error);
+  }
  }
+ if(failures.length)throw new AggregateError(failures,'Watchdog did not complete all workflow checks');
  console.log(JSON.stringify({action:'skip',reason:'up to date or active',branch}));
 }
 export default {
@@ -50,9 +57,15 @@ export default {
   if(hit)return new Response(hit.body,{headers:{...headers,'X-Catalog-Cache':'HIT'}});
   const upstream=new URL('https://raw.githubusercontent.com/'+REPO+'/'+branch+url.pathname);
   upstream.searchParams.set('t',String(Date.now()));
-  const r=await fetch(upstream.toString(),{cf:{cacheTtl:0}});
-  if(!r.ok)return new Response('{}',{status:r.status,headers});
-  const body=await r.text();try{JSON.parse(body)}catch{return new Response('{}',{status:502,headers})}
+  let body;
+  try{
+   const r=await fetch(upstream.toString(),{cf:{cacheTtl:0}});
+   if(!r.ok)return new Response('{}',{status:r.status,headers:{...headers,'Cache-Control':'no-store'}});
+   body=await r.text();
+   JSON.parse(body);
+  }catch{
+   return new Response('{}',{status:502,headers:{...headers,'Cache-Control':'no-store'}});
+  }
   ctx.waitUntil(cache.put(key,new Response(body,{headers:{...headers,'Cache-Control':'public, max-age='+(url.pathname==='/manifest.json'?60:600)}})));
   return new Response(body,{headers:{...headers,'X-Catalog-Cache':'MISS'}});
  }
