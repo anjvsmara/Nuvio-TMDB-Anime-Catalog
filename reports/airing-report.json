@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:16:03.000Z",
+  "generatedAt": "2026-12-05T14:16:03.000Z",
   "active": 71,
   "output": 55,
   "scheduled": 54,
@@ -27,6 +27,16 @@
   ],
   "rows": [
     {
+      "id": 73223,
+      "anilistId": 195604,
+      "title": "Black Clover Season 2",
+      "episode": 10,
+      "airingAt": 1796479200,
+      "popularity": 117141,
+      "tmdbTitle": "Black Clover",
+      "rank": 1
+    },
+    {
       "id": 324326,
       "anilistId": 212799,
       "title": "The Seven Knights of the Marronnier Kingdom",
@@ -34,7 +44,7 @@
       "airingAt": 1796462700,
       "popularity": 8362,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": 295420,
@@ -44,7 +54,7 @@
       "airingAt": 1796459400,
       "popularity": 20077,
       "tmdbTitle": "The Vermilion Mask",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": 105009,
@@ -54,7 +64,7 @@
       "airingAt": 1796401380,
       "popularity": 42499,
       "tmdbTitle": "Tokyo Revengers",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 307585,
@@ -64,7 +74,7 @@
       "airingAt": 1796396400,
       "popularity": 14518,
       "tmdbTitle": "Please Excuse My Younger Brothers",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 320909,
@@ -74,7 +84,7 @@
       "airingAt": 1796394600,
       "popularity": 64112,
       "tmdbTitle": "Firefly Wedding",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 253811,
@@ -84,7 +94,7 @@
       "airingAt": 1796394600,
       "popularity": 24192,
       "tmdbTitle": "Tougen Anki",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 220542,
@@ -94,7 +104,7 @@
       "airingAt": 1796392800,
       "popularity": 120476,
       "tmdbTitle": "The Apothecary Diaries",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 284580,
@@ -104,7 +114,7 @@
       "airingAt": 1796391000,
       "popularity": 19311,
       "tmdbTitle": "A Certain Dark Item",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 335788,
@@ -114,7 +124,7 @@
       "airingAt": 1796387100,
       "popularity": 5804,
       "tmdbTitle": "Welsh & Shedar",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 220150,
@@ -124,7 +134,7 @@
       "airingAt": 1796378100,
       "popularity": 25261,
       "tmdbTitle": "Pokémon Horizons",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 200777,
@@ -134,7 +144,7 @@
       "airingAt": 1796315280,
       "popularity": 25863,
       "tmdbTitle": "The Iceblade Sorcerer Shall Rule the World",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 270603,
@@ -144,7 +154,7 @@
       "airingAt": 1796311560,
       "popularity": 80910,
       "tmdbTitle": "The Exiled Heavy Knight Knows How to Game the System",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 302020,
@@ -154,7 +164,7 @@
       "airingAt": 1796310000,
       "popularity": 4709,
       "tmdbTitle": "TETSURYO! Meet with Tetsudou Musume",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 283428,
@@ -164,7 +174,7 @@
       "airingAt": 1796309760,
       "popularity": 44548,
       "tmdbTitle": "The Ramparts of Ice",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 311842,
@@ -174,7 +184,7 @@
       "airingAt": 1796301000,
       "popularity": 21253,
       "tmdbTitle": "FX Fighter Kurumi-chan",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 230050,
@@ -184,7 +194,7 @@
       "airingAt": 1796226300,
       "popularity": 38528,
       "tmdbTitle": "A Returner's Magic Should Be Special",
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 323937,
@@ -194,7 +204,7 @@
       "airingAt": 1796225400,
       "popularity": 3861,
       "tmdbTitle": "Dandivine",
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 205493,
@@ -204,7 +214,7 @@
       "airingAt": 1796223600,
       "popularity": 1691,
       "tmdbTitle": "The Prince of Tennis II U-17 WORLD CUP",
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 303272,
@@ -214,7 +224,7 @@
       "airingAt": 1796222700,
       "popularity": 13234,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 19
+      "rank": 20
     },
     {
       "id": 321518,
@@ -224,7 +234,7 @@
       "airingAt": 1796216400,
       "popularity": 25971,
       "tmdbTitle": "The World's Strongest Witch",
-      "rank": 20
+      "rank": 21
     },
     {
       "id": 206630,
@@ -234,7 +244,7 @@
       "airingAt": 1796216400,
       "popularity": 17509,
       "tmdbTitle": "Sasaki and Peeps",
-      "rank": 21
+      "rank": 22
     },
     {
       "id": 117061,
@@ -244,7 +254,7 @@
       "airingAt": 1796214600,
       "popularity": 28250,
       "tmdbTitle": "The Detective Is Already Dead",
-      "rank": 22
+      "rank": 23
     },
     {
       "id": 306565,
@@ -254,7 +264,7 @@
       "airingAt": 1796143500,
       "popularity": 3764,
       "tmdbTitle": "DARK MACHINE THE ANIMATION",
-      "rank": 23
+      "rank": 24
     },
     {
       "id": 314054,
@@ -264,7 +274,7 @@
       "airingAt": 1796142900,
       "popularity": 12469,
       "tmdbTitle": "Red River",
-      "rank": 24
+      "rank": 25
     },
     {
       "id": 313346,
@@ -274,7 +284,7 @@
       "airingAt": 1796137200,
       "popularity": 59543,
       "tmdbTitle": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "rank": 25
+      "rank": 26
     },
     {
       "id": 285710,
@@ -284,7 +294,7 @@
       "airingAt": 1796135400,
       "popularity": 8468,
       "tmdbTitle": "Suikoden: The Anime",
-      "rank": 26
+      "rank": 27
     },
     {
       "id": 261343,
@@ -294,7 +304,7 @@
       "airingAt": 1796133600,
       "popularity": 18346,
       "tmdbTitle": "Chitose Is in the Ramune Bottle",
-      "rank": 27
+      "rank": 28
     },
     {
       "id": 327765,
@@ -304,7 +314,7 @@
       "airingAt": 1796133600,
       "popularity": 8315,
       "tmdbTitle": "Super Psychic Policeman Chojo",
-      "rank": 28
+      "rank": 29
     },
     {
       "id": 316551,
@@ -314,7 +324,7 @@
       "airingAt": 1796133600,
       "popularity": 2158,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
-      "rank": 29
+      "rank": 30
     },
     {
       "id": 316891,
@@ -324,7 +334,7 @@
       "airingAt": 1796130000,
       "popularity": 26353,
       "tmdbTitle": "The Cold Sato-san Is Only Sweet to Me",
-      "rank": 30
+      "rank": 31
     },
     {
       "id": 312850,
@@ -334,7 +344,7 @@
       "airingAt": 1796127900,
       "popularity": 35915,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
-      "rank": 31
+      "rank": 32
     },
     {
       "id": 337277,
@@ -344,7 +354,7 @@
       "airingAt": 1796058000,
       "popularity": 8191,
       "tmdbTitle": "Magical Girl Raising Project: Restart",
-      "rank": 32
+      "rank": 33
     },
     {
       "id": 313068,
@@ -354,7 +364,7 @@
       "airingAt": 1796041800,
       "popularity": 37910,
       "tmdbTitle": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-      "rank": 33
+      "rank": 34
     },
     {
       "id": 329096,
@@ -364,7 +374,7 @@
       "airingAt": 1795964400,
       "popularity": 6824,
       "tmdbTitle": "From Far Away",
-      "rank": 34
+      "rank": 35
     },
     {
       "id": 276288,
@@ -374,7 +384,7 @@
       "airingAt": 1795963500,
       "popularity": 4151,
       "tmdbTitle": "Hotel Inhumans",
-      "rank": 35
+      "rank": 36
     },
     {
       "id": 237150,
@@ -384,7 +394,7 @@
       "airingAt": 1795962600,
       "popularity": 33403,
       "tmdbTitle": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-      "rank": 36
+      "rank": 37
     },
     {
       "id": 288588,
@@ -394,7 +404,7 @@
       "airingAt": 1795962600,
       "popularity": 28002,
       "tmdbTitle": "Full Clearing Another World Under a Goddess with Zero Believers",
-      "rank": 37
+      "rank": 38
     },
     {
       "id": 303060,
@@ -404,7 +414,7 @@
       "airingAt": 1795962600,
       "popularity": 16012,
       "tmdbTitle": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
-      "rank": 38
+      "rank": 39
     },
     {
       "id": 312359,
@@ -414,7 +424,7 @@
       "airingAt": 1795961700,
       "popularity": 34166,
       "tmdbTitle": "Dragon Ball Super: Beerus",
-      "rank": 39
+      "rank": 40
     },
     {
       "id": 320377,
@@ -424,7 +434,7 @@
       "airingAt": 1795960800,
       "popularity": 10471,
       "tmdbTitle": "TANK CHAIR",
-      "rank": 40
+      "rank": 41
     },
     {
       "id": 330505,
@@ -434,7 +444,7 @@
       "airingAt": 1795957200,
       "popularity": 6861,
       "tmdbTitle": "Uncle's Obsession with Cute Things",
-      "rank": 41
+      "rank": 42
     },
     {
       "id": 283692,
@@ -444,7 +454,7 @@
       "airingAt": 1795955400,
       "popularity": 34659,
       "tmdbTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "rank": 42
+      "rank": 43
     },
     {
       "id": 60761,
@@ -454,7 +464,7 @@
       "airingAt": 1795941000,
       "popularity": 5189,
       "tmdbTitle": "Ace of the Diamond",
-      "rank": 43
+      "rank": 44
     },
     {
       "id": 126437,
@@ -464,7 +474,7 @@
       "airingAt": 1795939200,
       "popularity": 30165,
       "tmdbTitle": "Aoashi",
-      "rank": 44
+      "rank": 45
     },
     {
       "id": 216467,
@@ -474,7 +484,7 @@
       "airingAt": 1795939200,
       "popularity": 11744,
       "tmdbTitle": "Mission: Yozakura Family",
-      "rank": 45
+      "rank": 46
     },
     {
       "id": 207347,
@@ -484,7 +494,7 @@
       "airingAt": 1795937400,
       "popularity": 56489,
       "tmdbTitle": "Blue Box",
-      "rank": 46
+      "rank": 47
     },
     {
       "id": 333622,
@@ -494,7 +504,7 @@
       "airingAt": 1795883400,
       "popularity": 30487,
       "tmdbTitle": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
-      "rank": 47
+      "rank": 48
     },
     {
       "id": 259140,
@@ -504,7 +514,7 @@
       "airingAt": 1795881300,
       "popularity": 19775,
       "tmdbTitle": "Ranma1/2",
-      "rank": 48
+      "rank": 49
     },
     {
       "id": 307903,
@@ -514,7 +524,7 @@
       "airingAt": 1795877100,
       "popularity": 7932,
       "tmdbTitle": "HORROR COLLECTOR",
-      "rank": 49
+      "rank": 50
     },
     {
       "id": 301139,
@@ -524,7 +534,7 @@
       "airingAt": 1795876200,
       "popularity": 13084,
       "tmdbTitle": "#I'm Looking for a Zombie",
-      "rank": 50
+      "rank": 51
     },
     {
       "id": 317259,
@@ -534,16 +544,6 @@
       "airingAt": 1795876200,
       "popularity": 5394,
       "tmdbTitle": "VERTEX FORCE",
-      "rank": 51
-    },
-    {
-      "id": 73223,
-      "anilistId": 195604,
-      "title": "Black Clover Season 2",
-      "episode": 9,
-      "airingAt": 1795874400,
-      "popularity": 117141,
-      "tmdbTitle": "Black Clover",
       "rank": 52
     },
     {
@@ -572,7 +572,7 @@
       "title": "ONE PIECE",
       "episode": null,
       "airingAt": 0,
-      "popularity": 775279,
+      "popularity": 775478,
       "tmdbTitle": "One Piece",
       "rank": 55
     }
