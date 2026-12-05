@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:02:19.000Z",
+  "generatedAt": "2026-12-05T11:16:03.000Z",
   "active": 71,
   "output": 55,
   "scheduled": 54,
@@ -122,7 +122,7 @@
       "title": "Pokémon Horizons: The Series",
       "episode": 160,
       "airingAt": 1796378100,
-      "popularity": 25240,
+      "popularity": 25261,
       "tmdbTitle": "Pokémon Horizons",
       "rank": 10
     },
@@ -242,7 +242,7 @@
       "title": "The Detective Is Already Dead Season 2",
       "episode": 9,
       "airingAt": 1796214600,
-      "popularity": 28203,
+      "popularity": 28250,
       "tmdbTitle": "The Detective Is Already Dead",
       "rank": 22
     },
@@ -342,7 +342,7 @@
       "title": "MAGICAL GIRL RAISING PROJECT restart",
       "episode": 9,
       "airingAt": 1796058000,
-      "popularity": 8173,
+      "popularity": 8191,
       "tmdbTitle": "Magical Girl Raising Project: Restart",
       "rank": 32
     },
