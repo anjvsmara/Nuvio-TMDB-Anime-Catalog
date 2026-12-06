@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:45:24.000Z",
+  "generatedAt": "2026-12-06T11:16:02.000Z",
   "active": 71,
   "output": 55,
   "scheduled": 54,
@@ -162,7 +162,7 @@
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "episode": 10,
       "airingAt": 1796401380,
-      "popularity": 42499,
+      "popularity": 42639,
       "tmdbTitle": "Tokyo Revengers",
       "rank": 14
     },
@@ -232,7 +232,7 @@
       "title": "Pokémon Horizons: The Series",
       "episode": 160,
       "airingAt": 1796378100,
-      "popularity": 25261,
+      "popularity": 25279,
       "tmdbTitle": "Pokémon Horizons",
       "rank": 21
     },
@@ -292,7 +292,7 @@
       "title": "A Returner's Magic Should be Special Season 2",
       "episode": 9,
       "airingAt": 1796226300,
-      "popularity": 38528,
+      "popularity": 38632,
       "tmdbTitle": "A Returner's Magic Should Be Special",
       "rank": 27
     },
@@ -322,7 +322,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": 9,
       "airingAt": 1796222700,
-      "popularity": 13234,
+      "popularity": 13256,
       "tmdbTitle": "Magic Knight Rayearth",
       "rank": 30
     },
@@ -342,7 +342,7 @@
       "title": "Sasaki and Peeps Season 2",
       "episode": 9,
       "airingAt": 1796216400,
-      "popularity": 17509,
+      "popularity": 17540,
       "tmdbTitle": "Sasaki and Peeps",
       "rank": 32
     },
@@ -352,7 +352,7 @@
       "title": "The Detective Is Already Dead Season 2",
       "episode": 9,
       "airingAt": 1796214600,
-      "popularity": 28250,
+      "popularity": 28287,
       "tmdbTitle": "The Detective Is Already Dead",
       "rank": 33
     },
@@ -452,7 +452,7 @@
       "title": "MAGICAL GIRL RAISING PROJECT restart",
       "episode": 9,
       "airingAt": 1796058000,
-      "popularity": 8191,
+      "popularity": 8199,
       "tmdbTitle": "Magical Girl Raising Project: Restart",
       "rank": 43
     },
