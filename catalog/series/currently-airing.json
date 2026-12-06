@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tmdb:60761",
+      "type": "series",
+      "name": "Ace of the Diamond",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wh9dA4w0iUMVpY7htFSiLDhLTYJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
+      "description": "Scouted for his potential, brash left-handed pitcher Eijun Sawamura joins baseball powerhouse Seido High to become the undisputed ace of the team.",
+      "releaseInfo": "2013"
+    },
+    {
       "id": "tmdb:126437",
       "type": "series",
       "name": "Aoashi",
@@ -519,16 +529,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
       "description": "When office worker Takahiro Satou awakens inside his favorite sci-fi game, he finds himself commanding a powerful spaceship. He takes to the stars as Hiro the mercenary, battling enemies and gathering allies along the way. But he soon faces a big problem: he has no home and, more importantly, no carbonated drinks! There's only one thing to do…buy himself a house on a planet!",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:60761",
-      "type": "series",
-      "name": "Ace of the Diamond",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/wh9dA4w0iUMVpY7htFSiLDhLTYJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
-      "description": "Scouted for his potential, brash left-handed pitcher Eijun Sawamura joins baseball powerhouse Seido High to become the undisputed ace of the team.",
-      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:297903",
