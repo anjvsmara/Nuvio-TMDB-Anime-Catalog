@@ -556,7 +556,7 @@
       "name": "Fate/Zero",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/chUbHBiMX7buj8TzOEIjHHPCJfF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l6UO4qEHwUdjPyavbP6yGA06cS3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oLOSjFRONzNmrZWb2U3muznu555.jpg",
       "description": "The Fourth Holy Grail War has begun, and seven mages must summon heroes from history to battle each other to the death. Only one mage-and-hero pair will remain to claim the Grail and have their wishes granted! Kiritsugu Emiya was once an assassin but now fights in this war to save the world from those who would destroy it with the Grail’s power.",
       "releaseInfo": "2011"
     },
@@ -1071,6 +1071,16 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:123249",
+      "type": "series",
+      "name": "My Dress-Up Darling",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/j5tZc3bbdxLQic4TmFATwSkTIPa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sxBC3GJI1PZXpwb0xAYRxLL4nja.jpg",
+      "description": "High schooler Wakana Gojo wants to become a kashirashi—a master craftsman who makes traditional Japanese Hina dolls. Though he's gung-ho about the craft, he knows nothing about the latest trends, and has a hard time fitting in with his class. The popular kids—especially one girl, Marin Kitagawa—seem like they live in a completely different world. That all changes one day, when she shares an unexpected secret with him, and their completely different worlds collide.",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tmdb:42821",
       "type": "series",
       "name": "Welcome to the N-H-K",
@@ -1086,19 +1096,9 @@
       "name": "Vivy -Fluorite Eye's Song-",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/xRakd62ihUP19NBgWyJzjO26NxE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fOlKY2rpDnoxcWU6a0Z4dpRA61d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l372EedVWYviMym1dboZoWxIgOe.jpg",
       "description": "In the near future, Vivy, a diva-type A.I., went up on stage each day with hopes of putting her heart into her song. One day, the A.I. Matsumoto, who claims to have arrived from 100 years in the future, appears before Vivy with an important request...",
       "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:123249",
-      "type": "series",
-      "name": "My Dress-Up Darling",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/j5tZc3bbdxLQic4TmFATwSkTIPa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sxBC3GJI1PZXpwb0xAYRxLL4nja.jpg",
-      "description": "High schooler Wakana Gojo wants to become a kashirashi—a master craftsman who makes traditional Japanese Hina dolls. Though he's gung-ho about the craft, he knows nothing about the latest trends, and has a hard time fitting in with his class. The popular kids—especially one girl, Marin Kitagawa—seem like they live in a completely different world. That all changes one day, when she shares an unexpected secret with him, and their completely different worlds collide.",
-      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:67048",
@@ -1381,6 +1381,16 @@
       "releaseInfo": "2024"
     },
     {
+      "id": "tmdb:126437",
+      "type": "series",
+      "name": "Aoashi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/uvWHFUtgD0V8Xy5lolwijRAN82O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+      "description": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tmdb:65249",
       "type": "series",
       "name": "ERASED",
@@ -1609,16 +1619,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/w6a3S1E5p3UfFcP3jkieXlAY5mz.jpg",
       "description": "Sakura Kinomoto, an elementary school student who discovers that she possesses magical powers after accidentally freeing a set of magical cards from the book they had been sealed in for years. She is then tasked with retrieving those cards in order to avoid an unknown catastrophe from befalling the world.",
       "releaseInfo": "1998"
-    },
-    {
-      "id": "tmdb:126437",
-      "type": "series",
-      "name": "Aoashi",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/uvWHFUtgD0V8Xy5lolwijRAN82O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-      "description": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
-      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:296286",

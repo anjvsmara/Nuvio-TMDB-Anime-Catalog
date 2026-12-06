@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:46:46.317Z",
+  "generatedAt": "2026-12-06T19:17:03.729Z",
   "source": "AniList averageScore",
   "minimumVotes": 500,
   "scanned": 500,
@@ -454,12 +454,20 @@
       "title": "Sound! Euphonium: The Movie - Our Promise: A Brand New Day"
     },
     {
+      "anilistId": 4106,
+      "title": "Trigun: Badlands Rumble"
+    },
+    {
       "anilistId": 7465,
       "title": "Time of Eve: The Movie"
     },
     {
       "anilistId": 21158,
       "title": "High Speed! -Free! Starting Days-"
+    },
+    {
+      "anilistId": 101811,
+      "title": "Code Geass: Lelouch of the Rebellion I - Initiation"
     },
     {
       "anilistId": 2397,
@@ -558,20 +566,12 @@
       "title": "Anohana the Movie: The Flower We Saw That Day"
     },
     {
-      "anilistId": 4106,
-      "title": "Trigun: Badlands Rumble"
-    },
-    {
       "anilistId": 103277,
       "title": "Fate/Grand Order Divine Realm of the Round Table: Camelot - Paladin; Agateram"
     },
     {
       "anilistId": 104990,
       "title": "PSYCHO-PASS: Sinners of the System 3 - On the Other Side of Love and Hate"
-    },
-    {
-      "anilistId": 101811,
-      "title": "Code Geass: Lelouch of the Rebellion I - Initiation"
     },
     {
       "anilistId": 20691,
@@ -906,6 +906,10 @@
       "title": "Winter Cup Highlights Episode 2 – Winter Cup Highlights -Beyond the Tears-"
     },
     {
+      "anilistId": 1301,
+      "title": "Galaxy Express 999 (Movie)"
+    },
+    {
       "anilistId": 108735,
       "title": "BanG Dream! FILM LIVE"
     },
@@ -1030,10 +1034,6 @@
       "title": "Inazuma Eleven GO the Movie: The Ultimate Bonds Gryphon"
     },
     {
-      "anilistId": 1301,
-      "title": "Galaxy Express 999 (Movie)"
-    },
-    {
       "anilistId": 21833,
       "title": "Haikara-san: Here Comes Miss Modern – Part 1"
     },
@@ -1058,7 +1058,7 @@
       "title": "Chainsaw Man – The Movie: Reze Arc",
       "score": 90,
       "votes": 119612,
-      "popularity": 258131,
+      "popularity": 259010,
       "rank": 1,
       "tmdbTitle": "Chainsaw Man - The Movie: Reze Arc"
     },
@@ -1068,7 +1068,7 @@
       "title": "Gintama: THE VERY FINAL",
       "score": 90,
       "votes": 19526,
-      "popularity": 57255,
+      "popularity": 57322,
       "rank": 2,
       "tmdbTitle": "Gintama: The Very Final"
     },
@@ -1078,7 +1078,7 @@
       "title": "A Silent Voice",
       "score": 88,
       "votes": 431154,
-      "popularity": 738007,
+      "popularity": 738942,
       "rank": 3,
       "tmdbTitle": "A Silent Voice: The Movie"
     },
@@ -1088,7 +1088,7 @@
       "title": "Gintama the Movie 2026: Yoshiwara in Flames",
       "score": 88,
       "votes": 1866,
-      "popularity": 7414,
+      "popularity": 7476,
       "rank": 4,
       "tmdbTitle": "Gintama the Movie 2026: Yoshiwara in Flames"
     },
@@ -1098,7 +1098,7 @@
       "title": "Violet Evergarden: the Movie",
       "score": 87,
       "votes": 78181,
-      "popularity": 206393,
+      "popularity": 206614,
       "rank": 5,
       "tmdbTitle": "Violet Evergarden: The Movie"
     },
@@ -1108,7 +1108,7 @@
       "title": "Revue Starlight: The Movie",
       "score": 87,
       "votes": 8333,
-      "popularity": 21783,
+      "popularity": 21825,
       "rank": 6,
       "tmdbTitle": "Revue Starlight: The Movie"
     },
@@ -1118,7 +1118,7 @@
       "title": "Spirited Away",
       "score": 86,
       "votes": 270561,
-      "popularity": 492385,
+      "popularity": 492864,
       "rank": 7,
       "tmdbTitle": "Spirited Away"
     },
@@ -1128,7 +1128,7 @@
       "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
       "score": 86,
       "votes": 80671,
-      "popularity": 211890,
+      "popularity": 212465,
       "rank": 8,
       "tmdbTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
     },
@@ -1138,7 +1138,7 @@
       "title": "LOOK BACK",
       "score": 86,
       "votes": 58353,
-      "popularity": 131320,
+      "popularity": 131604,
       "rank": 9,
       "tmdbTitle": "Look Back"
     },
@@ -1148,7 +1148,7 @@
       "title": "Umamusume: Pretty Derby - Beginning of a New Era",
       "score": 86,
       "votes": 17218,
-      "popularity": 34779,
+      "popularity": 34875,
       "rank": 10,
       "tmdbTitle": "Umamusume: Pretty Derby - Beginning of a New Era"
     },
@@ -1158,7 +1158,7 @@
       "title": "Your Name.",
       "score": 85,
       "votes": 412565,
-      "popularity": 733181,
+      "popularity": 734032,
       "rank": 11,
       "tmdbTitle": "Your Name."
     },
@@ -1168,7 +1168,7 @@
       "title": "Howl‘s Moving Castle",
       "score": 85,
       "votes": 195354,
-      "popularity": 372690,
+      "popularity": 373086,
       "rank": 12,
       "tmdbTitle": "Howl's Moving Castle"
     },
@@ -1178,7 +1178,7 @@
       "title": "Princess Mononoke",
       "score": 85,
       "votes": 156580,
-      "popularity": 309643,
+      "popularity": 309958,
       "rank": 13,
       "tmdbTitle": "Princess Mononoke"
     },
@@ -1188,7 +1188,7 @@
       "title": "Perfect Blue",
       "score": 85,
       "votes": 103011,
-      "popularity": 252400,
+      "popularity": 252690,
       "rank": 14,
       "tmdbTitle": "Perfect Blue"
     },
@@ -1198,7 +1198,7 @@
       "title": "Made in Abyss: Dawn of the Deep Soul",
       "score": 85,
       "votes": 68566,
-      "popularity": 167311,
+      "popularity": 167474,
       "rank": 15,
       "tmdbTitle": "Made in Abyss: Dawn of the Deep Soul"
     },
@@ -1207,20 +1207,10 @@
       "anilistId": 199340,
       "title": "Rascal Does Not Dream of a Dear Friend",
       "score": 85,
-      "votes": 821,
-      "popularity": 36921,
+      "votes": 861,
+      "popularity": 37111,
       "rank": 16,
       "tmdbTitle": "Rascal Does Not Dream of a Dear Friend"
-    },
-    {
-      "id": 635302,
-      "anilistId": 112151,
-      "title": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "score": 84,
-      "votes": 270444,
-      "popularity": 521304,
-      "rank": 17,
-      "tmdbTitle": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train"
     },
     {
       "id": 504253,
@@ -1228,8 +1218,8 @@
       "title": "I Want to Eat Your Pancreas",
       "score": 84,
       "votes": 183836,
-      "popularity": 386833,
-      "rank": 18,
+      "popularity": 387391,
+      "rank": 17,
       "tmdbTitle": "I Want to Eat Your Pancreas"
     },
     {
@@ -1238,8 +1228,8 @@
       "title": "Violet Evergarden: Eternity and the Auto Memory Doll",
       "score": 84,
       "votes": 71543,
-      "popularity": 149071,
-      "rank": 19,
+      "popularity": 149219,
+      "rank": 18,
       "tmdbTitle": "Violet Evergarden: Eternity and the Auto Memory Doll"
     },
     {
@@ -1247,10 +1237,20 @@
       "anilistId": 192809,
       "title": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
       "score": 84,
-      "votes": 8674,
-      "popularity": 32713,
-      "rank": 20,
+      "votes": 8794,
+      "popularity": 32880,
+      "rank": 19,
       "tmdbTitle": "JUJUTSU KAISEN: Hidden Inventory / Premature Death - The Movie"
+    },
+    {
+      "id": 635302,
+      "anilistId": 112151,
+      "title": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "score": 83,
+      "votes": 275999,
+      "popularity": 521828,
+      "rank": 20,
+      "tmdbTitle": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train"
     },
     {
       "id": 810693,
@@ -1258,7 +1258,7 @@
       "title": "JUJUTSU KAISEN 0",
       "score": 83,
       "votes": 223484,
-      "popularity": 452271,
+      "popularity": 452955,
       "rank": 21,
       "tmdbTitle": "Jujutsu Kaisen 0"
     },
@@ -1268,7 +1268,7 @@
       "title": "Grave of the Fireflies",
       "score": 83,
       "votes": 98279,
-      "popularity": 208294,
+      "popularity": 208534,
       "rank": 22,
       "tmdbTitle": "Grave of the Fireflies"
     },
@@ -1278,7 +1278,7 @@
       "title": "Wolf Children",
       "score": 83,
       "votes": 89060,
-      "popularity": 197557,
+      "popularity": 197716,
       "rank": 23,
       "tmdbTitle": "Wolf Children"
     },
@@ -1288,7 +1288,7 @@
       "title": "Rascal Does Not Dream of a Knapsack Kid",
       "score": 83,
       "votes": 29365,
-      "popularity": 90708,
+      "popularity": 90917,
       "rank": 24,
       "tmdbTitle": "Rascal Does Not Dream of a Knapsack Kid"
     },
@@ -1298,7 +1298,7 @@
       "title": "100 METERS",
       "score": 83,
       "votes": 20436,
-      "popularity": 47511,
+      "popularity": 47680,
       "rank": 25,
       "tmdbTitle": "100 METERS"
     },
@@ -1308,7 +1308,7 @@
       "title": "Laid-Back Camp The Movie",
       "score": 83,
       "votes": 11837,
-      "popularity": 40176,
+      "popularity": 40209,
       "rank": 26,
       "tmdbTitle": "Laid-Back Camp the Movie"
     },
@@ -1318,7 +1318,7 @@
       "title": "Teasing Master Takagi-san: The Movie",
       "score": 83,
       "votes": 10650,
-      "popularity": 31584,
+      "popularity": 31620,
       "rank": 27,
       "tmdbTitle": "Teasing Master Takagi-san: The Movie"
     },
@@ -1328,7 +1328,7 @@
       "title": "Blue Giant",
       "score": 83,
       "votes": 7320,
-      "popularity": 25765,
+      "popularity": 25806,
       "rank": 28,
       "tmdbTitle": "Blue Giant"
     },
@@ -1338,7 +1338,7 @@
       "title": "KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",
       "score": 82,
       "votes": 125019,
-      "popularity": 248922,
+      "popularity": 249182,
       "rank": 29,
       "tmdbTitle": "KONOSUBA – God's blessing on this wonderful world! Legend of Crimson"
     },
@@ -1348,7 +1348,7 @@
       "title": "Josee, the Tiger and the Fish",
       "score": 82,
       "votes": 75507,
-      "popularity": 192551,
+      "popularity": 192854,
       "rank": 30,
       "tmdbTitle": "Josee, the Tiger and the Fish"
     },
@@ -1358,7 +1358,7 @@
       "title": "Steins;Gate The Movie – Load Region of Déjà Vu",
       "score": 82,
       "votes": 72938,
-      "popularity": 143204,
+      "popularity": 143329,
       "rank": 31,
       "tmdbTitle": "Steins;Gate: The Movie - Load Region of Déjà Vu"
     },
@@ -1368,7 +1368,7 @@
       "title": "Maquia: When the Promised Flower Blooms",
       "score": 82,
       "votes": 55006,
-      "popularity": 150922,
+      "popularity": 151103,
       "rank": 32,
       "tmdbTitle": "Maquia: When the Promised Flower Blooms"
     },
@@ -1378,7 +1378,7 @@
       "title": "Fruits Basket -prelude-",
       "score": 82,
       "votes": 15548,
-      "popularity": 50577,
+      "popularity": 50633,
       "rank": 33,
       "tmdbTitle": "Fruits Basket -prelude-"
     },
@@ -1388,7 +1388,7 @@
       "title": "Sasaki and Miyano: Graduation",
       "score": 82,
       "votes": 8129,
-      "popularity": 26757,
+      "popularity": 26800,
       "rank": 34,
       "tmdbTitle": "Sasaki and Miyano: Graduation"
     },
@@ -1398,7 +1398,7 @@
       "title": "Natsume's Book of Friends the Movie: Ephemeral Bond",
       "score": 82,
       "votes": 6133,
-      "popularity": 18675,
+      "popularity": 18684,
       "rank": 35,
       "tmdbTitle": "Natsume's Book of Friends the Movie: Ephemeral Bond"
     },
@@ -1407,8 +1407,8 @@
       "anilistId": 112023,
       "title": "The Legend of Hei",
       "score": 82,
-      "votes": 5768,
-      "popularity": 22986,
+      "votes": 5774,
+      "popularity": 23057,
       "rank": 36,
       "tmdbTitle": "The Legend of Hei"
     },
@@ -1418,7 +1418,7 @@
       "title": "Miss Kobayashi's Dragon Maid: A lonely dragon wants to be loved",
       "score": 82,
       "votes": 5553,
-      "popularity": 28246,
+      "popularity": 28315,
       "rank": 37,
       "tmdbTitle": "Miss Kobayashi's Dragon Maid: A lonely dragon wants to be loved"
     },
@@ -1428,7 +1428,7 @@
       "title": "Detective Conan: Black Iron Submarine",
       "score": 82,
       "votes": 2668,
-      "popularity": 7368,
+      "popularity": 7379,
       "rank": 38,
       "tmdbTitle": "Detective Conan: Black Iron Submarine"
     },
@@ -1438,7 +1438,7 @@
       "title": "Zombie Land Saga: Yumeginga Paradise",
       "score": 82,
       "votes": 2537,
-      "popularity": 19513,
+      "popularity": 19547,
       "rank": 39,
       "tmdbTitle": "Zombie Land Saga: Yumeginga Paradise"
     },
@@ -1447,8 +1447,8 @@
       "anilistId": 133007,
       "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
       "score": 82,
-      "votes": 2166,
-      "popularity": 51851,
+      "votes": 2242,
+      "popularity": 51980,
       "rank": 40,
       "tmdbTitle": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-"
     },
@@ -1458,7 +1458,7 @@
       "title": "Weathering With You",
       "score": 81,
       "votes": 170694,
-      "popularity": 365338,
+      "popularity": 365775,
       "rank": 41,
       "tmdbTitle": "Weathering with You"
     },
@@ -1468,7 +1468,7 @@
       "title": "My Neighbor Totoro",
       "score": 81,
       "votes": 139818,
-      "popularity": 287196,
+      "popularity": 287457,
       "rank": 42,
       "tmdbTitle": "My Neighbor Totoro"
     },
@@ -1478,7 +1478,7 @@
       "title": "Kiki's Delivery Service",
       "score": 81,
       "votes": 98250,
-      "popularity": 191142,
+      "popularity": 191341,
       "rank": 43,
       "tmdbTitle": "Kiki's Delivery Service"
     },
@@ -1488,7 +1488,7 @@
       "title": "Suzume",
       "score": 81,
       "votes": 84859,
-      "popularity": 208733,
+      "popularity": 209094,
       "rank": 44,
       "tmdbTitle": "Suzume"
     },
@@ -1498,7 +1498,7 @@
       "title": "Dragon Ball Super: Broly",
       "score": 81,
       "votes": 72719,
-      "popularity": 127636,
+      "popularity": 127760,
       "rank": 45,
       "tmdbTitle": "Dragon Ball Super: Broly"
     },
@@ -1508,7 +1508,7 @@
       "title": "Nausicaä of the Valley of the Wind",
       "score": 81,
       "votes": 52397,
-      "popularity": 110609,
+      "popularity": 110709,
       "rank": 46,
       "tmdbTitle": "Warriors of the Wind"
     },
@@ -1518,7 +1518,7 @@
       "title": "Redline",
       "score": 81,
       "votes": 50471,
-      "popularity": 115825,
+      "popularity": 115940,
       "rank": 47,
       "tmdbTitle": "Redline"
     },
@@ -1528,7 +1528,7 @@
       "title": "Whisper of the Heart",
       "score": 81,
       "votes": 46700,
-      "popularity": 112093,
+      "popularity": 112199,
       "rank": 48,
       "tmdbTitle": "Whisper of the Heart"
     },
@@ -1538,7 +1538,7 @@
       "title": "Saga of Tanya the Evil - the Movie -",
       "score": 81,
       "votes": 45034,
-      "popularity": 106819,
+      "popularity": 106983,
       "rank": 49,
       "tmdbTitle": "Saga of Tanya the Evil: The Movie"
     },
@@ -1548,7 +1548,7 @@
       "title": "Tokyo Godfathers",
       "score": 81,
       "votes": 36611,
-      "popularity": 92112,
+      "popularity": 92232,
       "rank": 50,
       "tmdbTitle": "Tokyo Godfathers"
     },
@@ -1558,7 +1558,7 @@
       "title": "SPY x FAMILY CODE: White",
       "score": 81,
       "votes": 35893,
-      "popularity": 108240,
+      "popularity": 108384,
       "rank": 51,
       "tmdbTitle": "SPY x FAMILY CODE: White"
     },
@@ -1568,7 +1568,7 @@
       "title": "The Tale of The Princess Kaguya",
       "score": 81,
       "votes": 31887,
-      "popularity": 74737,
+      "popularity": 74804,
       "rank": 52,
       "tmdbTitle": "The Tale of The Princess Kaguya"
     },
@@ -1578,7 +1578,7 @@
       "title": "Millennium Actress",
       "score": 81,
       "votes": 25181,
-      "popularity": 66246,
+      "popularity": 66312,
       "rank": 53,
       "tmdbTitle": "Millennium Actress"
     },
@@ -1588,7 +1588,7 @@
       "title": "In This Corner of the World",
       "score": 81,
       "votes": 21585,
-      "popularity": 65249,
+      "popularity": 65303,
       "rank": 54,
       "tmdbTitle": "In This Corner of the World"
     },
@@ -1598,7 +1598,7 @@
       "title": "The Night is Short, Walk on Girl",
       "score": 81,
       "votes": 19225,
-      "popularity": 53692,
+      "popularity": 53745,
       "rank": 55,
       "tmdbTitle": "Night Is Short, Walk On Girl"
     },
@@ -1608,7 +1608,7 @@
       "title": "Non Non Biyori Vacation",
       "score": 81,
       "votes": 12194,
-      "popularity": 28042,
+      "popularity": 28056,
       "rank": 56,
       "tmdbTitle": "Non Non Biyori: Vacation"
     },
@@ -1618,7 +1618,7 @@
       "title": "Pompo: The Cinéphile",
       "score": 81,
       "votes": 9731,
-      "popularity": 32982,
+      "popularity": 33025,
       "rank": 57,
       "tmdbTitle": "Pompo the Cinephile"
     },
@@ -1628,7 +1628,7 @@
       "title": "Gridman Universe",
       "score": 81,
       "votes": 5254,
-      "popularity": 20546,
+      "popularity": 20563,
       "rank": 58,
       "tmdbTitle": "Gridman Universe"
     },
@@ -1638,7 +1638,7 @@
       "title": "Precure All Stars F",
       "score": 81,
       "votes": 1072,
-      "popularity": 2996,
+      "popularity": 3003,
       "rank": 59,
       "tmdbTitle": "Pretty Cure All Stars F"
     },
@@ -1648,7 +1648,7 @@
       "title": "Ponyo",
       "score": 80,
       "votes": 99428,
-      "popularity": 192856,
+      "popularity": 193051,
       "rank": 60,
       "tmdbTitle": "Ponyo"
     },
@@ -1658,7 +1658,7 @@
       "title": "Castle in the Sky",
       "score": 80,
       "votes": 64958,
-      "popularity": 136053,
+      "popularity": 136156,
       "rank": 61,
       "tmdbTitle": "Castle in the Sky"
     },
@@ -1668,7 +1668,7 @@
       "title": "The Wind Rises",
       "score": 80,
       "votes": 50031,
-      "popularity": 115700,
+      "popularity": 115818,
       "rank": 62,
       "tmdbTitle": "The Wind Rises"
     },
@@ -1678,7 +1678,7 @@
       "title": "Given The Movie",
       "score": 80,
       "votes": 41923,
-      "popularity": 96926,
+      "popularity": 96982,
       "rank": 63,
       "tmdbTitle": "Given"
     },
@@ -1688,7 +1688,7 @@
       "title": "Love, Chunibyo & Other Delusions: Take on Me",
       "score": 80,
       "votes": 41828,
-      "popularity": 88502,
+      "popularity": 88597,
       "rank": 64,
       "tmdbTitle": "Love, Chunibyo & Other Delusions! Take On Me"
     },
@@ -1698,7 +1698,7 @@
       "title": "The Tunnel to Summer, the Exit of Goodbyes",
       "score": 80,
       "votes": 34682,
-      "popularity": 117069,
+      "popularity": 117303,
       "rank": 65,
       "tmdbTitle": "The Tunnel to Summer, the Exit of Goodbyes"
     },
@@ -1708,7 +1708,7 @@
       "title": "Black Clover: Sword of the Wizard King",
       "score": 80,
       "votes": 34673,
-      "popularity": 104402,
+      "popularity": 104567,
       "rank": 66,
       "tmdbTitle": "Black Clover: Sword of the Wizard King"
     },
@@ -1718,7 +1718,7 @@
       "title": "One Piece: Stampede",
       "score": 80,
       "votes": 31581,
-      "popularity": 63451,
+      "popularity": 63515,
       "rank": 67,
       "tmdbTitle": "One Piece: Stampede"
     },
@@ -1728,7 +1728,7 @@
       "title": "Digimon Adventure: Last Evolution Kizuna",
       "score": 80,
       "votes": 4949,
-      "popularity": 13953,
+      "popularity": 13963,
       "rank": 68,
       "tmdbTitle": "Digimon Adventure: Last Evolution Kizuna"
     },
@@ -1738,7 +1738,7 @@
       "title": "STAND BY ME Doraemon 2",
       "score": 80,
       "votes": 3669,
-      "popularity": 8064,
+      "popularity": 8073,
       "rank": 69,
       "tmdbTitle": "Stand by Me Doraemon 2"
     },
@@ -1748,7 +1748,7 @@
       "title": "Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha",
       "score": 80,
       "votes": 3407,
-      "popularity": 11816,
+      "popularity": 11823,
       "rank": 70,
       "tmdbTitle": "Natsume's Book of Friends: The Waking Rock and the Strange Visitor"
     },
@@ -1758,7 +1758,7 @@
       "title": "Magical Girl Lyrical Nanoha: The Movie 2nd A's",
       "score": 80,
       "votes": 3403,
-      "popularity": 7792,
+      "popularity": 7794,
       "rank": 71,
       "tmdbTitle": "Magical Girl Lyrical Nanoha: The Movie 2nd A's"
     },
@@ -1768,7 +1768,7 @@
       "title": "Detective Conan: The Bride of Halloween",
       "score": 80,
       "votes": 2783,
-      "popularity": 7075,
+      "popularity": 7081,
       "rank": 72,
       "tmdbTitle": "Detective Conan: The Bride of Halloween"
     },
@@ -1778,7 +1778,7 @@
       "title": "ARIA The BENEDIZIONE",
       "score": 80,
       "votes": 2168,
-      "popularity": 6858,
+      "popularity": 6872,
       "rank": 73,
       "tmdbTitle": "Aria the Benedizione"
     },
@@ -1788,7 +1788,7 @@
       "title": "KIZUMONOGATARI -Koyomi Vamp-",
       "score": 80,
       "votes": 1549,
-      "popularity": 6818,
+      "popularity": 6839,
       "rank": 74,
       "tmdbTitle": "KIZUMONOGATARI -Koyomi Vamp-"
     },
@@ -1798,7 +1798,7 @@
       "title": "Akira",
       "score": 79,
       "votes": 109767,
-      "popularity": 237704,
+      "popularity": 237947,
       "rank": 75,
       "tmdbTitle": "Akira"
     },
@@ -1808,7 +1808,7 @@
       "title": "Into the Forest of Fireflies' Light",
       "score": 79,
       "votes": 90027,
-      "popularity": 198392,
+      "popularity": 198547,
       "rank": 76,
       "tmdbTitle": "Hotarubi no Mori e"
     },
@@ -1818,7 +1818,7 @@
       "title": "Paprika",
       "score": 79,
       "votes": 64981,
-      "popularity": 160766,
+      "popularity": 160961,
       "rank": 77,
       "tmdbTitle": "Paprika"
     },
@@ -1828,7 +1828,7 @@
       "title": "The Boy and the Beast",
       "score": 79,
       "votes": 47752,
-      "popularity": 113145,
+      "popularity": 113224,
       "rank": 78,
       "tmdbTitle": "The Boy and the Beast"
     },
@@ -1838,7 +1838,7 @@
       "title": "Kuroko's Basketball: Last Game",
       "score": 79,
       "votes": 44511,
-      "popularity": 91304,
+      "popularity": 91394,
       "rank": 79,
       "tmdbTitle": "Kuroko's Basketball the Movie: Last Game"
     },
@@ -1848,7 +1848,7 @@
       "title": "Rascal Does Not Dream of a Sister Venturing Out",
       "score": 79,
       "votes": 34771,
-      "popularity": 93612,
+      "popularity": 93813,
       "rank": 80,
       "tmdbTitle": "Rascal Does Not Dream of a Sister Venturing Out"
     },
@@ -1858,7 +1858,7 @@
       "title": "One Piece Film: Z",
       "score": 79,
       "votes": 34707,
-      "popularity": 65910,
+      "popularity": 65980,
       "rank": 81,
       "tmdbTitle": "One Piece Film: Z"
     },
@@ -1868,7 +1868,7 @@
       "title": "Sword of the Stranger",
       "score": 79,
       "votes": 31389,
-      "popularity": 77769,
+      "popularity": 77837,
       "rank": 82,
       "tmdbTitle": "Sword of the Stranger"
     },
@@ -1878,7 +1878,7 @@
       "title": "Vampire Hunter D: Bloodlust",
       "score": 79,
       "votes": 20339,
-      "popularity": 57593,
+      "popularity": 57698,
       "rank": 83,
       "tmdbTitle": "Vampire Hunter D: Bloodlust"
     },
@@ -1888,9 +1888,19 @@
       "title": "The Dangers in My Heart: The Movie",
       "score": 79,
       "votes": 2831,
-      "popularity": 31917,
+      "popularity": 32006,
       "rank": 84,
       "tmdbTitle": "The Dangers in My Heart: The Movie"
+    },
+    {
+      "id": 726550,
+      "anilistId": 117556,
+      "title": "ARIA The CREPUSCOLO",
+      "score": 79,
+      "votes": 2712,
+      "popularity": 8116,
+      "rank": 85,
+      "tmdbTitle": "Aria the Crepuscolo"
     },
     {
       "id": 592350,
@@ -1898,8 +1908,8 @@
       "title": "My Hero Academia: Heroes Rising",
       "score": 78,
       "votes": 84921,
-      "popularity": 178586,
-      "rank": 85,
+      "popularity": 178744,
+      "rank": 86,
       "tmdbTitle": "My Hero Academia: Heroes Rising"
     },
     {
@@ -1908,8 +1918,8 @@
       "title": "The Girl Who Leapt Through Time",
       "score": 78,
       "votes": 80588,
-      "popularity": 178251,
-      "rank": 86,
+      "popularity": 178403,
+      "rank": 87,
       "tmdbTitle": "The Girl Who Leapt Through Time"
     },
     {
@@ -1918,8 +1928,8 @@
       "title": "The Quintessential Quintuplets Movie",
       "score": 78,
       "votes": 47423,
-      "popularity": 121344,
-      "rank": 87,
+      "popularity": 121532,
+      "rank": 88,
       "tmdbTitle": "The Quintessential Quintuplets Movie"
     },
     {
@@ -1928,8 +1938,8 @@
       "title": "Bungo Stray Dogs: DEAD APPLE",
       "score": 78,
       "votes": 44335,
-      "popularity": 90828,
-      "rank": 88,
+      "popularity": 90895,
+      "rank": 89,
       "tmdbTitle": "Bungo Stray Dogs: Dead Apple"
     },
     {
@@ -1938,8 +1948,8 @@
       "title": "When Marnie Was There",
       "score": 78,
       "votes": 39673,
-      "popularity": 89572,
-      "rank": 89,
+      "popularity": 89644,
+      "rank": 90,
       "tmdbTitle": "When Marnie Was There"
     },
     {
@@ -1948,8 +1958,8 @@
       "title": "Porco Rosso",
       "score": 78,
       "votes": 39613,
-      "popularity": 79213,
-      "rank": 90,
+      "popularity": 79300,
+      "rank": 91,
       "tmdbTitle": "Porco Rosso"
     },
     {
@@ -1958,8 +1968,8 @@
       "title": "Sword Art Online the Movie -Progressive- Aria of a Starless Night",
       "score": 78,
       "votes": 35520,
-      "popularity": 103006,
-      "rank": 91,
+      "popularity": 103087,
+      "rank": 92,
       "tmdbTitle": "Sword Art Online the Movie - Progressive - Aria of a Starless Night"
     },
     {
@@ -1968,8 +1978,8 @@
       "title": "One Piece Film: Red",
       "score": 78,
       "votes": 32727,
-      "popularity": 80759,
-      "rank": 92,
+      "popularity": 80866,
+      "rank": 93,
       "tmdbTitle": "One Piece Film Red"
     },
     {
@@ -1978,8 +1988,8 @@
       "title": "One Piece Film: Strong World",
       "score": 78,
       "votes": 29847,
-      "popularity": 56758,
-      "rank": 93,
+      "popularity": 56802,
+      "rank": 94,
       "tmdbTitle": "One Piece Film: Strong World"
     },
     {
@@ -1988,8 +1998,8 @@
       "title": "Summer Ghost",
       "score": 78,
       "votes": 19467,
-      "popularity": 62997,
-      "rank": 94,
+      "popularity": 63110,
+      "rank": 95,
       "tmdbTitle": "Summer Ghost"
     },
     {
@@ -1998,8 +2008,8 @@
       "title": "One Piece: Baron Omatsuri and the Secret Island",
       "score": 78,
       "votes": 17325,
-      "popularity": 34646,
-      "rank": 95,
+      "popularity": 34678,
+      "rank": 96,
       "tmdbTitle": "One Piece: Baron Omatsuri and the Secret Island"
     },
     {
@@ -2008,8 +2018,8 @@
       "title": "OVERLORD: The Sacred Kingdom",
       "score": 78,
       "votes": 16568,
-      "popularity": 70079,
-      "rank": 96,
+      "popularity": 70186,
+      "rank": 97,
       "tmdbTitle": "OVERLORD: The Sacred Kingdom"
     },
     {
@@ -2018,8 +2028,8 @@
       "title": "Mobile Suit Gundam Hathaway",
       "score": 78,
       "votes": 8196,
-      "popularity": 21507,
-      "rank": 97,
+      "popularity": 21542,
+      "rank": 98,
       "tmdbTitle": "Mobile Suit Gundam Hathaway"
     },
     {
@@ -2028,8 +2038,8 @@
       "title": "Inu-Oh",
       "score": 78,
       "votes": 5724,
-      "popularity": 21335,
-      "rank": 98,
+      "popularity": 21369,
+      "rank": 99,
       "tmdbTitle": "Inu-Oh"
     },
     {
@@ -2037,20 +2047,10 @@
       "anilistId": 1921,
       "title": "Urusei Yatsura Movie 2: Beautiful Dreamer",
       "score": 78,
-      "votes": 3491,
-      "popularity": 8951,
-      "rank": 99,
-      "tmdbTitle": "Urusei Yatsura: Beautiful Dreamer"
-    },
-    {
-      "id": 726550,
-      "anilistId": 117556,
-      "title": "ARIA The CREPUSCOLO",
-      "score": 78,
-      "votes": 2708,
-      "popularity": 8104,
+      "votes": 3503,
+      "popularity": 8958,
       "rank": 100,
-      "tmdbTitle": "Aria the Crepuscolo"
+      "tmdbTitle": "Urusei Yatsura: Beautiful Dreamer"
     },
     {
       "id": 922495,
@@ -2058,7 +2058,7 @@
       "title": "BanG Dream! Poppin' Dream!",
       "score": 78,
       "votes": 2390,
-      "popularity": 7114,
+      "popularity": 7127,
       "rank": 101,
       "tmdbTitle": "BanG Dream! Poppin'Dream!"
     },
@@ -2068,7 +2068,7 @@
       "title": "Heart and Yummie",
       "score": 78,
       "votes": 2315,
-      "popularity": 6392,
+      "popularity": 6396,
       "rank": 102,
       "tmdbTitle": "Heart and Yummie"
     },
@@ -2077,8 +2077,8 @@
       "anilistId": 169754,
       "title": "Detective Conan: The Million-dollar Pentagram",
       "score": 78,
-      "votes": 1918,
-      "popularity": 5658,
+      "votes": 1954,
+      "popularity": 5668,
       "rank": 103,
       "tmdbTitle": "Detective Conan: The Million-Dollar Pentagram"
     },
@@ -2088,7 +2088,7 @@
       "title": "BanG Dream! FILM LIVE 2nd Stage",
       "score": 78,
       "votes": 1474,
-      "popularity": 4549,
+      "popularity": 4560,
       "rank": 104,
       "tmdbTitle": "BanG Dream! FILM LIVE 2nd Stage"
     },
@@ -2098,7 +2098,7 @@
       "title": "Ramayana: The Legend of Prince Rama",
       "score": 78,
       "votes": 1430,
-      "popularity": 4204,
+      "popularity": 4208,
       "rank": 105,
       "tmdbTitle": "Ramayana: The Legend of Prince Rama"
     },
@@ -2108,7 +2108,7 @@
       "title": "Summer Wars",
       "score": 77,
       "votes": 53701,
-      "popularity": 117192,
+      "popularity": 117273,
       "rank": 106,
       "tmdbTitle": "Summer Wars"
     },
@@ -2118,7 +2118,7 @@
       "title": "The Secret World of Arrietty",
       "score": 77,
       "votes": 50615,
-      "popularity": 110735,
+      "popularity": 110836,
       "rank": 107,
       "tmdbTitle": "Arrietty"
     },
@@ -2128,7 +2128,7 @@
       "title": "Promare",
       "score": 77,
       "votes": 47947,
-      "popularity": 111493,
+      "popularity": 111574,
       "rank": 108,
       "tmdbTitle": "Promare"
     },
@@ -2138,7 +2138,7 @@
       "title": "Code Geass: Lelouch of the Re;surrection",
       "score": 77,
       "votes": 39663,
-      "popularity": 99438,
+      "popularity": 99552,
       "rank": 109,
       "tmdbTitle": "Code Geass: Lelouch of the Re;surrection"
     },
@@ -2147,8 +2147,8 @@
       "anilistId": 112788,
       "title": "The Stranger by the Shore",
       "score": 77,
-      "votes": 33968,
-      "popularity": 82928,
+      "votes": 34689,
+      "popularity": 83016,
       "rank": 110,
       "tmdbTitle": "The Stranger by the Shore"
     },
@@ -2158,7 +2158,7 @@
       "title": "The Boy and the Heron",
       "score": 77,
       "votes": 30868,
-      "popularity": 69043,
+      "popularity": 69148,
       "rank": 111,
       "tmdbTitle": "The Boy and the Heron"
     },
@@ -2168,7 +2168,7 @@
       "title": "Patema Inverted",
       "score": 77,
       "votes": 30664,
-      "popularity": 83878,
+      "popularity": 83972,
       "rank": 112,
       "tmdbTitle": "Patema Inverted"
     },
@@ -2178,7 +2178,7 @@
       "title": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
       "score": 77,
       "votes": 30441,
-      "popularity": 109363,
+      "popularity": 109487,
       "rank": 113,
       "tmdbTitle": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond"
     },
@@ -2188,7 +2188,7 @@
       "title": "One Piece Film: Gold",
       "score": 77,
       "votes": 29174,
-      "popularity": 59447,
+      "popularity": 59504,
       "rank": 114,
       "tmdbTitle": "One Piece Film: GOLD"
     },
@@ -2198,7 +2198,7 @@
       "title": "Jin-Roh: The Wolf Brigade",
       "score": 77,
       "votes": 20515,
-      "popularity": 58852,
+      "popularity": 58939,
       "rank": 115,
       "tmdbTitle": "Jin-Roh: The Wolf Brigade"
     },
@@ -2208,7 +2208,7 @@
       "title": "Sword Art Online the Movie -Progressive- Scherzo of Deep Night",
       "score": 77,
       "votes": 19714,
-      "popularity": 62771,
+      "popularity": 62834,
       "rank": 116,
       "tmdbTitle": "Sword Art Online the Movie – Progressive – Scherzo of Deep Night"
     },
@@ -2218,7 +2218,7 @@
       "title": "Attack on Titan ~Chronicle~",
       "score": 77,
       "votes": 10219,
-      "popularity": 35525,
+      "popularity": 35558,
       "rank": 117,
       "tmdbTitle": "Attack on Titan: Chronicle"
     },
@@ -2228,7 +2228,7 @@
       "title": "Tekkonkinkreet",
       "score": 77,
       "votes": 10185,
-      "popularity": 35463,
+      "popularity": 35494,
       "rank": 118,
       "tmdbTitle": "Tekkonkinkreet"
     },
@@ -2238,7 +2238,7 @@
       "title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
       "score": 77,
       "votes": 10145,
-      "popularity": 20925,
+      "popularity": 20943,
       "rank": 119,
       "tmdbTitle": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem"
     },
@@ -2248,7 +2248,7 @@
       "title": "Lupin III: The First",
       "score": 77,
       "votes": 6946,
-      "popularity": 14736,
+      "popularity": 14750,
       "rank": 120,
       "tmdbTitle": "Lupin III: The First"
     },
@@ -2258,7 +2258,7 @@
       "title": "The Colors Within",
       "score": 77,
       "votes": 5549,
-      "popularity": 28021,
+      "popularity": 28056,
       "rank": 121,
       "tmdbTitle": "The Colors Within"
     },
@@ -2268,7 +2268,7 @@
       "title": "Detective Conan: The Scarlet Bullet",
       "score": 77,
       "votes": 3158,
-      "popularity": 8515,
+      "popularity": 8525,
       "rank": 122,
       "tmdbTitle": "Detective Conan: The Scarlet Bullet"
     },
@@ -2278,7 +2278,7 @@
       "title": "Free! -Road to the World- the Dream",
       "score": 77,
       "votes": 2813,
-      "popularity": 12327,
+      "popularity": 12332,
       "rank": 123,
       "tmdbTitle": "Free! Road to the World - The Dream"
     },
@@ -2288,7 +2288,7 @@
       "title": "Shoujo☆Kageki Revue Starlight: Rondo Rondo Rondo",
       "score": 77,
       "votes": 2066,
-      "popularity": 5963,
+      "popularity": 5967,
       "rank": 124,
       "tmdbTitle": "Revue Starlight: Rondo Rondo Rondo"
     },
@@ -2298,7 +2298,7 @@
       "title": "Milky☆Subway: The Galactic Limited Express – the Movie",
       "score": 77,
       "votes": 843,
-      "popularity": 3063,
+      "popularity": 3081,
       "rank": 125,
       "tmdbTitle": "Milky☆Subway: The Galactic Limited Express - the Movie"
     },
@@ -2308,7 +2308,7 @@
       "title": "Little Witch Academia",
       "score": 76,
       "votes": 46923,
-      "popularity": 102668,
+      "popularity": 102733,
       "rank": 126,
       "tmdbTitle": "Little Witch Academia"
     },
@@ -2318,7 +2318,7 @@
       "title": "The Anthem of the Heart",
       "score": 76,
       "votes": 37839,
-      "popularity": 99998,
+      "popularity": 100088,
       "rank": 127,
       "tmdbTitle": "The Anthem of the Heart"
     },
@@ -2328,7 +2328,7 @@
       "title": "My Hero Academia: World Heroes' Mission",
       "score": 76,
       "votes": 37061,
-      "popularity": 106012,
+      "popularity": 106132,
       "rank": 128,
       "tmdbTitle": "My Hero Academia: World Heroes' Mission"
     },
@@ -2338,7 +2338,7 @@
       "title": "Little Witch Academia: The Enchanted Parade",
       "score": 76,
       "votes": 26937,
-      "popularity": 55592,
+      "popularity": 55615,
       "rank": 129,
       "tmdbTitle": "Little Witch Academia: The Enchanted Parade"
     },
@@ -2348,7 +2348,7 @@
       "title": "Dragon Ball Super: SUPER HERO",
       "score": 76,
       "votes": 24678,
-      "popularity": 55751,
+      "popularity": 55821,
       "rank": 130,
       "tmdbTitle": "Dragon Ball Super: Super Hero"
     },
@@ -2358,7 +2358,7 @@
       "title": "Memories",
       "score": 76,
       "votes": 14148,
-      "popularity": 49916,
+      "popularity": 49958,
       "rank": 131,
       "tmdbTitle": "Memories"
     },
@@ -2368,7 +2368,7 @@
       "title": "My Hero Academia: You’re Next",
       "score": 76,
       "votes": 12624,
-      "popularity": 46410,
+      "popularity": 46502,
       "rank": 132,
       "tmdbTitle": "My Hero Academia: You're Next"
     },
@@ -2378,7 +2378,7 @@
       "title": "La Maison en Petits Cubes",
       "score": 76,
       "votes": 12562,
-      "popularity": 23287,
+      "popularity": 23303,
       "rank": 133,
       "tmdbTitle": "La Maison en Petits Cubes"
     },
@@ -2388,7 +2388,7 @@
       "title": "Fate/Grand Order Final Singularity - Grand Temple of Time: Solomon",
       "score": 76,
       "votes": 11495,
-      "popularity": 31848,
+      "popularity": 31885,
       "rank": 134,
       "tmdbTitle": "Fate/Grand Order Final Singularity – Grand Temple of Time: Solomon"
     },
@@ -2398,7 +2398,7 @@
       "title": "Mind Game",
       "score": 76,
       "votes": 10288,
-      "popularity": 31054,
+      "popularity": 31094,
       "rank": 135,
       "tmdbTitle": "Mind Game"
     },
@@ -2407,8 +2407,8 @@
       "anilistId": 179878,
       "title": "COLORFUL STAGE! The Movie: A Miku Who Can't Sing",
       "score": 76,
-      "votes": 6439,
-      "popularity": 23218,
+      "votes": 6448,
+      "popularity": 23270,
       "rank": 136,
       "tmdbTitle": "COLORFUL STAGE! The Movie: A Miku Who Can't Sing"
     },
@@ -2418,7 +2418,7 @@
       "title": "SHIROBAKO the Movie",
       "score": 76,
       "votes": 5852,
-      "popularity": 20683,
+      "popularity": 20701,
       "rank": 137,
       "tmdbTitle": "SHIROBAKO the Movie"
     },
@@ -2428,7 +2428,7 @@
       "title": "PSYCHO-PASS: Providence",
       "score": 76,
       "votes": 4889,
-      "popularity": 21842,
+      "popularity": 21867,
       "rank": 138,
       "tmdbTitle": "Psycho-Pass: Providence"
     },
@@ -2438,7 +2438,7 @@
       "title": "Magical Girl Lyrical Nanoha: The Movie 1st",
       "score": 76,
       "votes": 4522,
-      "popularity": 9679,
+      "popularity": 9684,
       "rank": 139,
       "tmdbTitle": "Magical Girl Lyrical Nanoha: The Movie 1st"
     },
@@ -2448,7 +2448,7 @@
       "title": "ON-GAKU: OUR SOUND",
       "score": 76,
       "votes": 3656,
-      "popularity": 10328,
+      "popularity": 10339,
       "rank": 140,
       "tmdbTitle": "On-Gaku: Our Sound"
     },
@@ -2458,7 +2458,7 @@
       "title": "Seitokai Yakuindomo Movie 2",
       "score": 76,
       "votes": 3103,
-      "popularity": 11972,
+      "popularity": 11980,
       "rank": 141,
       "tmdbTitle": "Seitokai Yakuindomo the Movie 2"
     },
@@ -2468,7 +2468,7 @@
       "title": "KAKUSHIGOTO Theatrical Edition",
       "score": 76,
       "votes": 2900,
-      "popularity": 14541,
+      "popularity": 14551,
       "rank": 142,
       "tmdbTitle": "Kakushigoto Theatrical Edition"
     },
@@ -2478,7 +2478,7 @@
       "title": "Backflip!! The Movie",
       "score": 76,
       "votes": 1639,
-      "popularity": 9004,
+      "popularity": 9011,
       "rank": 143,
       "tmdbTitle": "Backflip!! The Movie"
     },
@@ -2487,8 +2487,8 @@
       "anilistId": 198373,
       "title": "Assassination Classroom the Movie: Our Time",
       "score": 76,
-      "votes": 1578,
-      "popularity": 16175,
+      "votes": 1602,
+      "popularity": 16223,
       "rank": 144,
       "tmdbTitle": "Assassination Classroom the Movie: Our Time"
     },
@@ -2497,8 +2497,8 @@
       "anilistId": 185212,
       "title": "Detective Conan: One-Eyed Flashback",
       "score": 76,
-      "votes": 1229,
-      "popularity": 3883,
+      "votes": 1232,
+      "popularity": 3891,
       "rank": 145,
       "tmdbTitle": "Detective Conan: One-Eyed Flashback"
     },
@@ -2508,7 +2508,7 @@
       "title": "The Birth of Kitaro: The Mystery of GeGeGe",
       "score": 76,
       "votes": 759,
-      "popularity": 5885,
+      "popularity": 5892,
       "rank": 146,
       "tmdbTitle": "The Birth of Kitaro: The Mystery of GeGeGe"
     },
@@ -2518,7 +2518,7 @@
       "title": "The Garden of Words",
       "score": 75,
       "votes": 121526,
-      "popularity": 252637,
+      "popularity": 252860,
       "rank": 147,
       "tmdbTitle": "The Garden of Words"
     },
@@ -2528,7 +2528,7 @@
       "title": "The Cat Returns",
       "score": 75,
       "votes": 40379,
-      "popularity": 81391,
+      "popularity": 81466,
       "rank": 148,
       "tmdbTitle": "The Cat Returns"
     },
@@ -2538,7 +2538,7 @@
       "title": "Ride Your Wave",
       "score": 75,
       "votes": 34320,
-      "popularity": 105873,
+      "popularity": 106003,
       "rank": 149,
       "tmdbTitle": "Ride Your Wave"
     },
@@ -2548,7 +2548,7 @@
       "title": "From Up on Poppy Hill",
       "score": 75,
       "votes": 30391,
-      "popularity": 64267,
+      "popularity": 64319,
       "rank": 150,
       "tmdbTitle": "From Up on Poppy Hill"
     },
@@ -2558,7 +2558,7 @@
       "title": "Colorful ~ The Motion Picture",
       "score": 75,
       "votes": 19689,
-      "popularity": 55981,
+      "popularity": 56025,
       "rank": 151,
       "tmdbTitle": "Colorful"
     },
@@ -2568,7 +2568,7 @@
       "title": "Kabaneri of the Iron Fortress: The Battle of Unato",
       "score": 75,
       "votes": 18940,
-      "popularity": 51230,
+      "popularity": 51276,
       "rank": 152,
       "tmdbTitle": "Kabaneri of the Iron Fortress: The Battle of Unato"
     },
@@ -2578,7 +2578,7 @@
       "title": "Sing a Bit of Harmony",
       "score": 75,
       "votes": 9808,
-      "popularity": 45540,
+      "popularity": 45575,
       "rank": 153,
       "tmdbTitle": "Sing a Bit of Harmony"
     },
@@ -2588,7 +2588,7 @@
       "title": "Detective Conan: The Eleventh Striker",
       "score": 75,
       "votes": 5525,
-      "popularity": 11512,
+      "popularity": 11522,
       "rank": 154,
       "tmdbTitle": "Detective Conan: The Eleventh Striker"
     },
@@ -2598,7 +2598,7 @@
       "title": "Professor Layton and the Eternal Diva",
       "score": 75,
       "votes": 4457,
-      "popularity": 9232,
+      "popularity": 9242,
       "rank": 155,
       "tmdbTitle": "Professor Layton and the Eternal Diva"
     },
@@ -2607,8 +2607,8 @@
       "anilistId": 21638,
       "title": "Sound! Euphonium The Movie: Welcome to the Kitauji High School Concert Band",
       "score": 75,
-      "votes": 3884,
-      "popularity": 11798,
+      "votes": 3895,
+      "popularity": 11807,
       "rank": 156,
       "tmdbTitle": "Sound! Euphonium The Movie: Welcome to the Kitauji High School Concert Band"
     },
@@ -2618,7 +2618,7 @@
       "title": "The Concierge",
       "score": 75,
       "votes": 1903,
-      "popularity": 7991,
+      "popularity": 7997,
       "rank": 157,
       "tmdbTitle": "The Concierge"
     },
@@ -2628,7 +2628,7 @@
       "title": "KINMOZA The Movie: Thank you!!",
       "score": 75,
       "votes": 1425,
-      "popularity": 6465,
+      "popularity": 6470,
       "rank": 158,
       "tmdbTitle": "Kinmoza the Movie: Thank You!!"
     },
@@ -2638,7 +2638,7 @@
       "title": "Mahoutsukai Precure! Kiseki no Henshin! Cure Mofurun!",
       "score": 75,
       "votes": 1023,
-      "popularity": 2597,
+      "popularity": 2603,
       "rank": 159,
       "tmdbTitle": "Maho Girls Precure! the Movie: The Miraculous Transformation! Cure Mofurun!"
     },
@@ -2648,7 +2648,7 @@
       "title": "Doraemon: Nobita to Sora no Utopia",
       "score": 75,
       "votes": 633,
-      "popularity": 2177,
+      "popularity": 2178,
       "rank": 160,
       "tmdbTitle": "Doraemon: Nobita's Sky Utopia"
     },
@@ -2658,7 +2658,7 @@
       "title": "Fuuto PI: The Portrait of Kamen Rider Skull",
       "score": 75,
       "votes": 575,
-      "popularity": 3542,
+      "popularity": 3547,
       "rank": 161,
       "tmdbTitle": "Fuuto PI: The Portrait of Kamen Rider Skull"
     },
@@ -2668,7 +2668,7 @@
       "title": "My Hero Academia: Two Heroes",
       "score": 74,
       "votes": 114314,
-      "popularity": 226711,
+      "popularity": 226901,
       "rank": 162,
       "tmdbTitle": "My Hero Academia: Two Heroes"
     },
@@ -2678,7 +2678,7 @@
       "title": "Bleach the Movie: Hell Verse",
       "score": 74,
       "votes": 21525,
-      "popularity": 46174,
+      "popularity": 46221,
       "rank": 163,
       "tmdbTitle": "Bleach the Movie: Hell Verse"
     },
@@ -2688,7 +2688,7 @@
       "title": "To Every You I’ve Loved Before",
       "score": 74,
       "votes": 13553,
-      "popularity": 60043,
+      "popularity": 60128,
       "rank": 164,
       "tmdbTitle": "To Every You I've Loved Before"
     },
@@ -2697,8 +2697,8 @@
       "anilistId": 101249,
       "title": "Penguin Highway",
       "score": 74,
-      "votes": 12999,
-      "popularity": 42310,
+      "votes": 13015,
+      "popularity": 42354,
       "rank": 165,
       "tmdbTitle": "Penguin Highway"
     },
@@ -2708,7 +2708,7 @@
       "title": "Metropolis",
       "score": 74,
       "votes": 10631,
-      "popularity": 35379,
+      "popularity": 35403,
       "rank": 166,
       "tmdbTitle": "Metropolis"
     },
@@ -2718,7 +2718,7 @@
       "title": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
       "score": 74,
       "votes": 6474,
-      "popularity": 49615,
+      "popularity": 49716,
       "rank": 167,
       "tmdbTitle": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea"
     },
@@ -2728,7 +2728,7 @@
       "title": "Barefoot Gen",
       "score": 74,
       "votes": 5345,
-      "popularity": 17210,
+      "popularity": 17226,
       "rank": 168,
       "tmdbTitle": "Barefoot Gen"
     },
@@ -2738,7 +2738,7 @@
       "title": "Lonely Castle in the Mirror",
       "score": 74,
       "votes": 4320,
-      "popularity": 19308,
+      "popularity": 19338,
       "rank": 169,
       "tmdbTitle": "Lonely Castle in the Mirror"
     },
@@ -2748,7 +2748,7 @@
       "title": "Yowamushi Pedal: The Movie",
       "score": 74,
       "votes": 4285,
-      "popularity": 9727,
+      "popularity": 9739,
       "rank": 170,
       "tmdbTitle": "Yowamushi Pedal: The Movie"
     },
@@ -2758,7 +2758,7 @@
       "title": "Okko's Inn",
       "score": 74,
       "votes": 3351,
-      "popularity": 8885,
+      "popularity": 8894,
       "rank": 171,
       "tmdbTitle": "Okko's Inn"
     },
@@ -2767,8 +2767,8 @@
       "anilistId": 19115,
       "title": "Giovanni's Island",
       "score": 74,
-      "votes": 2972,
-      "popularity": 10730,
+      "votes": 2978,
+      "popularity": 10745,
       "rank": 172,
       "tmdbTitle": "Giovanni's Island"
     },
@@ -2777,8 +2777,8 @@
       "anilistId": 1211,
       "title": "Macross Plus Movie Edition",
       "score": 74,
-      "votes": 2307,
-      "popularity": 5987,
+      "votes": 2310,
+      "popularity": 5992,
       "rank": 173,
       "tmdbTitle": "Macross Plus: The Movie"
     },
@@ -2788,7 +2788,7 @@
       "title": "Magical Girl Lyrical Nanoha Detonation",
       "score": 74,
       "votes": 1880,
-      "popularity": 5150,
+      "popularity": 5153,
       "rank": 174,
       "tmdbTitle": "Magical Girl Lyrical Nanoha: Detonation"
     },
@@ -2798,7 +2798,7 @@
       "title": "Dog of Flanders",
       "score": 74,
       "votes": 1693,
-      "popularity": 6613,
+      "popularity": 6617,
       "rank": 175,
       "tmdbTitle": "The Dog of Flanders"
     },
@@ -2808,7 +2808,7 @@
       "title": "Tsurune The Movie - The First Shot -",
       "score": 74,
       "votes": 830,
-      "popularity": 8872,
+      "popularity": 8876,
       "rank": 176,
       "tmdbTitle": "Tsurune the Movie: The First Shot"
     },
@@ -2818,7 +2818,7 @@
       "title": "Sword Art Online the Movie: Ordinal Scale",
       "score": 73,
       "votes": 104124,
-      "popularity": 199457,
+      "popularity": 199625,
       "rank": 177,
       "tmdbTitle": "Sword Art Online the Movie: Ordinal Scale"
     },
@@ -2827,8 +2827,8 @@
       "anilistId": 114963,
       "title": "A Whisker Away",
       "score": 73,
-      "votes": 94541,
-      "popularity": 196108,
+      "votes": 94737,
+      "popularity": 196343,
       "rank": 178,
       "tmdbTitle": "A Whisker Away"
     },
@@ -2838,7 +2838,7 @@
       "title": "Words Bubble Up Like Soda Pop",
       "score": 73,
       "votes": 47894,
-      "popularity": 104199,
+      "popularity": 104323,
       "rank": 179,
       "tmdbTitle": "Words Bubble Up Like Soda Pop"
     },
@@ -2848,7 +2848,7 @@
       "title": "HELLO WORLD",
       "score": 73,
       "votes": 32779,
-      "popularity": 99416,
+      "popularity": 99533,
       "rank": 180,
       "tmdbTitle": "Hello World"
     },
@@ -2858,7 +2858,7 @@
       "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?: Arrow of the Orion",
       "score": 73,
       "votes": 28715,
-      "popularity": 72283,
+      "popularity": 72343,
       "rank": 181,
       "tmdbTitle": "Is It Wrong to Try to Pick Up Girls in a Dungeon?: Arrow of the Orion"
     },
@@ -2868,7 +2868,7 @@
       "title": "BELLE",
       "score": 73,
       "votes": 28674,
-      "popularity": 72009,
+      "popularity": 72080,
       "rank": 182,
       "tmdbTitle": "Belle"
     },
@@ -2878,7 +2878,7 @@
       "title": "Fairy Tail: Dragon Cry",
       "score": 73,
       "votes": 21542,
-      "popularity": 48302,
+      "popularity": 48335,
       "rank": 183,
       "tmdbTitle": "Fairy Tail: Dragon Cry"
     },
@@ -2888,7 +2888,7 @@
       "title": "Only Yesterday",
       "score": 73,
       "votes": 20230,
-      "popularity": 48815,
+      "popularity": 48855,
       "rank": 184,
       "tmdbTitle": "Only Yesterday"
     },
@@ -2898,7 +2898,7 @@
       "title": "BLUE LOCK THE MOVIE -EPISODE NAGI-",
       "score": 73,
       "votes": 16064,
-      "popularity": 52713,
+      "popularity": 52784,
       "rank": 185,
       "tmdbTitle": "BLUE LOCK THE MOVIE -EPISODE NAGI-"
     },
@@ -2908,7 +2908,7 @@
       "title": "Her Blue Sky",
       "score": 73,
       "votes": 14907,
-      "popularity": 50286,
+      "popularity": 50333,
       "rank": 186,
       "tmdbTitle": "Her Blue Sky"
     },
@@ -2918,7 +2918,7 @@
       "title": "To Me, The One Who Loved You",
       "score": 73,
       "votes": 12968,
-      "popularity": 56812,
+      "popularity": 56893,
       "rank": 187,
       "tmdbTitle": "To Me, the One Who Loved You"
     },
@@ -2928,7 +2928,7 @@
       "title": "Isekai Quartet The Movie: Another World",
       "score": 73,
       "votes": 7884,
-      "popularity": 31039,
+      "popularity": 31060,
       "rank": 188,
       "tmdbTitle": "Isekai Quartet the Movie: Another World"
     },
@@ -2938,7 +2938,7 @@
       "title": "A Letter to Momo",
       "score": 73,
       "votes": 7716,
-      "popularity": 22422,
+      "popularity": 22450,
       "rank": 189,
       "tmdbTitle": "A Letter to Momo"
     },
@@ -2948,7 +2948,7 @@
       "title": "Piano no Mori",
       "score": 73,
       "votes": 5072,
-      "popularity": 15791,
+      "popularity": 15796,
       "rank": 190,
       "tmdbTitle": "The Piano Forest"
     },
@@ -2957,8 +2957,8 @@
       "anilistId": 1441,
       "title": "Night on the Galactic Railroad",
       "score": 73,
-      "votes": 4153,
-      "popularity": 13969,
+      "votes": 4191,
+      "popularity": 13984,
       "rank": 191,
       "tmdbTitle": "Night on the Galactic Railroad"
     },
@@ -2968,7 +2968,7 @@
       "title": "Kaiju No. 8: Mission Recon",
       "score": 73,
       "votes": 3495,
-      "popularity": 27223,
+      "popularity": 27261,
       "rank": 192,
       "tmdbTitle": "Kaiju No. 8: Mission Recon"
     },
@@ -2978,7 +2978,7 @@
       "title": "Goodbye, Don Glees!",
       "score": 73,
       "votes": 2727,
-      "popularity": 13936,
+      "popularity": 13952,
       "rank": 193,
       "tmdbTitle": "Goodbye, Don Glees!"
     },
@@ -2988,7 +2988,7 @@
       "title": "Mobile Suit Gundam: Cucuruz Doan's Island",
       "score": 73,
       "votes": 2665,
-      "popularity": 6240,
+      "popularity": 6247,
       "rank": 194,
       "tmdbTitle": "Mobile Suit Gundam: Cucuruz Doan's Island"
     },
@@ -2998,7 +2998,7 @@
       "title": "Mobile Suit Gundam SEED FREEDOM",
       "score": 73,
       "votes": 2510,
-      "popularity": 7812,
+      "popularity": 7828,
       "rank": 195,
       "tmdbTitle": "Mobile Suit Gundam SEED FREEDOM"
     },
@@ -3008,7 +3008,7 @@
       "title": "Magical Girl Lyrical Nanoha: Reflection",
       "score": 73,
       "votes": 2308,
-      "popularity": 6302,
+      "popularity": 6306,
       "rank": 196,
       "tmdbTitle": "Magical Girl Lyrical Nanoha: Reflection"
     },
@@ -3018,7 +3018,7 @@
       "title": "Slam Dunk: Roar!! Basket Man Spirit",
       "score": 73,
       "votes": 1877,
-      "popularity": 4829,
+      "popularity": 4833,
       "rank": 197,
       "tmdbTitle": "Slam Dunk 4: Roar!! Basket Man Spirit"
     },
@@ -3028,7 +3028,7 @@
       "title": "Knights of Sidonia: Love Woven in the Stars",
       "score": 73,
       "votes": 1623,
-      "popularity": 9270,
+      "popularity": 9279,
       "rank": 198,
       "tmdbTitle": "Knights of Sidonia: Love Woven in the Stars"
     },
@@ -3038,7 +3038,7 @@
       "title": "City Hunter: Shinjuku Private Eyes",
       "score": 73,
       "votes": 1483,
-      "popularity": 4955,
+      "popularity": 4959,
       "rank": 199,
       "tmdbTitle": "City Hunter: Shinjuku Private Eyes"
     },
@@ -3048,7 +3048,7 @@
       "title": "Doraemon: Nobita no Takarajima",
       "score": 73,
       "votes": 1473,
-      "popularity": 3392,
+      "popularity": 3396,
       "rank": 200,
       "tmdbTitle": "Doraemon: Nobita's Treasure Island"
     }

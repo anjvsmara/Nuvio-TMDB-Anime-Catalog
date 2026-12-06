@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:46:23.292Z",
+  "generatedAt": "2026-12-06T19:16:32.955Z",
   "source": "AniList averageScore",
   "minimumVotes": 500,
   "scanned": 400,
@@ -25,8 +25,8 @@
       "anilistId": 5114,
       "title": "Fullmetal Alchemist: Brotherhood",
       "score": 90,
-      "votes": 357549,
-      "popularity": 748518,
+      "votes": 360313,
+      "popularity": 749375,
       "rank": 1,
       "tmdbTitle": "Fullmetal Alchemist: Brotherhood"
     },
@@ -36,7 +36,7 @@
       "title": "Frieren: Beyond Journey’s End",
       "score": 90,
       "votes": 220792,
-      "popularity": 504280,
+      "popularity": 505309,
       "rank": 2,
       "tmdbTitle": "Frieren: Beyond Journey's End"
     },
@@ -46,7 +46,7 @@
       "title": "Re:ZERO -Starting Life in Another World- Season 4",
       "score": 90,
       "votes": 45954,
-      "popularity": 160604,
+      "popularity": 161191,
       "rank": 3,
       "tmdbTitle": "Re:ZERO -Starting Life in Another World-"
     },
@@ -56,7 +56,7 @@
       "title": "Gintama Season 3",
       "score": 90,
       "votes": 39959,
-      "popularity": 121856,
+      "popularity": 121955,
       "rank": 4,
       "tmdbTitle": "Gintama"
     },
@@ -66,7 +66,7 @@
       "title": "Hunter x Hunter (2011)",
       "score": 89,
       "votes": 423472,
-      "popularity": 862704,
+      "popularity": 863640,
       "rank": 5,
       "tmdbTitle": "Hunter x Hunter"
     },
@@ -76,7 +76,7 @@
       "title": "Attack on Titan Season 3 Part 2",
       "score": 89,
       "votes": 352807,
-      "popularity": 627759,
+      "popularity": 628463,
       "rank": 6,
       "tmdbTitle": "Attack on Titan"
     },
@@ -86,7 +86,7 @@
       "title": "Steins;Gate",
       "score": 89,
       "votes": 254089,
-      "popularity": 610716,
+      "popularity": 611423,
       "rank": 7,
       "tmdbTitle": "Steins;Gate"
     },
@@ -96,7 +96,7 @@
       "title": "Kaguya-sama: Love is War -Ultra Romantic-",
       "score": 89,
       "votes": 137887,
-      "popularity": 300706,
+      "popularity": 301072,
       "rank": 8,
       "tmdbTitle": "Kaguya-sama: Love Is War"
     },
@@ -106,7 +106,7 @@
       "title": "Fruits Basket The Final Season",
       "score": 89,
       "votes": 74712,
-      "popularity": 180704,
+      "popularity": 180838,
       "rank": 9,
       "tmdbTitle": "Fruits Basket"
     },
@@ -116,7 +116,7 @@
       "title": "Owarimonogatari Second Season",
       "score": 89,
       "votes": 52984,
-      "popularity": 125792,
+      "popularity": 125908,
       "rank": 10,
       "tmdbTitle": "Monogatari"
     },
@@ -126,7 +126,7 @@
       "title": "March comes in like a lion Season 2",
       "score": 89,
       "votes": 52766,
-      "popularity": 131921,
+      "popularity": 132013,
       "rank": 11,
       "tmdbTitle": "March Comes In Like a Lion"
     },
@@ -135,8 +135,8 @@
       "anilistId": 2921,
       "title": "Tomorrow's Joe 2",
       "score": 89,
-      "votes": 6994,
-      "popularity": 22750,
+      "votes": 7110,
+      "popularity": 22793,
       "rank": 12,
       "tmdbTitle": "Tomorrow's Joe"
     },
@@ -146,7 +146,7 @@
       "title": "Clannad: After Story",
       "score": 88,
       "votes": 100506,
-      "popularity": 228541,
+      "popularity": 228768,
       "rank": 13,
       "tmdbTitle": "Clannad"
     },
@@ -156,7 +156,7 @@
       "title": "Vinland Saga Season 2",
       "score": 88,
       "votes": 98527,
-      "popularity": 286466,
+      "popularity": 286952,
       "rank": 14,
       "tmdbTitle": "Vinland Saga"
     },
@@ -166,7 +166,7 @@
       "title": "Monster",
       "score": 88,
       "votes": 92851,
-      "popularity": 354526,
+      "popularity": 355056,
       "rank": 15,
       "tmdbTitle": "Monster"
     },
@@ -176,7 +176,7 @@
       "title": "The Apothecary Diaries Season 2",
       "score": 88,
       "votes": 85720,
-      "popularity": 221358,
+      "popularity": 222035,
       "rank": 16,
       "tmdbTitle": "The Apothecary Diaries"
     },
@@ -186,7 +186,7 @@
       "title": "BLEACH: Thousand-Year Blood War",
       "score": 88,
       "votes": 78553,
-      "popularity": 217315,
+      "popularity": 217704,
       "rank": 17,
       "tmdbTitle": "Bleach"
     },
@@ -195,8 +195,8 @@
       "anilistId": 195604,
       "title": "Black Clover Season 2",
       "score": 88,
-      "votes": 7689,
-      "popularity": 116475,
+      "votes": 9095,
+      "popularity": 117604,
       "rank": 18,
       "tmdbTitle": "Black Clover"
     },
@@ -206,7 +206,7 @@
       "title": "ONE PIECE",
       "score": 87,
       "votes": 292159,
-      "popularity": 774839,
+      "popularity": 775663,
       "rank": 19,
       "tmdbTitle": "One Piece"
     },
@@ -216,7 +216,7 @@
       "title": "Mob Psycho 100 II",
       "score": 87,
       "votes": 236979,
-      "popularity": 459564,
+      "popularity": 459990,
       "rank": 20,
       "tmdbTitle": "Mob Psycho 100"
     },
@@ -226,7 +226,7 @@
       "title": "Code Geass: Lelouch of the Rebellion R2",
       "score": 87,
       "votes": 202012,
-      "popularity": 373129,
+      "popularity": 373592,
       "rank": 21,
       "tmdbTitle": "Code Geass: Lelouch of the Rebellion"
     },
@@ -236,7 +236,7 @@
       "title": "HAIKYU!! 3rd Season",
       "score": 87,
       "votes": 198619,
-      "popularity": 369673,
+      "popularity": 369981,
       "rank": 22,
       "tmdbTitle": "Haikyu!!"
     },
@@ -246,7 +246,7 @@
       "title": "BOCCHI THE ROCK!",
       "score": 87,
       "votes": 133922,
-      "popularity": 276267,
+      "popularity": 276758,
       "rank": 23,
       "tmdbTitle": "BOCCHI THE ROCK!"
     },
@@ -255,8 +255,8 @@
       "anilistId": 131586,
       "title": "86 EIGHTY-SIX Part 2",
       "score": 87,
-      "votes": 90839,
-      "popularity": 204863,
+      "votes": 99633,
+      "popularity": 205213,
       "rank": 24,
       "tmdbTitle": "86 EIGHTY-SIX"
     },
@@ -266,7 +266,7 @@
       "title": "Hajime no Ippo: The Fighting!",
       "score": 87,
       "votes": 51960,
-      "popularity": 150048,
+      "popularity": 150272,
       "rank": 25,
       "tmdbTitle": "Fighting Spirit"
     },
@@ -276,7 +276,7 @@
       "title": "My Hero Academia FINAL SEASON",
       "score": 87,
       "votes": 43810,
-      "popularity": 142980,
+      "popularity": 143396,
       "rank": 26,
       "tmdbTitle": "My Hero Academia"
     },
@@ -286,7 +286,7 @@
       "title": "Journal with Witch",
       "score": 87,
       "votes": 14286,
-      "popularity": 54669,
+      "popularity": 54847,
       "rank": 27,
       "tmdbTitle": "Journal with Witch"
     },
@@ -296,7 +296,7 @@
       "title": "Sound! Euphonium 3",
       "score": 87,
       "votes": 13455,
-      "popularity": 37576,
+      "popularity": 37640,
       "rank": 28,
       "tmdbTitle": "Sound! Euphonium"
     },
@@ -306,7 +306,7 @@
       "title": "JUJUTSU KAISEN Season 2",
       "score": 86,
       "votes": 224555,
-      "popularity": 511837,
+      "popularity": 512698,
       "rank": 29,
       "tmdbTitle": "JUJUTSU KAISEN"
     },
@@ -316,7 +316,7 @@
       "title": "Cowboy Bebop",
       "score": 86,
       "votes": 170305,
-      "popularity": 479117,
+      "popularity": 479608,
       "rank": 30,
       "tmdbTitle": "Cowboy Bebop"
     },
@@ -326,7 +326,7 @@
       "title": "Ping Pong the Animation",
       "score": 86,
       "votes": 52192,
-      "popularity": 127671,
+      "popularity": 127800,
       "rank": 31,
       "tmdbTitle": "Ping Pong the Animation"
     },
@@ -336,7 +336,7 @@
       "title": "The Dangers in My Heart Season 2",
       "score": 86,
       "votes": 48467,
-      "popularity": 110020,
+      "popularity": 110234,
       "rank": 32,
       "tmdbTitle": "The Dangers in My Heart"
     },
@@ -346,7 +346,7 @@
       "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
       "score": 86,
       "votes": 40198,
-      "popularity": 181143,
+      "popularity": 181721,
       "rank": 33,
       "tmdbTitle": "Mushoku Tensei: Jobless Reincarnation"
     },
@@ -356,7 +356,7 @@
       "title": "Orb: On the Movements of the Earth",
       "score": 86,
       "votes": 34117,
-      "popularity": 129771,
+      "popularity": 130177,
       "rank": 34,
       "tmdbTitle": "Orb: On the Movements of the Earth"
     },
@@ -366,7 +366,7 @@
       "title": "OSHI NO KO Season 3",
       "score": 86,
       "votes": 22623,
-      "popularity": 116480,
+      "popularity": 116751,
       "rank": 35,
       "tmdbTitle": "【OSHI NO KO】"
     },
@@ -376,7 +376,7 @@
       "title": "MUSHI-SHI The Next Passage",
       "score": 86,
       "votes": 22583,
-      "popularity": 69204,
+      "popularity": 69248,
       "rank": 36,
       "tmdbTitle": "Mushi-Shi"
     },
@@ -385,8 +385,8 @@
       "anilistId": 21733,
       "title": "Descending Stories: Showa Genroku Rakugo Shinju",
       "score": 86,
-      "votes": 17444,
-      "popularity": 54605,
+      "votes": 17462,
+      "popularity": 54633,
       "rank": 37,
       "tmdbTitle": "Descending Stories"
     },
@@ -396,7 +396,7 @@
       "title": "Umamusume: Cinderella Gray 2nd Cour",
       "score": 86,
       "votes": 12983,
-      "popularity": 31600,
+      "popularity": 31687,
       "rank": 38,
       "tmdbTitle": "Umamusume: Cinderella Gray"
     },
@@ -406,7 +406,7 @@
       "title": "Kingdom Season 3",
       "score": 86,
       "votes": 9053,
-      "popularity": 27808,
+      "popularity": 27852,
       "rank": 39,
       "tmdbTitle": "Kingdom"
     },
@@ -416,7 +416,7 @@
       "title": "ARIA The ORIGINATION",
       "score": 86,
       "votes": 8736,
-      "popularity": 37282,
+      "popularity": 37314,
       "rank": 40,
       "tmdbTitle": "Aria"
     },
@@ -426,7 +426,7 @@
       "title": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
       "score": 85,
       "votes": 264747,
-      "popularity": 499262,
+      "popularity": 499897,
       "rank": 41,
       "tmdbTitle": "Demon Slayer: Kimetsu no Yaiba"
     },
@@ -436,7 +436,7 @@
       "title": "Violet Evergarden",
       "score": 85,
       "votes": 226902,
-      "popularity": 561057,
+      "popularity": 561689,
       "rank": 42,
       "tmdbTitle": "Violet Evergarden"
     },
@@ -446,7 +446,7 @@
       "title": "JoJo's Bizarre Adventure: Golden Wind",
       "score": 85,
       "votes": 166926,
-      "popularity": 308872,
+      "popularity": 309274,
       "rank": 43,
       "tmdbTitle": "JoJo's Bizarre Adventure"
     },
@@ -456,7 +456,7 @@
       "title": "Gurren Lagann",
       "score": 85,
       "votes": 158083,
-      "popularity": 392086,
+      "popularity": 392587,
       "rank": 44,
       "tmdbTitle": "Gurren Lagann"
     },
@@ -466,7 +466,7 @@
       "title": "Delicious in Dungeon",
       "score": 85,
       "votes": 81655,
-      "popularity": 235514,
+      "popularity": 235929,
       "rank": 45,
       "tmdbTitle": "Delicious in Dungeon"
     },
@@ -476,7 +476,7 @@
       "title": "ODDTAXI",
       "score": 85,
       "votes": 63143,
-      "popularity": 154729,
+      "popularity": 154902,
       "rank": 46,
       "tmdbTitle": "ODDTAXI"
     },
@@ -486,7 +486,7 @@
       "title": "Made in Abyss: The Golden City of the Scorching Sun",
       "score": 85,
       "votes": 62118,
-      "popularity": 160792,
+      "popularity": 160967,
       "rank": 47,
       "tmdbTitle": "Made in Abyss"
     },
@@ -496,7 +496,7 @@
       "title": "NANA",
       "score": 85,
       "votes": 57658,
-      "popularity": 214406,
+      "popularity": 214704,
       "rank": 48,
       "tmdbTitle": "NANA"
     },
@@ -506,7 +506,7 @@
       "title": "Dr. STONE SCIENCE FUTURE Cour 2",
       "score": 85,
       "votes": 31412,
-      "popularity": 93398,
+      "popularity": 93617,
       "rank": 49,
       "tmdbTitle": "Dr. STONE"
     },
@@ -516,7 +516,7 @@
       "title": "Bungo Stray Dogs 5",
       "score": 85,
       "votes": 29564,
-      "popularity": 83787,
+      "popularity": 83905,
       "rank": 50,
       "tmdbTitle": "Bungo Stray Dogs"
     },
@@ -526,7 +526,7 @@
       "title": "Natsume's Book of Friends Season 4",
       "score": 85,
       "votes": 18359,
-      "popularity": 49832,
+      "popularity": 49865,
       "rank": 51,
       "tmdbTitle": "Natsume's Book of Friends"
     },
@@ -536,7 +536,7 @@
       "title": "Chihayafuru 3",
       "score": 85,
       "votes": 17908,
-      "popularity": 45927,
+      "popularity": 45964,
       "rank": 52,
       "tmdbTitle": "Chihayafuru"
     },
@@ -546,7 +546,7 @@
       "title": "Death Note",
       "score": 84,
       "votes": 541259,
-      "popularity": 989089,
+      "popularity": 990256,
       "rank": 53,
       "tmdbTitle": "Death Note"
     },
@@ -556,7 +556,7 @@
       "title": "Your lie in April",
       "score": 84,
       "votes": 295298,
-      "popularity": 628824,
+      "popularity": 629558,
       "rank": 54,
       "tmdbTitle": "Your Lie in April"
     },
@@ -566,7 +566,7 @@
       "title": "Solo Leveling Season 2 -Arise from the Shadow-",
       "score": 84,
       "votes": 144899,
-      "popularity": 325837,
+      "popularity": 326503,
       "rank": 55,
       "tmdbTitle": "Solo Leveling"
     },
@@ -576,7 +576,7 @@
       "title": "Fate/Zero Season 2",
       "score": 84,
       "votes": 137164,
-      "popularity": 246353,
+      "popularity": 246535,
       "rank": 56,
       "tmdbTitle": "Fate/Zero"
     },
@@ -586,7 +586,7 @@
       "title": "BANANA FISH",
       "score": 84,
       "votes": 108034,
-      "popularity": 315502,
+      "popularity": 315775,
       "rank": 57,
       "tmdbTitle": "Banana Fish"
     },
@@ -596,7 +596,7 @@
       "title": "Samurai Champloo",
       "score": 84,
       "votes": 104270,
-      "popularity": 287227,
+      "popularity": 287516,
       "rank": 58,
       "tmdbTitle": "Samurai Champloo"
     },
@@ -606,7 +606,7 @@
       "title": "Steins;Gate 0",
       "score": 84,
       "votes": 99373,
-      "popularity": 228015,
+      "popularity": 228241,
       "rank": 59,
       "tmdbTitle": "Steins;Gate 0"
     },
@@ -616,7 +616,7 @@
       "title": "The Fragrant Flower Blooms With Dignity",
       "score": 84,
       "votes": 79945,
-      "popularity": 224545,
+      "popularity": 225178,
       "rank": 60,
       "tmdbTitle": "The Fragrant Flower Blooms with Dignity"
     },
@@ -626,7 +626,7 @@
       "title": "Berserk",
       "score": 84,
       "votes": 70661,
-      "popularity": 191994,
+      "popularity": 192295,
       "rank": 61,
       "tmdbTitle": "Berserk"
     },
@@ -636,7 +636,7 @@
       "title": "A Place Further Than the Universe",
       "score": 84,
       "votes": 64980,
-      "popularity": 170643,
+      "popularity": 170784,
       "rank": 62,
       "tmdbTitle": "A Place Further than the Universe"
     },
@@ -646,7 +646,7 @@
       "title": "GTO: Great Teacher Onizuka",
       "score": 84,
       "votes": 62169,
-      "popularity": 180460,
+      "popularity": 180649,
       "rank": 63,
       "tmdbTitle": "Great Teacher Onizuka"
     },
@@ -656,7 +656,7 @@
       "title": "The Tatami Galaxy",
       "score": 84,
       "votes": 42514,
-      "popularity": 151803,
+      "popularity": 151952,
       "rank": 64,
       "tmdbTitle": "The Tatami Galaxy"
     },
@@ -666,7 +666,7 @@
       "title": "Laid-Back Camp Season 2",
       "score": 84,
       "votes": 31760,
-      "popularity": 80145,
+      "popularity": 80211,
       "rank": 65,
       "tmdbTitle": "Laid-Back Camp"
     },
@@ -676,7 +676,7 @@
       "title": "Call of the Night Season 2",
       "score": 84,
       "votes": 28266,
-      "popularity": 108936,
+      "popularity": 109167,
       "rank": 66,
       "tmdbTitle": "Call of the Night"
     },
@@ -686,7 +686,7 @@
       "title": "Grand Blue Dreaming Season 2",
       "score": 84,
       "votes": 24066,
-      "popularity": 72077,
+      "popularity": 72207,
       "rank": 67,
       "tmdbTitle": "Grand Blue Dreaming"
     },
@@ -696,7 +696,7 @@
       "title": "You and I Are Polar Opposites Season 2",
       "score": 84,
       "votes": 18412,
-      "popularity": 73954,
+      "popularity": 74344,
       "rank": 68,
       "tmdbTitle": "You and I Are Polar Opposites"
     },
@@ -706,7 +706,7 @@
       "title": "Ghost in the Shell: Stand Alone Complex 2nd GIG",
       "score": 84,
       "votes": 15543,
-      "popularity": 45623,
+      "popularity": 45663,
       "rank": 69,
       "tmdbTitle": "Ghost in the Shell: Stand Alone Complex"
     },
@@ -715,8 +715,8 @@
       "anilistId": 202269,
       "title": "Love Unseen Beneath the Clear Night Sky",
       "score": 84,
-      "votes": 14494,
-      "popularity": 59310,
+      "votes": 15044,
+      "popularity": 59672,
       "rank": 70,
       "tmdbTitle": "Love Unseen Beneath the Clear Night Sky"
     },
@@ -726,7 +726,7 @@
       "title": "The Promised Neverland",
       "score": 83,
       "votes": 338760,
-      "popularity": 646535,
+      "popularity": 647090,
       "rank": 71,
       "tmdbTitle": "The Promised Neverland"
     },
@@ -736,7 +736,7 @@
       "title": "Chainsaw Man",
       "score": 83,
       "votes": 306202,
-      "popularity": 658510,
+      "popularity": 659680,
       "rank": 72,
       "tmdbTitle": "Chainsaw Man"
     },
@@ -746,7 +746,7 @@
       "title": "SPY x FAMILY",
       "score": 83,
       "votes": 276633,
-      "popularity": 587515,
+      "popularity": 588267,
       "rank": 73,
       "tmdbTitle": "SPY x FAMILY"
     },
@@ -756,7 +756,7 @@
       "title": "Neon Genesis Evangelion",
       "score": 83,
       "votes": 233811,
-      "popularity": 509142,
+      "popularity": 509771,
       "rank": 74,
       "tmdbTitle": "Neon Genesis Evangelion"
     },
@@ -766,7 +766,7 @@
       "title": "Assassination Classroom Second Season",
       "score": 83,
       "votes": 192546,
-      "popularity": 377502,
+      "popularity": 377866,
       "rank": 75,
       "tmdbTitle": "Assassination Classroom"
     },
@@ -776,7 +776,7 @@
       "title": "DAN DA DAN",
       "score": 83,
       "votes": 177284,
-      "popularity": 403287,
+      "popularity": 404046,
       "rank": 76,
       "tmdbTitle": "Dan Da Dan"
     },
@@ -786,7 +786,7 @@
       "title": "Puella Magi Madoka Magica",
       "score": 83,
       "votes": 164459,
-      "popularity": 335835,
+      "popularity": 336272,
       "rank": 77,
       "tmdbTitle": "Puella Magi Madoka Magica"
     },
@@ -796,7 +796,7 @@
       "title": "given",
       "score": 83,
       "votes": 97242,
-      "popularity": 215233,
+      "popularity": 215403,
       "rank": 78,
       "tmdbTitle": "given"
     },
@@ -806,7 +806,7 @@
       "title": "The Disastrous Life of Saiki K. Season 2",
       "score": 83,
       "votes": 92728,
-      "popularity": 194451,
+      "popularity": 194656,
       "rank": 79,
       "tmdbTitle": "The Disastrous Life of Saiki K."
     },
@@ -816,7 +816,7 @@
       "title": "Ranking of Kings",
       "score": 83,
       "votes": 89498,
-      "popularity": 229826,
+      "popularity": 230075,
       "rank": 80,
       "tmdbTitle": "Ranking of Kings"
     },
@@ -826,7 +826,7 @@
       "title": "Nichijou - My Ordinary Life",
       "score": 83,
       "votes": 81783,
-      "popularity": 246259,
+      "popularity": 246519,
       "rank": 81,
       "tmdbTitle": "Nichijou: My Ordinary Life"
     },
@@ -836,7 +836,7 @@
       "title": "Summer Time Rendering",
       "score": 83,
       "votes": 75821,
-      "popularity": 233520,
+      "popularity": 233865,
       "rank": 82,
       "tmdbTitle": "Summer Time Rendering"
     },
@@ -846,7 +846,7 @@
       "title": "Land of the Lustrous",
       "score": 83,
       "votes": 58898,
-      "popularity": 164248,
+      "popularity": 164424,
       "rank": 83,
       "tmdbTitle": "Land of the Lustrous"
     },
@@ -856,7 +856,7 @@
       "title": "Yu Yu Hakusho: Ghostfiles",
       "score": 83,
       "votes": 54628,
-      "popularity": 162384,
+      "popularity": 162531,
       "rank": 84,
       "tmdbTitle": "Yu Yu Hakusho"
     },
@@ -866,7 +866,7 @@
       "title": "Hunter x Hunter",
       "score": 83,
       "votes": 45394,
-      "popularity": 138265,
+      "popularity": 138421,
       "rank": 85,
       "tmdbTitle": "Hunter x Hunter"
     },
@@ -876,7 +876,7 @@
       "title": "Run with the Wind",
       "score": 83,
       "votes": 34906,
-      "popularity": 99682,
+      "popularity": 99758,
       "rank": 86,
       "tmdbTitle": "Run with the Wind"
     },
@@ -886,7 +886,7 @@
       "title": "That Time I Got Reincarnated as a Slime Season 4",
       "score": 83,
       "votes": 32980,
-      "popularity": 151067,
+      "popularity": 151464,
       "rank": 87,
       "tmdbTitle": "That Time I Got Reincarnated as a Slime"
     },
@@ -896,7 +896,7 @@
       "title": "Bakuman. 3",
       "score": 83,
       "votes": 30791,
-      "popularity": 59534,
+      "popularity": 59567,
       "rank": 88,
       "tmdbTitle": "Bakuman"
     },
@@ -906,7 +906,7 @@
       "title": "The Ramparts of Ice",
       "score": 83,
       "votes": 27415,
-      "popularity": 93550,
+      "popularity": 94313,
       "rank": 89,
       "tmdbTitle": "The Ramparts of Ice"
     },
@@ -916,7 +916,7 @@
       "title": "Kono Oto Tomare!: Sounds of Life Season 2",
       "score": 83,
       "votes": 24189,
-      "popularity": 55364,
+      "popularity": 55444,
       "rank": 90,
       "tmdbTitle": "Kono Oto Tomare!: Sounds of Life"
     },
@@ -926,7 +926,7 @@
       "title": "Girls Band Cry",
       "score": 83,
       "votes": 23862,
-      "popularity": 69399,
+      "popularity": 69505,
       "rank": 91,
       "tmdbTitle": "Girls Band Cry"
     },
@@ -936,7 +936,7 @@
       "title": "Golden Kamuy Season 3",
       "score": 83,
       "votes": 23014,
-      "popularity": 55302,
+      "popularity": 55346,
       "rank": 92,
       "tmdbTitle": "Golden Kamuy"
     },
@@ -946,7 +946,7 @@
       "title": "Slam Dunk",
       "score": 83,
       "votes": 21263,
-      "popularity": 75388,
+      "popularity": 75474,
       "rank": 93,
       "tmdbTitle": "Slam Dunk"
     },
@@ -956,7 +956,7 @@
       "title": "Revolutionary Girl Utena",
       "score": 83,
       "votes": 19479,
-      "popularity": 83191,
+      "popularity": 83284,
       "rank": 94,
       "tmdbTitle": "Revolutionary Girl Utena"
     },
@@ -966,7 +966,7 @@
       "title": "Umamusume: Pretty Derby Season 2",
       "score": 83,
       "votes": 17235,
-      "popularity": 49394,
+      "popularity": 49476,
       "rank": 95,
       "tmdbTitle": "Umamusume: Pretty Derby"
     },
@@ -976,7 +976,7 @@
       "title": "Non Non Biyori Nonstop",
       "score": 83,
       "votes": 13720,
-      "popularity": 41483,
+      "popularity": 41513,
       "rank": 96,
       "tmdbTitle": "Non Non Biyori"
     },
@@ -986,7 +986,7 @@
       "title": "Medalist",
       "score": 83,
       "votes": 12513,
-      "popularity": 42875,
+      "popularity": 42961,
       "rank": 97,
       "tmdbTitle": "Medalist"
     },
@@ -996,7 +996,7 @@
       "title": "Jaadugar: A Witch in Mongolia",
       "score": 83,
       "votes": 11682,
-      "popularity": 49762,
+      "popularity": 49970,
       "rank": 98,
       "tmdbTitle": "Jaadugar: A Witch in Mongolia"
     },
@@ -1006,7 +1006,7 @@
       "title": "Space Brothers",
       "score": 83,
       "votes": 10078,
-      "popularity": 50060,
+      "popularity": 50097,
       "rank": 99,
       "tmdbTitle": "Space Brothers"
     },
@@ -1016,7 +1016,7 @@
       "title": "IDOLiSH7 Third BEAT! Part 2",
       "score": 83,
       "votes": 1855,
-      "popularity": 5530,
+      "popularity": 5538,
       "rank": 100,
       "tmdbTitle": "IDOLiSH7"
     },
@@ -1026,7 +1026,7 @@
       "title": "One-Punch Man",
       "score": 82,
       "votes": 428509,
-      "popularity": 784265,
+      "popularity": 785017,
       "rank": 101,
       "tmdbTitle": "One-Punch Man"
     },
@@ -1036,7 +1036,7 @@
       "title": "Naruto: Shippuden",
       "score": 82,
       "votes": 320499,
-      "popularity": 627147,
+      "popularity": 627857,
       "rank": 102,
       "tmdbTitle": "Naruto Shippūden"
     },
@@ -1046,7 +1046,7 @@
       "title": "Fate/stay night: Unlimited Blade Works 2nd Season",
       "score": 82,
       "votes": 114999,
-      "popularity": 208432,
+      "popularity": 208613,
       "rank": 103,
       "tmdbTitle": "Fate/stay night [Unlimited Blade Works]"
     },
@@ -1056,7 +1056,7 @@
       "title": "My Teen Romantic Comedy SNAFU Climax!",
       "score": 82,
       "votes": 104733,
-      "popularity": 230653,
+      "popularity": 230917,
       "rank": 104,
       "tmdbTitle": "My Teen Romantic Comedy SNAFU"
     },
@@ -1066,7 +1066,7 @@
       "title": "K-ON! Season 2",
       "score": 82,
       "votes": 81373,
-      "popularity": 170817,
+      "popularity": 170976,
       "rank": 105,
       "tmdbTitle": "K-ON!"
     },
@@ -1076,7 +1076,7 @@
       "title": "The Eminence in Shadow Season 2",
       "score": 82,
       "votes": 79339,
-      "popularity": 204554,
+      "popularity": 205021,
       "rank": 106,
       "tmdbTitle": "The Eminence in Shadow"
     },
@@ -1086,9 +1086,19 @@
       "title": "Gachiakuta",
       "score": 82,
       "votes": 76920,
-      "popularity": 273113,
+      "popularity": 273859,
       "rank": 107,
       "tmdbTitle": "Gachiakuta"
+    },
+    {
+      "id": 123249,
+      "anilistId": 154768,
+      "title": "My Dress-Up Darling Season 2",
+      "score": 82,
+      "votes": 72886,
+      "popularity": 204061,
+      "rank": 108,
+      "tmdbTitle": "My Dress-Up Darling"
     },
     {
       "id": 42821,
@@ -1096,8 +1106,8 @@
       "title": "Welcome to the N-H-K",
       "score": 82,
       "votes": 71003,
-      "popularity": 209590,
-      "rank": 108,
+      "popularity": 209884,
+      "rank": 109,
       "tmdbTitle": "Welcome to the N-H-K"
     },
     {
@@ -1106,19 +1116,9 @@
       "title": "Vivy -Fluorite Eye's Song-",
       "score": 82,
       "votes": 70017,
-      "popularity": 184996,
-      "rank": 109,
-      "tmdbTitle": "Vivy -Fluorite Eye's Song-"
-    },
-    {
-      "id": 123249,
-      "anilistId": 154768,
-      "title": "My Dress-Up Darling Season 2",
-      "score": 82,
-      "votes": 69737,
-      "popularity": 203582,
+      "popularity": 185198,
       "rank": 110,
-      "tmdbTitle": "My Dress-Up Darling"
+      "tmdbTitle": "Vivy -Fluorite Eye's Song-"
     },
     {
       "id": 67048,
@@ -1126,7 +1126,7 @@
       "title": "Barakamon",
       "score": 82,
       "votes": 64813,
-      "popularity": 155962,
+      "popularity": 156098,
       "rank": 111,
       "tmdbTitle": "Barakamon"
     },
@@ -1136,7 +1136,7 @@
       "title": "KONOSUBA -God's blessing on this wonderful world! 3",
       "score": 82,
       "votes": 57679,
-      "popularity": 186682,
+      "popularity": 186984,
       "rank": 112,
       "tmdbTitle": "KONOSUBA - God's blessing on this wonderful world!"
     },
@@ -1146,7 +1146,7 @@
       "title": "Girls' Last Tour",
       "score": 82,
       "votes": 45579,
-      "popularity": 141543,
+      "popularity": 141742,
       "rank": 113,
       "tmdbTitle": "Girls' Last Tour"
     },
@@ -1156,7 +1156,7 @@
       "title": "Initial D 1st Stage",
       "score": 82,
       "votes": 43799,
-      "popularity": 119712,
+      "popularity": 119816,
       "rank": 114,
       "tmdbTitle": "Initial D"
     },
@@ -1166,7 +1166,7 @@
       "title": "Kamisama Kiss◎",
       "score": 82,
       "votes": 42366,
-      "popularity": 95969,
+      "popularity": 96080,
       "rank": 115,
       "tmdbTitle": "Kamisama Kiss"
     },
@@ -1176,7 +1176,7 @@
       "title": "Hell’s Paradise Season 2",
       "score": 82,
       "votes": 38181,
-      "popularity": 184198,
+      "popularity": 184685,
       "rank": 116,
       "tmdbTitle": "Hell's Paradise"
     },
@@ -1186,7 +1186,7 @@
       "title": "Kaiji - Ultimate Survivor",
       "score": 82,
       "votes": 35711,
-      "popularity": 100331,
+      "popularity": 100417,
       "rank": 117,
       "tmdbTitle": "Kaiji"
     },
@@ -1196,7 +1196,7 @@
       "title": "Shangri-La Frontier Season 2",
       "score": 82,
       "votes": 34619,
-      "popularity": 120497,
+      "popularity": 120832,
       "rank": 118,
       "tmdbTitle": "Shangri-La Frontier"
     },
@@ -1206,7 +1206,7 @@
       "title": "Moriarty the Patriot Part 2",
       "score": 82,
       "votes": 33782,
-      "popularity": 86778,
+      "popularity": 86858,
       "rank": 119,
       "tmdbTitle": "Moriarty the Patriot"
     },
@@ -1216,7 +1216,7 @@
       "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2",
       "score": 82,
       "votes": 31271,
-      "popularity": 102514,
+      "popularity": 102680,
       "rank": 120,
       "tmdbTitle": "Is It Wrong to Try to Pick Up Girls in a Dungeon?"
     },
@@ -1226,7 +1226,7 @@
       "title": "Wistoria: Wand and Sword Season 2",
       "score": 82,
       "votes": 30133,
-      "popularity": 127145,
+      "popularity": 127476,
       "rank": 121,
       "tmdbTitle": "Wistoria: Wand and Sword"
     },
@@ -1236,7 +1236,7 @@
       "title": "Rainbow",
       "score": 82,
       "votes": 26992,
-      "popularity": 91540,
+      "popularity": 91606,
       "rank": 122,
       "tmdbTitle": "Rainbow"
     },
@@ -1246,7 +1246,7 @@
       "title": "Rascal Does Not Dream of Santa Claus",
       "score": 82,
       "votes": 25304,
-      "popularity": 95467,
+      "popularity": 95714,
       "rank": 123,
       "tmdbTitle": "Rascal Does Not Dream of Bunny Girl Senpai"
     },
@@ -1256,7 +1256,7 @@
       "title": "Detective Conan",
       "score": 82,
       "votes": 25169,
-      "popularity": 82021,
+      "popularity": 82101,
       "rank": 124,
       "tmdbTitle": "Detective Conan"
     },
@@ -1265,8 +1265,8 @@
       "anilistId": 166617,
       "title": "Fate/strange Fake",
       "score": 82,
-      "votes": 24141,
-      "popularity": 86305,
+      "votes": 24329,
+      "popularity": 86485,
       "rank": 125,
       "tmdbTitle": "Fate/strange Fake"
     },
@@ -1276,7 +1276,7 @@
       "title": "Fire Force Season 3 Part 2",
       "score": 82,
       "votes": 23736,
-      "popularity": 94703,
+      "popularity": 94924,
       "rank": 126,
       "tmdbTitle": "Fire Force"
     },
@@ -1286,7 +1286,7 @@
       "title": "Mononoke",
       "score": 82,
       "votes": 22208,
-      "popularity": 95525,
+      "popularity": 95633,
       "rank": 127,
       "tmdbTitle": "Mononoke"
     },
@@ -1296,7 +1296,7 @@
       "title": "Teasing Master Takagi-san Season 3",
       "score": 82,
       "votes": 21901,
-      "popularity": 57705,
+      "popularity": 57753,
       "rank": 128,
       "tmdbTitle": "Teasing Master Takagi-san"
     },
@@ -1306,7 +1306,7 @@
       "title": "Space Dandy 2",
       "score": 82,
       "votes": 20661,
-      "popularity": 45541,
+      "popularity": 45577,
       "rank": 129,
       "tmdbTitle": "Space Dandy"
     },
@@ -1316,7 +1316,7 @@
       "title": "Ace of the Diamond Second Season",
       "score": 82,
       "votes": 15332,
-      "popularity": 33377,
+      "popularity": 33413,
       "rank": 130,
       "tmdbTitle": "Ace of the Diamond"
     },
@@ -1326,7 +1326,7 @@
       "title": "World Trigger 3rd Season",
       "score": 82,
       "votes": 11703,
-      "popularity": 37912,
+      "popularity": 37965,
       "rank": 131,
       "tmdbTitle": "World Trigger"
     },
@@ -1336,7 +1336,7 @@
       "title": "BanG Dream! It's MyGO!!!!!",
       "score": 82,
       "votes": 10346,
-      "popularity": 23311,
+      "popularity": 23354,
       "rank": 132,
       "tmdbTitle": "BanG Dream! It's MyGO!!!!!"
     },
@@ -1346,7 +1346,7 @@
       "title": "Botan Kamiina Fully Blossoms When Drunk",
       "score": 82,
       "votes": 9814,
-      "popularity": 39891,
+      "popularity": 40066,
       "rank": 133,
       "tmdbTitle": "Botan Kamiina Fully Blossoms When Drunk"
     },
@@ -1356,7 +1356,7 @@
       "title": "Ave Mujica - The Die is Cast -",
       "score": 82,
       "votes": 8224,
-      "popularity": 21721,
+      "popularity": 21780,
       "rank": 134,
       "tmdbTitle": "Ave Mujica - The Die Is Cast -"
     },
@@ -1366,7 +1366,7 @@
       "title": "Lady Oscar: The Rose of Versailles",
       "score": 82,
       "votes": 7914,
-      "popularity": 35240,
+      "popularity": 35264,
       "rank": 135,
       "tmdbTitle": "The Rose of Versailles"
     },
@@ -1376,7 +1376,7 @@
       "title": "Symphogear XV",
       "score": 82,
       "votes": 6714,
-      "popularity": 19198,
+      "popularity": 19211,
       "rank": 136,
       "tmdbTitle": "Superb Song of the Valkyries: Symphogear"
     },
@@ -1386,7 +1386,7 @@
       "title": "Major S5",
       "score": 82,
       "votes": 6649,
-      "popularity": 13819,
+      "popularity": 13827,
       "rank": 137,
       "tmdbTitle": "Major"
     },
@@ -1395,10 +1395,20 @@
       "anilistId": 189123,
       "title": "Blue Box Season 2",
       "score": 82,
-      "votes": 3537,
-      "popularity": 56104,
+      "votes": 3731,
+      "popularity": 56622,
       "rank": 138,
       "tmdbTitle": "Blue Box"
+    },
+    {
+      "id": 126437,
+      "anilistId": 191788,
+      "title": "Aoashi Season 2",
+      "score": 82,
+      "votes": 1713,
+      "popularity": 30217,
+      "rank": 139,
+      "tmdbTitle": "Aoashi"
     },
     {
       "id": 65249,
@@ -1406,8 +1416,8 @@
       "title": "ERASED",
       "score": 81,
       "votes": 317980,
-      "popularity": 619747,
-      "rank": 139,
+      "popularity": 620385,
+      "rank": 140,
       "tmdbTitle": "ERASED"
     },
     {
@@ -1416,8 +1426,8 @@
       "title": "Horimiya",
       "score": 81,
       "votes": 261174,
-      "popularity": 560253,
-      "rank": 140,
+      "popularity": 561060,
+      "rank": 141,
       "tmdbTitle": "Horimiya"
     },
     {
@@ -1426,8 +1436,8 @@
       "title": "Parasyte -the maxim-",
       "score": 81,
       "votes": 238191,
-      "popularity": 512104,
-      "rank": 141,
+      "popularity": 512611,
+      "rank": 142,
       "tmdbTitle": "Parasyte -the maxim-"
     },
     {
@@ -1436,8 +1446,8 @@
       "title": "Dororo",
       "score": 81,
       "votes": 147075,
-      "popularity": 383996,
-      "rank": 142,
+      "popularity": 384417,
+      "rank": 143,
       "tmdbTitle": "Dororo"
     },
     {
@@ -1446,8 +1456,8 @@
       "title": "Dragon Ball Z",
       "score": 81,
       "votes": 141648,
-      "popularity": 266255,
-      "rank": 143,
+      "popularity": 266533,
+      "rank": 144,
       "tmdbTitle": "Dragon Ball Z"
     },
     {
@@ -1456,8 +1466,8 @@
       "title": "PSYCHO-PASS",
       "score": 81,
       "votes": 130582,
-      "popularity": 363837,
-      "rank": 144,
+      "popularity": 364192,
+      "rank": 145,
       "tmdbTitle": "Psycho-Pass"
     },
     {
@@ -1466,8 +1476,8 @@
       "title": "Kaiju No. 8",
       "score": 81,
       "votes": 119572,
-      "popularity": 294981,
-      "rank": 145,
+      "popularity": 295509,
+      "rank": 146,
       "tmdbTitle": "Kaiju No. 8"
     },
     {
@@ -1476,8 +1486,8 @@
       "title": "To Your Eternity",
       "score": 81,
       "votes": 100350,
-      "popularity": 325245,
-      "rank": 146,
+      "popularity": 325602,
+      "rank": 147,
       "tmdbTitle": "To Your Eternity"
     },
     {
@@ -1486,8 +1496,8 @@
       "title": "Lycoris Recoil",
       "score": 81,
       "votes": 85663,
-      "popularity": 216910,
-      "rank": 147,
+      "popularity": 217164,
+      "rank": 148,
       "tmdbTitle": "Lycoris Recoil"
     },
     {
@@ -1496,8 +1506,8 @@
       "title": "Kuroko's Basketball 3",
       "score": 81,
       "votes": 84119,
-      "popularity": 166417,
-      "rank": 148,
+      "popularity": 166587,
+      "rank": 149,
       "tmdbTitle": "Kuroko's Basketball"
     },
     {
@@ -1506,8 +1516,8 @@
       "title": "Magi: The Kingdom of Magic",
       "score": 81,
       "votes": 74378,
-      "popularity": 171842,
-      "rank": 149,
+      "popularity": 171994,
+      "rank": 150,
       "tmdbTitle": "Magi"
     },
     {
@@ -1516,8 +1526,8 @@
       "title": "Tengoku Daimakyo",
       "score": 81,
       "votes": 73140,
-      "popularity": 219753,
-      "rank": 150,
+      "popularity": 220121,
+      "rank": 151,
       "tmdbTitle": "Tengoku Daimakyo"
     },
     {
@@ -1526,8 +1536,8 @@
       "title": "Miss Kobayashi's Dragon Maid S",
       "score": 81,
       "votes": 72268,
-      "popularity": 168791,
-      "rank": 151,
+      "popularity": 168927,
+      "rank": 152,
       "tmdbTitle": "Miss Kobayashi's Dragon Maid"
     },
     {
@@ -1536,8 +1546,8 @@
       "title": "Baccano!",
       "score": 81,
       "votes": 67136,
-      "popularity": 193247,
-      "rank": 152,
+      "popularity": 193381,
+      "rank": 153,
       "tmdbTitle": "Baccano!"
     },
     {
@@ -1546,8 +1556,8 @@
       "title": "Horimiya: The Missing Pieces",
       "score": 81,
       "votes": 60484,
-      "popularity": 171473,
-      "rank": 153,
+      "popularity": 171785,
+      "rank": 154,
       "tmdbTitle": "Horimiya: The Missing Pieces"
     },
     {
@@ -1556,8 +1566,8 @@
       "title": "A Sign of Affection",
       "score": 81,
       "votes": 52517,
-      "popularity": 146253,
-      "rank": 154,
+      "popularity": 146531,
+      "rank": 155,
       "tmdbTitle": "A Sign of Affection"
     },
     {
@@ -1566,8 +1576,8 @@
       "title": "Skip and Loafer",
       "score": 81,
       "votes": 48901,
-      "popularity": 137514,
-      "rank": 155,
+      "popularity": 137734,
+      "rank": 156,
       "tmdbTitle": "Skip and Loafer"
     },
     {
@@ -1576,8 +1586,8 @@
       "title": "Spice and Wolf II",
       "score": 81,
       "votes": 46917,
-      "popularity": 99101,
-      "rank": 156,
+      "popularity": 99174,
+      "rank": 157,
       "tmdbTitle": "Spice and Wolf"
     },
     {
@@ -1586,8 +1596,8 @@
       "title": "Bunny Drop",
       "score": 81,
       "votes": 42743,
-      "popularity": 103348,
-      "rank": 157,
+      "popularity": 103436,
+      "rank": 158,
       "tmdbTitle": "Usagi Drop"
     },
     {
@@ -1596,8 +1606,8 @@
       "title": "Katanagatari",
       "score": 81,
       "votes": 42400,
-      "popularity": 136451,
-      "rank": 158,
+      "popularity": 136552,
+      "rank": 159,
       "tmdbTitle": "Katanagatari"
     },
     {
@@ -1606,8 +1616,8 @@
       "title": "The Summer Hikaru Died",
       "score": 81,
       "votes": 38479,
-      "popularity": 150795,
-      "rank": 159,
+      "popularity": 151202,
+      "rank": 160,
       "tmdbTitle": "The Summer Hikaru Died"
     },
     {
@@ -1616,8 +1626,8 @@
       "title": "The Case Study of Vanitas Part 2",
       "score": 81,
       "votes": 37261,
-      "popularity": 104862,
-      "rank": 160,
+      "popularity": 104973,
+      "rank": 161,
       "tmdbTitle": "The Case Study of Vanitas"
     },
     {
@@ -1626,19 +1636,9 @@
       "title": "Cardcaptor Sakura",
       "score": 81,
       "votes": 36329,
-      "popularity": 105374,
-      "rank": 161,
-      "tmdbTitle": "Cardcaptor Sakura"
-    },
-    {
-      "id": 126437,
-      "anilistId": 134732,
-      "title": "Aoashi",
-      "score": 81,
-      "votes": 36204,
-      "popularity": 97489,
+      "popularity": 105462,
       "rank": 162,
-      "tmdbTitle": "Aoashi"
+      "tmdbTitle": "Cardcaptor Sakura"
     },
     {
       "id": 296286,
@@ -1646,7 +1646,7 @@
       "title": "Smoking Behind the Supermarket with You",
       "score": 81,
       "votes": 35427,
-      "popularity": 141419,
+      "popularity": 141993,
       "rank": 163,
       "tmdbTitle": "Smoking Behind the Supermarket with You"
     },
@@ -1656,7 +1656,7 @@
       "title": "SHIROBAKO",
       "score": 81,
       "votes": 34436,
-      "popularity": 113640,
+      "popularity": 113706,
       "rank": 164,
       "tmdbTitle": "SHIROBAKO"
     },
@@ -1666,7 +1666,7 @@
       "title": "Secrets of the Silent Witch",
       "score": 81,
       "votes": 34091,
-      "popularity": 101063,
+      "popularity": 101337,
       "rank": 165,
       "tmdbTitle": "Secrets of the Silent Witch"
     },
@@ -1676,7 +1676,7 @@
       "title": "Sasaki and Miyano",
       "score": 81,
       "votes": 31353,
-      "popularity": 83802,
+      "popularity": 83909,
       "rank": 166,
       "tmdbTitle": "Sasaki and Miyano"
     },
@@ -1686,7 +1686,7 @@
       "title": "A Certain Scientific Railgun T",
       "score": 81,
       "votes": 23996,
-      "popularity": 72336,
+      "popularity": 72394,
       "rank": 167,
       "tmdbTitle": "A Certain Scientific Railgun"
     },
@@ -1696,7 +1696,7 @@
       "title": "Kino's Journey",
       "score": 81,
       "votes": 21630,
-      "popularity": 97835,
+      "popularity": 97943,
       "rank": 168,
       "tmdbTitle": "Kino's Journey"
     },
@@ -1706,7 +1706,7 @@
       "title": "MEGALOBOX 2: NOMAD",
       "score": 81,
       "votes": 21497,
-      "popularity": 59341,
+      "popularity": 59371,
       "rank": 169,
       "tmdbTitle": "MEGALOBOX"
     },
@@ -1716,7 +1716,7 @@
       "title": "One Outs",
       "score": 81,
       "votes": 20138,
-      "popularity": 55086,
+      "popularity": 55134,
       "rank": 170,
       "tmdbTitle": "One Outs"
     },
@@ -1726,7 +1726,7 @@
       "title": "Silver Spoon Season 2",
       "score": 81,
       "votes": 17244,
-      "popularity": 33560,
+      "popularity": 33572,
       "rank": 171,
       "tmdbTitle": "Silver Spoon"
     },
@@ -1736,7 +1736,7 @@
       "title": "Though I Am an Inept Villainess",
       "score": 81,
       "votes": 15755,
-      "popularity": 55541,
+      "popularity": 55883,
       "rank": 172,
       "tmdbTitle": "Though I Am an Inept Villainess"
     },
@@ -1746,7 +1746,7 @@
       "title": "Princess Tutu",
       "score": 81,
       "votes": 12323,
-      "popularity": 47953,
+      "popularity": 48014,
       "rank": 173,
       "tmdbTitle": "Princess Tutu"
     },
@@ -1756,7 +1756,7 @@
       "title": "SHOSHIMIN: How to become Ordinary Season 2",
       "score": 81,
       "votes": 9061,
-      "popularity": 24901,
+      "popularity": 24933,
       "rank": 174,
       "tmdbTitle": "SHOSHIMIN: How to Become Ordinary"
     },
@@ -1766,7 +1766,7 @@
       "title": "Cross Game",
       "score": 81,
       "votes": 8816,
-      "popularity": 29589,
+      "popularity": 29614,
       "rank": 175,
       "tmdbTitle": "Cross Game"
     },
@@ -1775,8 +1775,8 @@
       "anilistId": 184492,
       "title": "Welcome to Demon School! Iruma-kun Season 4",
       "score": 81,
-      "votes": 7381,
-      "popularity": 45609,
+      "votes": 7633,
+      "popularity": 45734,
       "rank": 176,
       "tmdbTitle": "Welcome to Demon School! Iruma-kun"
     },
@@ -1786,7 +1786,7 @@
       "title": "Toilet-Bound Hanako-kun Season 2 Part 2",
       "score": 81,
       "votes": 6262,
-      "popularity": 23321,
+      "popularity": 23369,
       "rank": 177,
       "tmdbTitle": "Toilet-Bound Hanako-kun"
     },
@@ -1796,7 +1796,7 @@
       "title": "Black Butler: Emerald Witch Arc",
       "score": 81,
       "votes": 6156,
-      "popularity": 24132,
+      "popularity": 24180,
       "rank": 178,
       "tmdbTitle": "Black Butler"
     },
@@ -1806,7 +1806,7 @@
       "title": "Tsurune - The Linking Shot -",
       "score": 81,
       "votes": 5767,
-      "popularity": 20410,
+      "popularity": 20431,
       "rank": 179,
       "tmdbTitle": "Tsurune"
     },
@@ -1816,7 +1816,7 @@
       "title": "Draw This, Then Die!",
       "score": 81,
       "votes": 3495,
-      "popularity": 14483,
+      "popularity": 14559,
       "rank": 180,
       "tmdbTitle": "Draw This, Then Die!"
     },
@@ -1826,7 +1826,7 @@
       "title": "Naruto",
       "score": 80,
       "votes": 394191,
-      "popularity": 746065,
+      "popularity": 746924,
       "rank": 181,
       "tmdbTitle": "Naruto"
     },
@@ -1836,7 +1836,7 @@
       "title": "Death Parade",
       "score": 80,
       "votes": 209654,
-      "popularity": 476461,
+      "popularity": 476828,
       "rank": 182,
       "tmdbTitle": "Death Parade"
     },
@@ -1846,7 +1846,7 @@
       "title": "Anohana: The Flower We Saw That Day",
       "score": 80,
       "votes": 200946,
-      "popularity": 401573,
+      "popularity": 401928,
       "rank": 183,
       "tmdbTitle": "Anohana: The Flower We Saw That Day"
     },
@@ -1856,7 +1856,7 @@
       "title": "Noragami Aragoto",
       "score": 80,
       "votes": 162387,
-      "popularity": 316290,
+      "popularity": 316490,
       "rank": 184,
       "tmdbTitle": "Noragami"
     },
@@ -1866,7 +1866,7 @@
       "title": "Ouran High School Host Club",
       "score": 80,
       "votes": 120653,
-      "popularity": 264380,
+      "popularity": 264657,
       "rank": 185,
       "tmdbTitle": "Ouran High School Host Club"
     },
@@ -1876,7 +1876,7 @@
       "title": "Serial Experiments Lain",
       "score": 80,
       "votes": 82231,
-      "popularity": 261204,
+      "popularity": 261555,
       "rank": 186,
       "tmdbTitle": "Serial Experiments Lain"
     },
@@ -1886,7 +1886,7 @@
       "title": "Daily Lives of High School Boys",
       "score": 80,
       "votes": 79332,
-      "popularity": 197695,
+      "popularity": 197869,
       "rank": 187,
       "tmdbTitle": "Daily Lives of High School Boys"
     },
@@ -1896,7 +1896,7 @@
       "title": "Overlord IV",
       "score": 80,
       "votes": 65443,
-      "popularity": 184185,
+      "popularity": 184429,
       "rank": 188,
       "tmdbTitle": "Overlord"
     },
@@ -1906,7 +1906,7 @@
       "title": "HINAMATSURI",
       "score": 80,
       "votes": 62401,
-      "popularity": 151764,
+      "popularity": 151883,
       "rank": 189,
       "tmdbTitle": "Hinamatsuri"
     },
@@ -1915,8 +1915,8 @@
       "anilistId": 6,
       "title": "Trigun",
       "score": 80,
-      "votes": 57602,
-      "popularity": 174492,
+      "votes": 58534,
+      "popularity": 174682,
       "rank": 190,
       "tmdbTitle": "TRIGUN"
     },
@@ -1926,7 +1926,7 @@
       "title": "Black Lagoon: The Second Barrage",
       "score": 80,
       "votes": 54177,
-      "popularity": 108575,
+      "popularity": 108675,
       "rank": 191,
       "tmdbTitle": "Black Lagoon"
     },
@@ -1936,7 +1936,7 @@
       "title": "From the New World",
       "score": 80,
       "votes": 53041,
-      "popularity": 182141,
+      "popularity": 182317,
       "rank": 192,
       "tmdbTitle": "From the New World"
     },
@@ -1946,7 +1946,7 @@
       "title": "Makeine: Too Many Losing Heroines!",
       "score": 80,
       "votes": 52878,
-      "popularity": 137695,
+      "popularity": 137982,
       "rank": 193,
       "tmdbTitle": "Makeine: Too Many Losing Heroines!"
     },
@@ -1956,7 +1956,7 @@
       "title": "Buddy Daddies",
       "score": 80,
       "votes": 44985,
-      "popularity": 131894,
+      "popularity": 132093,
       "rank": 194,
       "tmdbTitle": "Buddy Daddies"
     },
@@ -1966,7 +1966,7 @@
       "title": "Sentenced to Be a Hero",
       "score": 80,
       "votes": 43662,
-      "popularity": 171594,
+      "popularity": 172045,
       "rank": 195,
       "tmdbTitle": "Sentenced to Be a Hero"
     },
@@ -1976,7 +1976,7 @@
       "title": "When They Cry Kai",
       "score": 80,
       "votes": 40902,
-      "popularity": 91776,
+      "popularity": 91844,
       "rank": 196,
       "tmdbTitle": "Higurashi: When They Cry"
     },
@@ -1986,7 +1986,7 @@
       "title": "Keep Your Hands Off Eizouken!",
       "score": 80,
       "votes": 40730,
-      "popularity": 117764,
+      "popularity": 117837,
       "rank": 197,
       "tmdbTitle": "Keep Your Hands Off Eizouken!"
     },
@@ -1996,7 +1996,7 @@
       "title": "Kids on the Slope",
       "score": 80,
       "votes": 33449,
-      "popularity": 97968,
+      "popularity": 98022,
       "rank": 198,
       "tmdbTitle": "Kids on the Slope"
     },
@@ -2006,7 +2006,7 @@
       "title": "Insomniacs After School",
       "score": 80,
       "votes": 28086,
-      "popularity": 114099,
+      "popularity": 114275,
       "rank": 199,
       "tmdbTitle": "Insomniacs After School"
     },
@@ -2015,8 +2015,8 @@
       "anilistId": 387,
       "title": "Haibane Renmei",
       "score": 80,
-      "votes": 26963,
-      "popularity": 103896,
+      "votes": 27443,
+      "popularity": 104040,
       "rank": 200,
       "tmdbTitle": "Haibane Renmei"
     }
