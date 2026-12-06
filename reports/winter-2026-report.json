@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:01:36.132Z",
+  "generatedAt": "2026-12-06T18:16:44.360Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 60,
   "matched": 36,
@@ -9,252 +9,252 @@
       "id": "tmdb:249907",
       "title": "Sentenced to Be a Hero",
       "anilistId": 167152,
-      "popularity": 171594
+      "popularity": 172045
     },
     {
       "rank": 2,
       "id": "tmdb:278043",
       "title": "You and I Are Polar Opposites",
       "anilistId": 184951,
-      "popularity": 137539
+      "popularity": 138104
     },
     {
       "rank": 3,
       "id": "tmdb:280049",
       "title": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing",
       "anilistId": 185262,
-      "popularity": 60213
+      "popularity": 60414
     },
     {
       "rank": 4,
       "id": "tmdb:285933",
       "title": "Tune In to the Midnight Heart",
       "anilistId": 187942,
-      "popularity": 55988
+      "popularity": 56212
     },
     {
       "rank": 5,
       "id": "tmdb:139060",
       "title": "Chained Soldier",
       "anilistId": 176276,
-      "popularity": 55887
+      "popularity": 56021
     },
     {
       "rank": 6,
       "id": "tmdb:253476",
       "title": "Journal with Witch",
       "anilistId": 177385,
-      "popularity": 54669
+      "popularity": 54847
     },
     {
       "rank": 7,
       "id": "tmdb:263330",
       "title": "SHIBOYUGI: Playing Death Games to Put Food on the Table",
       "anilistId": 180746,
-      "popularity": 54059
+      "popularity": 54192
     },
     {
       "rank": 8,
       "id": "tmdb:295366",
       "title": "There Was a Cute Girl in the Hero's Party, So I Tried Confessing to Her",
       "anilistId": 195515,
-      "popularity": 53224
+      "popularity": 53352
     },
     {
       "rank": 9,
       "id": "tmdb:287591",
       "title": "In the Clear Moonlit Dusk",
       "anilistId": 192507,
-      "popularity": 43330
+      "popularity": 43456
     },
     {
       "rank": 10,
       "id": "tmdb:204266",
       "title": "TRIGUN STAMPEDE",
       "anilistId": 163144,
-      "popularity": 34182
+      "popularity": 34241
     },
     {
       "rank": 11,
       "id": "tmdb:285743",
       "title": "You Can't Be in a Rom-Com with Your Childhood Friends!",
       "anilistId": 189565,
-      "popularity": 30656
+      "popularity": 30756
     },
     {
       "rank": 12,
       "id": "tmdb:285357",
       "title": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
       "anilistId": 191718,
-      "popularity": 30057
+      "popularity": 30127
     },
     {
       "rank": 13,
       "id": "tmdb:286291",
       "title": "Dead Account",
       "anilistId": 187901,
-      "popularity": 29152
+      "popularity": 29225
     },
     {
       "rank": 14,
       "id": "tmdb:278271",
       "title": "The Invisible Man and His Soon-to-Be Wife",
       "anilistId": 185039,
-      "popularity": 28512
+      "popularity": 28608
     },
     {
       "rank": 15,
       "id": "tmdb:285291",
       "title": "Reincarnated as a Dragon Hatchling",
       "anilistId": 187941,
-      "popularity": 28178
+      "popularity": 28243
     },
     {
       "rank": 16,
       "id": "tmdb:255064",
       "title": "The Darwin Incident",
       "anilistId": 177679,
-      "popularity": 27156
+      "popularity": 27194
     },
     {
       "rank": 17,
       "id": "tmdb:295483",
       "title": "The Villainess Is Adored by the Prince of the Neighbor Kingdom",
       "anilistId": 195518,
-      "popularity": 26894
+      "popularity": 26979
     },
     {
       "rank": 18,
       "id": "tmdb:284495",
       "title": "Isekai Office Worker: The Other World's Books Depend on the Bean Counter",
       "anilistId": 183661,
-      "popularity": 26302
+      "popularity": 26362
     },
     {
       "rank": 19,
       "id": "tmdb:275902",
       "title": "Kaya-chan Isn't Scary",
       "anilistId": 183660,
-      "popularity": 25984
+      "popularity": 26049
     },
     {
       "rank": 20,
       "id": "tmdb:283891",
       "title": "The Holy Grail of Eris",
       "anilistId": 183270,
-      "popularity": 25376
+      "popularity": 25444
     },
     {
       "rank": 21,
       "id": "tmdb:290667",
       "title": "An Adventurer's Daily Grind at Age 29",
       "anilistId": 192261,
-      "popularity": 24605
+      "popularity": 24669
     },
     {
       "rank": 22,
       "id": "tmdb:293144",
       "title": "Wash It All Away",
       "anilistId": 194028,
-      "popularity": 24513
+      "popularity": 24558
     },
     {
       "rank": 23,
       "id": "tmdb:76757",
       "title": "Golden Kamuy",
       "anilistId": 166521,
-      "popularity": 22921
+      "popularity": 22974
     },
     {
       "rank": 24,
       "id": "tmdb:284432",
       "title": "Scum of the Brave",
       "anilistId": 187989,
-      "popularity": 20690
+      "popularity": 20743
     },
     {
       "rank": 25,
       "id": "tmdb:237529",
       "title": "Medalist",
       "anilistId": 189275,
-      "popularity": 20617
+      "popularity": 20666
     },
     {
       "rank": 26,
       "id": "tmdb:271609",
       "title": "DARK MOON: THE BLOOD ALTAR",
       "anilistId": 181443,
-      "popularity": 18665
+      "popularity": 18715
     },
     {
       "rank": 27,
       "id": "tmdb:303434",
       "title": "A Misanthrope Teaches a Class for Demi-Humans",
       "anilistId": 198374,
-      "popularity": 18389
+      "popularity": 18450
     },
     {
       "rank": 28,
       "id": "tmdb:284444",
       "title": "Champignon Witch",
       "anilistId": 185514,
-      "popularity": 18198
+      "popularity": 18228
     },
     {
       "rank": 29,
       "id": "tmdb:274141",
       "title": "A Gentle Noble's Vacation Recommendation",
       "anilistId": 182771,
-      "popularity": 16745
+      "popularity": 16780
     },
     {
       "rank": 30,
       "id": "tmdb:305163",
       "title": "The Daily Life of a Part-time Torturer",
       "anilistId": 197731,
-      "popularity": 12242
+      "popularity": 12268
     },
     {
       "rank": 31,
       "id": "tmdb:276110",
       "title": "The Case Book of Arne",
       "anilistId": 183984,
-      "popularity": 11763
+      "popularity": 11787
     },
     {
       "rank": 32,
       "id": "tmdb:306721",
       "title": "Star Detective Precure!",
       "anilistId": 202957,
-      "popularity": 7106
+      "popularity": 7145
     },
     {
       "rank": 33,
       "id": "tmdb:284969",
       "title": "Oedo Fire Slayer -The Legend of Phoenix-",
       "anilistId": 187062,
-      "popularity": 4943
+      "popularity": 4947
     },
     {
       "rank": 34,
       "id": "tmdb:293629",
       "title": "Yoroi-Shinden Samurai Troopers",
       "anilistId": 194318,
-      "popularity": 4705
+      "popularity": 4714
     },
     {
       "rank": 35,
       "id": "tmdb:308142",
       "title": "High School! Kimengumi",
       "anilistId": 200556,
-      "popularity": 2056
+      "popularity": 2057
     },
     {
       "rank": 36,
       "id": "tmdb:310330",
       "title": "HOPPECHAN - Mystery of the Sun Kingdom and the Black-Cheek Team -",
       "anilistId": 203148,
-      "popularity": 301
+      "popularity": 302
     },
     {
       "rank": 37,
@@ -272,36 +272,36 @@
     },
     {
       "rank": 39,
-      "id": "tmdb:56559",
-      "title": "Theatre of Darkness: Yamishibai",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 40,
-      "id": "tmdb:106301",
-      "title": "CARDFIGHT!! VANGUARD",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 41,
       "id": "tmdb:306762",
       "title": "Love Through a Prism",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 40,
+      "id": "tmdb:56559",
+      "title": "Theatre of Darkness: Yamishibai",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 41,
+      "id": "tmdb:106301",
+      "title": "CARDFIGHT!! VANGUARD",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 42,
-      "id": "tmdb:300054",
-      "title": "BAKI-DOU: The Invincible Samurai",
+      "id": "tmdb:288659",
+      "title": "Agents of the Four Seasons Dance of Spring",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 43,
-      "id": "tmdb:288659",
-      "title": "Agents of the Four Seasons Dance of Spring",
+      "id": "tmdb:300054",
+      "title": "BAKI-DOU: The Invincible Samurai",
       "anilistId": null,
       "popularity": null
     },
@@ -349,43 +349,43 @@
     },
     {
       "rank": 50,
-      "id": "tmdb:284880",
-      "title": "Duel Masters LOST",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 51,
       "id": "tmdb:300015",
       "title": "Ichigo Aika: Strawberry Elegy",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 52,
-      "id": "tmdb:291414",
-      "title": "Does It Count If You Lose Your Innocence to an Android?",
+      "rank": 51,
+      "id": "tmdb:284880",
+      "title": "Duel Masters LOST",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 53,
+      "rank": 52,
       "id": "tmdb:310026",
       "title": "Elegy for the Henchmen: Fist of the North Star",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 53,
+      "id": "tmdb:291414",
+      "title": "Does It Count If You Lose Your Innocence to an Android?",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 54,
-      "id": "tmdb:287973",
-      "title": "Ren Arisugawa Is Actually a Girl",
+      "id": "tmdb:304023",
+      "title": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 55,
-      "id": "tmdb:304023",
-      "title": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
+      "id": "tmdb:287973",
+      "title": "Ren Arisugawa Is Actually a Girl",
       "anilistId": null,
       "popularity": null
     },
@@ -405,15 +405,15 @@
     },
     {
       "rank": 58,
-      "id": "tmdb:308828",
-      "title": "CHOPPER's",
+      "id": "tmdb:312822",
+      "title": "Playing Sister",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 59,
-      "id": "tmdb:312822",
-      "title": "Playing Sister",
+      "id": "tmdb:308828",
+      "title": "CHOPPER's",
       "anilistId": null,
       "popularity": null
     },

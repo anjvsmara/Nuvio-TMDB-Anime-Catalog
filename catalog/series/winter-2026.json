@@ -380,6 +380,16 @@
       "releaseInfo": "2012"
     },
     {
+      "id": "tmdb:306762",
+      "type": "series",
+      "name": "Love Through a Prism",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kAiyJdB6aPxTEmnXDqf6JMjdHf9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7mfU2mO1t4d43mBsm4Z3Q2grGy6.jpg",
+      "description": "In early 1900s London, a young Japanese woman enrolls in a famous art school, only to be surprised when rivalry with a gifted classmate becomes romance.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:56559",
       "type": "series",
       "name": "Theatre of Darkness: Yamishibai",
@@ -400,13 +410,13 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:306762",
+      "id": "tmdb:288659",
       "type": "series",
-      "name": "Love Through a Prism",
+      "name": "Agents of the Four Seasons Dance of Spring",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/kAiyJdB6aPxTEmnXDqf6JMjdHf9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7mfU2mO1t4d43mBsm4Z3Q2grGy6.jpg",
-      "description": "In early 1900s London, a young Japanese woman enrolls in a famous art school, only to be surprised when rivalry with a gifted classmate becomes romance.",
+      "poster": "https://image.tmdb.org/t/p/w500/dlWRXxIuTLC5zd44itmWuXQp89v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lQcUbt8Rs0TcmIhsVGpoEeqWHwE.jpg",
+      "description": "When the Agent of Spring, Hinagiku Kayo, is abducted, spring itself vanishes—plunging the world into unending winter. Refusing to give up, her devoted guard, Sakura Himedaka, searches for her for years. When Hinagiku suddenly returns, the two set out to restore the lost season, face the past that tore them apart, and reclaim the warmth they refuse to lose again.",
       "releaseInfo": "2026"
     },
     {
@@ -417,16 +427,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/frtzbwANetYd0M4zdrZ5gx0E89q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg",
       "description": "Baki and the strongest Underground Arena fighters face a threat of historical proportions: the resurrected Musashi Miyamoto, Japan's greatest samurai.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:288659",
-      "type": "series",
-      "name": "Agents of the Four Seasons Dance of Spring",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dlWRXxIuTLC5zd44itmWuXQp89v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lQcUbt8Rs0TcmIhsVGpoEeqWHwE.jpg",
-      "description": "When the Agent of Spring, Hinagiku Kayo, is abducted, spring itself vanishes—plunging the world into unending winter. Refusing to give up, her devoted guard, Sakura Himedaka, searches for her for years. When Hinagiku suddenly returns, the two set out to restore the lost season, face the past that tore them apart, and reclaim the warmth they refuse to lose again.",
       "releaseInfo": "2026"
     },
     {
@@ -490,6 +490,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:300015",
+      "type": "series",
+      "name": "Ichigo Aika: Strawberry Elegy",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fjKOO6PBLwLG3ViyvrIL9oZUmbU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bFdIuq0tWRSeYENCf1i3ZQWY8iF.jpg",
+      "description": "The story centers on a pair of stepsiblings. When Kōta's father gets remarried, Kōta's first impression of his new stepsister Aika is that she is beautiful, but that image is shattered pretty quickly. His new stepsister is a super sassy and foul-mouthed gyaru who behaves uncontrollably while their parents are away, making Kōta's life a living hell. However, their relationship begins to change when Aika gradually warms up to Kōta's caring older-brother nature.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:284880",
       "type": "series",
       "name": "Duel Masters LOST",
@@ -500,13 +510,13 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:300015",
+      "id": "tmdb:310026",
       "type": "series",
-      "name": "Ichigo Aika: Strawberry Elegy",
+      "name": "Elegy for the Henchmen: Fist of the North Star",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/fjKOO6PBLwLG3ViyvrIL9oZUmbU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bFdIuq0tWRSeYENCf1i3ZQWY8iF.jpg",
-      "description": "The story centers on a pair of stepsiblings. When Kōta's father gets remarried, Kōta's first impression of his new stepsister Aika is that she is beautiful, but that image is shattered pretty quickly. His new stepsister is a super sassy and foul-mouthed gyaru who behaves uncontrollably while their parents are away, making Kōta's life a living hell. However, their relationship begins to change when Aika gradually warms up to Kōta's caring older-brother nature.",
+      "poster": "https://image.tmdb.org/t/p/w500/76VzGj5JENehcjWV4wK0LQKarhv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1YYy81JProstVsNynO465ilMVAx.jpg",
+      "description": "A young man named Nobu, who is looking for a job in the post-apocalyptic world, ends up tricked into joining Raoh's Army.",
       "releaseInfo": "2026"
     },
     {
@@ -520,13 +530,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:310026",
+      "id": "tmdb:304023",
       "type": "series",
-      "name": "Elegy for the Henchmen: Fist of the North Star",
+      "name": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/76VzGj5JENehcjWV4wK0LQKarhv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1YYy81JProstVsNynO465ilMVAx.jpg",
-      "description": "A young man named Nobu, who is looking for a job in the post-apocalyptic world, ends up tricked into joining Raoh's Army.",
+      "poster": "https://image.tmdb.org/t/p/w500/mvh4P253MjQ9T46hfTrMy1CN6B7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vYCCqokQu4maSSDF5l586NaUDax.jpg",
+      "description": "Alba has been reincarnated as the son of an impoverished noble family. When his mother remarried into a dukedom, he was introduced to his stepbrother, Orsis, his \"favorite person\" from his previous life. “Does this mean my favorite is now my stepbrother?” he thought joyfully, But he suddenly remembers that he was the reason his beloved stepbrother lost his smile… To avoid his impending fate, and continue loving his favorite, Alba will do everything in his power to twist fate! This popular series, which has sold over 170,000 copies, brings you a warm and touching story story of a boy's reincarnated life in another world!",
       "releaseInfo": "2026"
     },
     {
@@ -537,16 +547,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/m9d3D1U9bdzV4vCHvr2PkdCW92z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eu87J5S0N8YpcdL3sl0ltxpXfog.jpg",
       "description": "Kyohei’s only brush with fame is being the cousin of Japan’s hottest male celebrity, Ren Arisugawa. They haven’t spoken in years until Ren suddenly shows up at Kyohei’s rundown apartment out of the blue! But when Kyohei accidentally discovers Ren’s biggest secret… everything changes.\n\nRen may be the picture of cool confidence on stage, but off-camera, \"he\" is actually a she and surprisingly adorable?!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:304023",
-      "type": "series",
-      "name": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mvh4P253MjQ9T46hfTrMy1CN6B7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vYCCqokQu4maSSDF5l586NaUDax.jpg",
-      "description": "Alba has been reincarnated as the son of an impoverished noble family. When his mother remarried into a dukedom, he was introduced to his stepbrother, Orsis, his \"favorite person\" from his previous life. “Does this mean my favorite is now my stepbrother?” he thought joyfully, But he suddenly remembers that he was the reason his beloved stepbrother lost his smile… To avoid his impending fate, and continue loving his favorite, Alba will do everything in his power to twist fate! This popular series, which has sold over 170,000 copies, brings you a warm and touching story story of a boy's reincarnated life in another world!",
       "releaseInfo": "2026"
     },
     {
@@ -570,16 +570,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:308828",
-      "type": "series",
-      "name": "CHOPPER's",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ypd37d9Q89Q8l86r3D8hh8WJnIn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o2FLPhVdkjrxUUEeuGsCHk9Fjeb.jpg",
-      "description": "The mini anime will follow Chopper's daily life set in the real world.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:312822",
       "type": "series",
       "name": "Playing Sister",
@@ -587,6 +577,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/co2Klo3rcKtkALR15IP0CwOhyjM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7NiF2Fbio0TlZXznmR5zFjjiIFf.jpg",
       "description": "In the distant future, on the outskirts left behind by the rapid concentration of advanced science and technology in urban areas, lies a remote mountain village known as Kagami Village.\n\n\"Behave yourself, or a Double will come for you.\"\n\nSuch old folklore still lingers in this village.\n\nAkane Higure, a middle school student living in Kagami Village, has been eagerly awaiting the return of her older sister, Sui Higure, who is finally being discharged from the hospital after a year.\n\nHowever, not long after her sister comes home, Akane receives a single phone call.\n\n\"The girl at home with you… isn’t your sister.\"",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:308828",
+      "type": "series",
+      "name": "CHOPPER's",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ypd37d9Q89Q8l86r3D8hh8WJnIn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o2FLPhVdkjrxUUEeuGsCHk9Fjeb.jpg",
+      "description": "The mini anime will follow Chopper's daily life set in the real world.",
       "releaseInfo": "2026"
     },
     {

@@ -106,7 +106,7 @@
       "name": "THE GHOST IN THE SHELL",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/nUXjSyXAQZhOf32e6lkLX6C6Rf3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6kGBJUodBl7oP2BAlhqWUXDpZf7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2aZc3aNtycEDYkYbcuu6Q2QQ9bD.jpg",
       "description": "2029, a near-future Japan. The full cyborg Motoko Kusanagi envisions a task force that preemptively strikes emerging threats. She and her team are scouted by Daisuke Aramaki as Public Security Section 9, AKA the \"Shell Squad.\" An international conspiracy hints at a hacker known as The \"Puppet Master.\" What fate awaits Kusanagi? What is the hacker's endgame?",
       "releaseInfo": "2026"
     },
@@ -501,14 +501,14 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:212385",
+      "id": "tmdb:219816",
       "type": "series",
-      "name": "Umayuru",
+      "name": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/pUpKGE68wUTQTS3sw0JvyQqHmmK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a6QmaqwvTgXjJrFSOio8GPuwxEF.jpg",
-      "description": "The Umamusume are up to their usual hijinks—in teeny-tiny chibi form! Each 3-minute short in this miniseries is packed with silly fun, where you can't help but cheer ALL the racers on!",
-      "releaseInfo": "2022"
+      "poster": "https://image.tmdb.org/t/p/w500/hKlys6GllFBL2Wdo1TKD9P40pfP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n6uozB4OnJ571yjsgPFcDqqF3nL.jpg",
+      "description": "The slapstick comedy manga follows humanity's last Master Ritsuka Fujimaru. Fujimaru played a large part in restoring humanity, but his flaw is said to be his meekness.",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:110837",
@@ -519,6 +519,26 @@
       "background": "https://image.tmdb.org/t/p/w1280/ydejGXU3BZZWIPWyWIEannRQFdx.jpg",
       "description": "The peaceful days of the very popular work Bungou Stray Dogs are here. The characters of the Armed Detective Agency and the Mafia are in miniature form?! Due to Atsushi and co. becoming cute, this is a different experience to the original work—a pleasant gag manga!",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:302051",
+      "type": "series",
+      "name": "I Became a Legend After My 10 Year-Long Last Stand",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/4LaPshxWTFcBhc5ib8xOfYeD9tH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ttcHr50V6A4JNKUlkIhhLsX9c04.jpg",
+      "description": "Luck, an S-rank mage in the hero's party, makes a last stand against the Demon King to save his companions. When he finally returns victorious, ten years have passed, and the world praises him as a legendary hero who died in battle. Unable to reclaim his former life, Luck conceals his identity and begins again as \"Lock,\" an F-rank adventurer forging a future in a world that moved on without him.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:212385",
+      "type": "series",
+      "name": "Umayuru",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/pUpKGE68wUTQTS3sw0JvyQqHmmK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a6QmaqwvTgXjJrFSOio8GPuwxEF.jpg",
+      "description": "The Umamusume are up to their usual hijinks—in teeny-tiny chibi form! Each 3-minute short in this miniseries is packed with silly fun, where you can't help but cheer ALL the racers on!",
+      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:312020",
@@ -541,36 +561,6 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:284029",
-      "type": "series",
-      "name": "The Cat and the Dragon",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
-      "description": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:219816",
-      "type": "series",
-      "name": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hKlys6GllFBL2Wdo1TKD9P40pfP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n6uozB4OnJ571yjsgPFcDqqF3nL.jpg",
-      "description": "The slapstick comedy manga follows humanity's last Master Ritsuka Fujimaru. Fujimaru played a large part in restoring humanity, but his flaw is said to be his meekness.",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:314554",
-      "type": "series",
-      "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/p4TE3kK2iyuADfDYIRDTxjahdNa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
-      "description": "The great sage Ephtal dies in despair after failing to reach the peak of magic—but 400 years later, he’s reborn with all his memories and power intact! In a world where magic has decayed and ancient spells are treated as miracles, Ephtal storms into a prestigious magic academy to reclaim the true art of sorcery. As his power shakes the world, long-forgotten legends begin to awaken!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:298994",
       "type": "series",
       "name": "The Villager of Level 999",
@@ -578,16 +568,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/pXnQuQyt7LUb62ZF9J6vDAcymIW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ydWwc4NOeDb7t8pcR3tf6n12rLB.jpg",
       "description": "In Earthclear, everyone is born into a fixed role, and villagers are the weakest of all. Most never rise above Level 5—except Koji Kagami, who is Level...999?! On a monster hunt, he meets Alice, the Demon King's daughter, and discovers they share an impossible dream: coexistence between humans and demons. In a world destined for conflict, they charge into battle to defy fate and shatter the rules.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:325052",
-      "type": "series",
-      "name": "KAMUI: He's Behind You",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/eB3kUvHD5WLzkEHJNM32v2O8PCY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xpTBqtyMY6YZuWuvE3yMQ2G68Fq.jpg",
-      "description": "Shizuka is a normal high school girl with the ability to see ghosts. Due to her peculiar tendency to attract ghosts, she works as an assistant to Kamui, a famous psychic. Kamui takes pride in his top-notch psychic abilities, but the way he exorcises ghosts is rather unusual!",
       "releaseInfo": "2026"
     },
     {
@@ -601,13 +581,33 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:302051",
+      "id": "tmdb:284029",
       "type": "series",
-      "name": "I Became a Legend After My 10 Year-Long Last Stand",
+      "name": "The Cat and the Dragon",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/4LaPshxWTFcBhc5ib8xOfYeD9tH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ttcHr50V6A4JNKUlkIhhLsX9c04.jpg",
-      "description": "Luck, an S-rank mage in the hero's party, makes a last stand against the Demon King to save his companions. When he finally returns victorious, ten years have passed, and the world praises him as a legendary hero who died in battle. Unable to reclaim his former life, Luck conceals his identity and begins again as \"Lock,\" an F-rank adventurer forging a future in a world that moved on without him.",
+      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
+      "description": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:314554",
+      "type": "series",
+      "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/p4TE3kK2iyuADfDYIRDTxjahdNa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
+      "description": "The great sage Ephtal dies in despair after failing to reach the peak of magic—but 400 years later, he’s reborn with all his memories and power intact! In a world where magic has decayed and ancient spells are treated as miracles, Ephtal storms into a prestigious magic academy to reclaim the true art of sorcery. As his power shakes the world, long-forgotten legends begin to awaken!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:325052",
+      "type": "series",
+      "name": "KAMUI: He's Behind You",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/eB3kUvHD5WLzkEHJNM32v2O8PCY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xpTBqtyMY6YZuWuvE3yMQ2G68Fq.jpg",
+      "description": "Shizuka is a normal high school girl with the ability to see ghosts. Due to her peculiar tendency to attract ghosts, she works as an assistant to Kamui, a famous psychic. Kamui takes pride in his top-notch psychic abilities, but the way he exorcises ghosts is rather unusual!",
       "releaseInfo": "2026"
     },
     {
@@ -621,16 +621,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:326697",
-      "type": "series",
-      "name": "Chikyuu Daisuki! Kikkun",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5DeX1qTH98C52Tmlxc0QxFVPwyp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uTKlQPzUP4DK0fFuFJcB2UUkN81.jpg",
-      "description": "The anime centers on Kikkun, an extraterrestrial life form who came from a distant planet to invade Earth. But the invasion team members assigned in Japan finds the country comfortable, and now wants to protect Japan and Earth, forgetting their original motive.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:317256",
       "type": "series",
       "name": "Cyborg 009 Nemesis",
@@ -638,6 +628,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/j5QYqbk0PvESqYgkeI5D1TvyDwn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uo6qbE403AnotkznV0uo7s25aHY.jpg",
       "description": "Since their inception, the cyborg soldiers have protected humanity from various enemies threatening peace for over half a century. Yet the battle continues—a group of nine cyborgs called \"Nemesis\" convinced that 009 and his comrades alone cannot bring peace to the world has emerged. Led by Graviton, the cyborg who manipulates gravity, what is their ultimate goal? Will we witness a generational change!?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:326697",
+      "type": "series",
+      "name": "Chikyuu Daisuki! Kikkun",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5DeX1qTH98C52Tmlxc0QxFVPwyp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uTKlQPzUP4DK0fFuFJcB2UUkN81.jpg",
+      "description": "The anime centers on Kikkun, an extraterrestrial life form who came from a distant planet to invade Earth. But the invasion team members assigned in Japan finds the country comfortable, and now wants to protect Japan and Earth, forgetting their original motive.",
       "releaseInfo": "2026"
     },
     {
@@ -651,16 +651,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:326191",
-      "type": "series",
-      "name": "Saved by the Ice Cold Prince's Embrace",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2UJ1RqmF6ONhFk7RFewJxhjvXuT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nAlhbPLo21MPBvXSjHfxUjBIVnM.jpg",
-      "description": "As the illegitimate daughter of a count and his maid, Katrina was born into miserable circumstances.  And now that she's lost her mother, the treatment from her stepsister and stepmother the countess has only grown worse.  One day, her stepsister receives a royal order to move to the northern outskirts due to her unseemly behavior at a recent party.  There, she is to learn proper conduct under the tutelage of the resident prince, rumored to be a cruel man.  Not wanting to subject her daughter to such punishment, the countess decides to send Katrina instead.  Katrina arrives in the north shaking in fear. But contrary to the stories, the \"merciless and cold-hearted\" prince is kinder than she believed.  Might the pure-hearted Katrina find love in the wintry countryside?",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:314561",
       "type": "series",
       "name": "Perfect Addiction",
@@ -671,13 +661,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:328237",
+      "id": "tmdb:326191",
       "type": "series",
-      "name": "Plannosaurus: Serious Paleontology Club",
+      "name": "Saved by the Ice Cold Prince's Embrace",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/v7boMqycsIjOn3IQBPSFTLfwU1n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mXQxUOdMqNZczWcajPbz4wkWxLx.jpg",
-      "description": "Kanna, a second-year middle school student aiming to become an idol, goes to the paleontology club to complain about noise. There, she's forcibly challenged to a quiz battle by Tetori, a paleontology otaku, with her club membership as the stake! Did Tyrannosaurus Rex stand up like that monster? Or did it have feathers? What are the secrets of dinosaurs whose appearance changed with time!?",
+      "poster": "https://image.tmdb.org/t/p/w500/2UJ1RqmF6ONhFk7RFewJxhjvXuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nAlhbPLo21MPBvXSjHfxUjBIVnM.jpg",
+      "description": "As the illegitimate daughter of a count and his maid, Katrina was born into miserable circumstances.  And now that she's lost her mother, the treatment from her stepsister and stepmother the countess has only grown worse.  One day, her stepsister receives a royal order to move to the northern outskirts due to her unseemly behavior at a recent party.  There, she is to learn proper conduct under the tutelage of the resident prince, rumored to be a cruel man.  Not wanting to subject her daughter to such punishment, the countess decides to send Katrina instead.  Katrina arrives in the north shaking in fear. But contrary to the stories, the \"merciless and cold-hearted\" prince is kinder than she believed.  Might the pure-hearted Katrina find love in the wintry countryside?",
       "releaseInfo": "2026"
     },
     {
@@ -689,6 +679,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/ednbj8nPU6Ugnzh0uNR7TOVZuOt.jpg",
       "description": "",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:328237",
+      "type": "series",
+      "name": "Plannosaurus: Serious Paleontology Club",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/v7boMqycsIjOn3IQBPSFTLfwU1n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mXQxUOdMqNZczWcajPbz4wkWxLx.jpg",
+      "description": "Kanna, a second-year middle school student aiming to become an idol, goes to the paleontology club to complain about noise. There, she's forcibly challenged to a quiz battle by Tetori, a paleontology otaku, with her club membership as the stake! Did Tyrannosaurus Rex stand up like that monster? Or did it have feathers? What are the secrets of dinosaurs whose appearance changed with time!?",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:327228",

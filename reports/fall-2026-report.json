@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:01:23.123Z",
+  "generatedAt": "2026-12-06T18:16:30.996Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 68,
   "matched": 42,
@@ -9,294 +9,294 @@
       "id": "tmdb:73223",
       "title": "Black Clover",
       "anilistId": 195604,
-      "popularity": 116475
+      "popularity": 117604
     },
     {
       "rank": 2,
       "id": "tmdb:320909",
       "title": "Firefly Wedding",
       "anilistId": 205909,
-      "popularity": 62821
+      "popularity": 64658
     },
     {
       "rank": 3,
       "id": "tmdb:283938",
       "title": "Even the Student Council Has Its Holes!",
       "anilistId": 191656,
-      "popularity": 60152
+      "popularity": 61610
     },
     {
       "rank": 4,
       "id": "tmdb:313346",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "anilistId": 207329,
-      "popularity": 58333
+      "popularity": 59793
     },
     {
       "rank": 5,
       "id": "tmdb:230050",
       "title": "A Returner's Magic Should Be Special",
       "anilistId": 172192,
-      "popularity": 38025
+      "popularity": 38632
     },
     {
       "rank": 6,
       "id": "tmdb:313068",
       "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
       "anilistId": 207191,
-      "popularity": 37366
+      "popularity": 38069
     },
     {
       "rank": 7,
       "id": "tmdb:312850",
       "title": "Nia Liston: The Merciless Maiden",
       "anilistId": 206949,
-      "popularity": 35292
+      "popularity": 36043
     },
     {
       "rank": 8,
       "id": "tmdb:283692",
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "anilistId": 186541,
-      "popularity": 34256
+      "popularity": 34773
     },
     {
       "rank": 9,
       "id": "tmdb:312359",
       "title": "Dragon Ball Super: Beerus",
       "anilistId": 206814,
-      "popularity": 33972
+      "popularity": 34221
     },
     {
       "rank": 10,
       "id": "tmdb:333622",
       "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
       "anilistId": 202250,
-      "popularity": 30198
+      "popularity": 30788
     },
     {
       "rank": 11,
       "id": "tmdb:126437",
       "title": "Aoashi",
       "anilistId": 191788,
-      "popularity": 29988
+      "popularity": 30217
     },
     {
       "rank": 12,
       "id": "tmdb:117061",
       "title": "The Detective Is Already Dead",
       "anilistId": 152677,
-      "popularity": 28056
+      "popularity": 28287
     },
     {
       "rank": 13,
       "id": "tmdb:288588",
       "title": "Full Clearing Another World Under a Goddess with Zero Believers",
       "anilistId": 205896,
-      "popularity": 27441
+      "popularity": 28126
     },
     {
       "rank": 14,
       "id": "tmdb:316891",
       "title": "The Cold Sato-san Is Only Sweet to Me",
       "anilistId": 209502,
-      "popularity": 26084
+      "popularity": 26422
     },
     {
       "rank": 15,
-      "id": "tmdb:297903",
-      "title": "PSYREN",
-      "anilistId": 204011,
-      "popularity": 25873
-    },
-    {
-      "rank": 16,
-      "id": "tmdb:200777",
-      "title": "The Iceblade Sorcerer Shall Rule the World",
-      "anilistId": 212503,
-      "popularity": 25511
-    },
-    {
-      "rank": 17,
       "id": "tmdb:321518",
       "title": "The World's Strongest Witch",
       "anilistId": 211778,
-      "popularity": 25365
+      "popularity": 26091
+    },
+    {
+      "rank": 16,
+      "id": "tmdb:297903",
+      "title": "PSYREN",
+      "anilistId": 204011,
+      "popularity": 26052
+    },
+    {
+      "rank": 17,
+      "id": "tmdb:200777",
+      "title": "The Iceblade Sorcerer Shall Rule the World",
+      "anilistId": 212503,
+      "popularity": 25946
     },
     {
       "rank": 18,
       "id": "tmdb:253811",
       "title": "Tougen Anki",
       "anilistId": 204650,
-      "popularity": 23914
+      "popularity": 24298
     },
     {
       "rank": 19,
       "id": "tmdb:311842",
       "title": "FX Fighter Kurumi-chan",
       "anilistId": 206401,
-      "popularity": 20911
+      "popularity": 21340
     },
     {
       "rank": 20,
       "id": "tmdb:295420",
       "title": "The Vermilion Mask",
       "anilistId": 195571,
-      "popularity": 19894
+      "popularity": 20250
     },
     {
       "rank": 21,
       "id": "tmdb:284580",
       "title": "A Certain Dark Item",
       "anilistId": 186742,
-      "popularity": 19006
+      "popularity": 19396
     },
     {
       "rank": 22,
       "id": "tmdb:206630",
       "title": "Sasaki and Peeps",
       "anilistId": 176314,
-      "popularity": 17320
+      "popularity": 17540
     },
     {
       "rank": 23,
       "id": "tmdb:303060",
       "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
       "anilistId": 200455,
-      "popularity": 15878
+      "popularity": 16062
     },
     {
       "rank": 24,
       "id": "tmdb:303272",
       "title": "Magic Knight Rayearth",
       "anilistId": 178868,
-      "popularity": 13103
+      "popularity": 13256
     },
     {
       "rank": 25,
       "id": "tmdb:301139",
       "title": "#I'm Looking for a Zombie",
       "anilistId": 199007,
-      "popularity": 12927
+      "popularity": 13209
     },
     {
       "rank": 26,
       "id": "tmdb:320377",
       "title": "TANK CHAIR",
       "anilistId": 209499,
-      "popularity": 10394
+      "popularity": 10497
     },
     {
       "rank": 27,
       "id": "tmdb:285710",
       "title": "Suikoden: The Anime",
       "anilistId": 187316,
-      "popularity": 8406
+      "popularity": 8481
     },
     {
       "rank": 28,
       "id": "tmdb:324326",
       "title": "The Seven Knights of the Marronnier Kingdom",
       "anilistId": 212799,
-      "popularity": 8309
+      "popularity": 8424
     },
     {
       "rank": 29,
       "id": "tmdb:327765",
       "title": "Super Psychic Policeman Chojo",
       "anilistId": 200294,
-      "popularity": 8256
+      "popularity": 8329
     },
     {
       "rank": 30,
       "id": "tmdb:337277",
       "title": "Magical Girl Raising Project: Restart",
       "anilistId": 160803,
-      "popularity": 8149
+      "popularity": 8199
     },
     {
       "rank": 31,
       "id": "tmdb:307903",
       "title": "HORROR COLLECTOR",
       "anilistId": 203473,
-      "popularity": 7886
+      "popularity": 8000
     },
     {
       "rank": 32,
       "id": "tmdb:330505",
       "title": "Uncle's Obsession with Cute Things",
       "anilistId": 202079,
-      "popularity": 6823
+      "popularity": 6877
     },
     {
       "rank": 33,
       "id": "tmdb:329096",
       "title": "From Far Away",
       "anilistId": 209463,
-      "popularity": 6779
+      "popularity": 6838
     },
     {
       "rank": 34,
       "id": "tmdb:335788",
       "title": "Welsh & Shedar",
       "anilistId": 216895,
-      "popularity": 5580
+      "popularity": 5853
     },
     {
       "rank": 35,
       "id": "tmdb:317259",
       "title": "VERTEX FORCE",
       "anilistId": 209562,
-      "popularity": 5336
+      "popularity": 5437
     },
     {
       "rank": 36,
       "id": "tmdb:302020",
       "title": "TETSURYO! Meet with Tetsudou Musume",
       "anilistId": 199594,
-      "popularity": 4650
+      "popularity": 4718
     },
     {
       "rank": 37,
       "id": "tmdb:276288",
       "title": "Hotel Inhumans",
       "anilistId": 199426,
-      "popularity": 4132
+      "popularity": 4156
     },
     {
       "rank": 38,
       "id": "tmdb:323937",
       "title": "Dandivine",
       "anilistId": 213068,
-      "popularity": 3778
+      "popularity": 3870
     },
     {
       "rank": 39,
       "id": "tmdb:306565",
       "title": "DARK MACHINE THE ANIMATION",
       "anilistId": 179876,
-      "popularity": 3713
+      "popularity": 3772
     },
     {
       "rank": 40,
       "id": "tmdb:316551",
       "title": "Battle Spirits [Re] ZEKKAI NO KU",
       "anilistId": 187990,
-      "popularity": 2153
+      "popularity": 2163
     },
     {
       "rank": 41,
       "id": "tmdb:308977",
       "title": "KERORO☆",
       "anilistId": 216557,
-      "popularity": 2062
+      "popularity": 2088
     },
     {
       "rank": 42,
       "id": "tmdb:205493",
       "title": "The Prince of Tennis II U-17 WORLD CUP",
       "anilistId": 199068,
-      "popularity": 1676
+      "popularity": 1693
     },
     {
       "rank": 43,
@@ -342,22 +342,22 @@
     },
     {
       "rank": 49,
-      "id": "tmdb:336654",
-      "title": "My Girlfriend's Friend",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 50,
       "id": "tmdb:328010",
       "title": "Devils' Crest",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 51,
+      "rank": 50,
       "id": "tmdb:335194",
       "title": "Magical Explorer",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 51,
+      "id": "tmdb:305313",
+      "title": "Romelia War Chronicle",
       "anilistId": null,
       "popularity": null
     },
@@ -370,8 +370,8 @@
     },
     {
       "rank": 53,
-      "id": "tmdb:305313",
-      "title": "Romelia War Chronicle",
+      "id": "tmdb:336654",
+      "title": "My Girlfriend's Friend",
       "anilistId": null,
       "popularity": null
     },
@@ -398,15 +398,15 @@
     },
     {
       "rank": 57,
-      "id": "tmdb:330431",
-      "title": "Re:ゼロから始める異世界生活 新編集版",
+      "id": "tmdb:342075",
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 58,
-      "id": "tmdb:342075",
-      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "id": "tmdb:330431",
+      "title": "Re:ゼロから始める異世界生活 新編集版",
       "anilistId": null,
       "popularity": null
     },
@@ -419,15 +419,15 @@
     },
     {
       "rank": 60,
-      "id": "tmdb:337069",
-      "title": "Chocotto Yabacity",
+      "id": "tmdb:309202",
+      "title": "PANDOROBO",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 61,
-      "id": "tmdb:309202",
-      "title": "PANDOROBO",
+      "id": "tmdb:337069",
+      "title": "Chocotto Yabacity",
       "anilistId": null,
       "popularity": null
     },
@@ -440,15 +440,15 @@
     },
     {
       "rank": 63,
-      "id": "tmdb:339014",
-      "title": "Girls und Panzer - Operation: More Love Love!",
+      "id": "tmdb:315682",
+      "title": "Pop Pap Polters",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 64,
-      "id": "tmdb:315682",
-      "title": "Pop Pap Polters",
+      "id": "tmdb:339014",
+      "title": "Girls und Panzer - Operation: More Love Love!",
       "anilistId": null,
       "popularity": null
     },
@@ -461,22 +461,22 @@
     },
     {
       "rank": 66,
+      "id": "tmdb:337260",
+      "title": "Funbarus",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 67,
       "id": "tmdb:337195",
       "title": "Sirotan",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 67,
+      "rank": 68,
       "id": "tmdb:337299",
       "title": "Yuruyuru Zukan",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 68,
-      "id": "tmdb:337260",
-      "title": "Funbarus",
       "anilistId": null,
       "popularity": null
     }
