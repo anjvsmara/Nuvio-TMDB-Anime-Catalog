@@ -576,7 +576,7 @@
       "name": "The Future Diary",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/lQ466CW06VQ30SbHupdLLfxF234.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/86JFnMyoj6Mk8P66QoT4NLkiMO7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eziTZNETERfYgflR9RENyy5QhSo.jpg",
       "description": "Reality quickly unravels when antisocial Yukiteru is called into a death match against 11 other mentally scarred individuals. Each player has a prophetic device tuned to their personality, giving them control over their future—and the fate of their foes.",
       "releaseInfo": "2011"
     },
@@ -651,16 +651,6 @@
       "releaseInfo": "2008"
     },
     {
-      "id": "tmdb:45997",
-      "type": "series",
-      "name": "The Devil Is a Part-Timer!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/55jYHFT8iJuASF8Mzg0V8Dh3N3M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lQoR4D4TJRx4Rm87Jr0e8eQD8RB.jpg",
-      "description": "Foiled by a hero when he’s inches away from conquering the world, the devil finds himself in modern-day Tokyo. With no real-world skills to speak of, the devil is forced to make ends meet flipping burgers at a fast food joint! To stall any further plans of world domination, the hero tracks the devil’s trail and takes on the lowly tasks of a telemarketer.",
-      "releaseInfo": "2013"
-    },
-    {
       "id": "tmdb:240411",
       "type": "series",
       "name": "Dan Da Dan",
@@ -669,6 +659,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/uNTrRKIOyKYISthoeizghtXPEOK.jpg",
       "description": "In a bet to prove whether ghosts or aliens exist, two high schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in love?!",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:45997",
+      "type": "series",
+      "name": "The Devil Is a Part-Timer!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/55jYHFT8iJuASF8Mzg0V8Dh3N3M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lQoR4D4TJRx4Rm87Jr0e8eQD8RB.jpg",
+      "description": "Foiled by a hero when he’s inches away from conquering the world, the devil finds himself in modern-day Tokyo. With no real-world skills to speak of, the devil is forced to make ends meet flipping burgers at a fast food joint! To stall any further plans of world domination, the hero tracks the devil’s trail and takes on the lowly tasks of a telemarketer.",
+      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:39434",
@@ -776,7 +776,7 @@
       "name": "Fate/Zero",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/chUbHBiMX7buj8TzOEIjHHPCJfF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l6UO4qEHwUdjPyavbP6yGA06cS3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oLOSjFRONzNmrZWb2U3muznu555.jpg",
       "description": "The Fourth Holy Grail War has begun, and seven mages must summon heroes from history to battle each other to the death. Only one mage-and-hero pair will remain to claim the Grail and have their wishes granted! Kiritsugu Emiya was once an assassin but now fights in this war to save the world from those who would destroy it with the Grail’s power.",
       "releaseInfo": "2011"
     },
@@ -791,16 +791,6 @@
       "releaseInfo": "2004"
     },
     {
-      "id": "tmdb:46195",
-      "type": "series",
-      "name": "Monogatari",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cHII6sQ91q8H5EMONKCwCQMauCP.jpg",
-      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
-      "releaseInfo": "2009"
-    },
-    {
       "id": "tmdb:220542",
       "type": "series",
       "name": "The Apothecary Diaries",
@@ -809,6 +799,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
       "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:46195",
+      "type": "series",
+      "name": "Monogatari",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cHII6sQ91q8H5EMONKCwCQMauCP.jpg",
+      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
+      "releaseInfo": "2009"
     },
     {
       "id": "tmdb:97860",
@@ -1181,16 +1181,6 @@
       "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:62640",
-      "type": "series",
-      "name": "Nisekoi",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/vYfnw5eRLrne4ZLDaRdHgvGyys7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cY7FuCOp9RdbOrZ6rmTvnOpknSJ.jpg",
-      "description": "Raku Ichijo is an average high school student. He also happens to be the sole heir to the head of a Yakuza Family called the Shuei-gumi. 10 years ago, Raku made a promise… a secret promise with a girl he met. They promised one another that they will “get married when they reunite.” Since then, Raku never let go of the pendant the girl gave him.",
-      "releaseInfo": "2014"
-    },
-    {
       "id": "tmdb:105556",
       "type": "series",
       "name": "DON'T TOY WITH ME, MISS NAGATORO",
@@ -1199,6 +1189,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/8dNNxQMx4hOLwihNoAyDkreboiP.jpg",
       "description": "\"A girl in a lower grade just made me cry!\" One day, Senpai visits the library after school and becomes the target of a super sadistic junior! The name of the girl who teases, torments, and tantalizes Senpai is \"Nagatoro!\" She's annoying yet adorable. It's painful, but you still want to be by her side. This is a story about an extremely sadistic and temperamental girl and you'll feel something awaken inside of you.",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:62640",
+      "type": "series",
+      "name": "Nisekoi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vYfnw5eRLrne4ZLDaRdHgvGyys7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cY7FuCOp9RdbOrZ6rmTvnOpknSJ.jpg",
+      "description": "Raku Ichijo is an average high school student. He also happens to be the sole heir to the head of a Yakuza Family called the Shuei-gumi. 10 years ago, Raku made a promise… a secret promise with a girl he met. They promised one another that they will “get married when they reunite.” Since then, Raku never let go of the pendant the girl gave him.",
+      "releaseInfo": "2014"
     },
     {
       "id": "tmdb:256721",
@@ -1446,7 +1446,7 @@
       "name": "Guilty Crown",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/sMUzeL5G8NkNpNhgPZPpauS7CYD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pe6kJStppV5CuEPD1dUhAOyG6LZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aSvQlrCp9o4ARLGxsJQsPLZ7o3o.jpg",
       "description": "The story revolves around Shu Ouma, a high school boy who inadvertently obtains an ability called \"The Power of the Kings\" that enables him to draw out items called \"Voids\" from other people. He is then thrown into the conflict between a resistance group called Funeral Parlor which aims to restore Japan's independence from a quasi-governmental organization known as the GHQ. In the process, Shu has to deal with the burden his ability puts on his shoulders and the horrific mystery of his past.",
       "releaseInfo": "2011"
     },
@@ -1541,16 +1541,6 @@
       "releaseInfo": "2012"
     },
     {
-      "id": "tmdb:68129",
-      "type": "series",
-      "name": "Yuri!!! on Ice",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oxenakJNCj06JrWHENjvwaWGcSz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mWwWhDiQWONiSS4Go12TTjNw0E5.jpg",
-      "description": "While on the verge of retirement, skater Yuri Katsuki meets Yuri Plisetsky and Victor Nikiforov, two skaters who rekindle his competitive fire.",
-      "releaseInfo": "2016"
-    },
-    {
       "id": "tmdb:207784",
       "type": "series",
       "name": "Delicious in Dungeon",
@@ -1559,6 +1549,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/xC5GyeIzLsSRizJE5LedGShNgBa.jpg",
       "description": "Dungeons, dragons... and delicious monster stew!? Adventurers foray into a cursed buried kingdom to save their friend, cooking up a storm along the way.",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:68129",
+      "type": "series",
+      "name": "Yuri!!! on Ice",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oxenakJNCj06JrWHENjvwaWGcSz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mWwWhDiQWONiSS4Go12TTjNw0E5.jpg",
+      "description": "While on the verge of retirement, skater Yuri Katsuki meets Yuri Plisetsky and Victor Nikiforov, two skaters who rekindle his competitive fire.",
+      "releaseInfo": "2016"
     },
     {
       "id": "tmdb:62327",
@@ -1631,16 +1631,6 @@
       "releaseInfo": "2014"
     },
     {
-      "id": "tmdb:62715",
-      "type": "series",
-      "name": "Dragon Ball Super",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/qEUrbXJ2qt4Rg84Btlx4STOhgte.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qA2UwUQbj05aeBMCuC0mHSQ4loE.jpg",
-      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?",
-      "releaseInfo": "2015"
-    },
-    {
       "id": "tmdb:271607",
       "type": "series",
       "name": "The Fragrant Flower Blooms with Dignity",
@@ -1649,6 +1639,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/lxVEmUsZscXk3xyCg4V5FCbvliF.jpg",
       "description": "When the intimidating Rintaro meets the open-minded Kaoruko, the unlikely duo grows closer. The issue? Their neighboring high schools hate each other.",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:62715",
+      "type": "series",
+      "name": "Dragon Ball Super",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/qEUrbXJ2qt4Rg84Btlx4STOhgte.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qA2UwUQbj05aeBMCuC0mHSQ4loE.jpg",
+      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?",
+      "releaseInfo": "2015"
     },
     {
       "id": "tmdb:115694",
@@ -1851,6 +1851,16 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tmdb:63663",
+      "type": "series",
+      "name": "Gate",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bCuJkIUg1n9etSYrrQKlQuSrigE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bGcZVRnWUudHbnR1HzzBYolkFHH.jpg",
+      "description": "On August 20XX, a gate suddenly appears in Tokyo's Ginza district, unleashing a portal where monsters, medieval knights and other fantasy beings come from another world and wreak havoc on Tokyo. The Japanese Defense Force take action against these monsters and push them back into the \"Gate\". Third Reconnaissance Team is dispatched to the \"Special Region\" lead by officer (and otaku) Youji Itami. On their travels, they are joined by a beautiful elf girl who is a survivor from the dragon's rampage and guide the group across the dangerous new world.",
+      "releaseInfo": "2015"
+    },
+    {
       "id": "tmdb:67043",
       "type": "series",
       "name": "91 Days",
@@ -1859,16 +1869,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/iiHQiu3Kg8TFzVCiugQT0SGPEU.jpg",
       "description": "During Prohibition, the law is powerless and the mob rules Lawless, a town that thrives on the black market sale of illicitly brewed liquor. Avilio returns to town after a time away, following a lead on the murder of his family.",
       "releaseInfo": "2016"
-    },
-    {
-      "id": "tmdb:63663",
-      "type": "series",
-      "name": "Gate",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/bCuJkIUg1n9etSYrrQKlQuSrigE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xWnqhREQ3aVbGatgg9fwbY4BYh7.jpg",
-      "description": "On August 20XX, a gate suddenly appears in Tokyo's Ginza district, unleashing a portal where monsters, medieval knights and other fantasy beings come from another world and wreak havoc on Tokyo. The Japanese Defense Force take action against these monsters and push them back into the \"Gate\". Third Reconnaissance Team is dispatched to the \"Special Region\" lead by officer (and otaku) Youji Itami. On their travels, they are joined by a beautiful elf girl who is a survivor from the dragon's rampage and guide the group across the dangerous new world.",
-      "releaseInfo": "2015"
     },
     {
       "id": "tmdb:61460",
