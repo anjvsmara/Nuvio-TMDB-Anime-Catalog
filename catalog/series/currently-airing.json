@@ -1,6 +1,26 @@
 {
   "metas": [
     {
+      "id": "tmdb:297903",
+      "type": "series",
+      "name": "PSYREN",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg",
+      "description": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:313068",
+      "type": "series",
+      "name": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
+      "description": "Rose, a lone witch who lives quietly by the lake, is asked by the knight she secretly loves to brew a love potion—for someone else. Though heartbroken, she cannot refuse him, choosing instead to treasure the fleeting time they spend together gathering ingredients. And as the days quietly slip by, Rose finds herself clinging to each shared moment, dreading the day the potion is finally complete.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:329096",
       "type": "series",
       "name": "From Far Away",
@@ -518,26 +538,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
       "description": "Once again, sixteen Magical Girls have been assembled for a high-stakes challenge. Every three days, their Magical Phone pulls them into an RPG-like simulation where they have to work together to fight enemies, solve puzzles, and earn Magical Candy to advance. A staggering ten billion yen reward awaits them at the end—but only for the players who land the finishing blow. With such a tantalizing prize on the line, it's only a matter of time before the girls turn on each other—and if their hit points drop to zero, a game over will be the least of their worries...",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:313068",
-      "type": "series",
-      "name": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
-      "description": "Rose, a lone witch who lives quietly by the lake, is asked by the knight she secretly loves to brew a love potion—for someone else. Though heartbroken, she cannot refuse him, choosing instead to treasure the fleeting time they spend together gathering ingredients. And as the days quietly slip by, Rose finds herself clinging to each shared moment, dreading the day the potion is finally complete.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:297903",
-      "type": "series",
-      "name": "PSYREN",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg",
-      "description": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins.",
       "releaseInfo": "2026"
     },
     {
