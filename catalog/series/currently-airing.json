@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tmdb:337277",
+      "type": "series",
+      "name": "Magical Girl Raising Project: Restart",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
+      "description": "Once again, sixteen Magical Girls have been assembled for a high-stakes challenge. Every three days, their Magical Phone pulls them into an RPG-like simulation where they have to work together to fight enemies, solve puzzles, and earn Magical Candy to advance. A staggering ten billion yen reward awaits them at the end—but only for the players who land the finishing blow. With such a tantalizing prize on the line, it's only a matter of time before the girls turn on each other—and if their hit points drop to zero, a game over will be the least of their worries...",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:297903",
       "type": "series",
       "name": "PSYREN",
@@ -528,16 +538,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/2xZIY3rxJJzoNLvBvOsAQgMkCBT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
       "description": "A dying girl is saved when a fallen warrior’s soul is placed in her body, giving her new life, healing powers, and an unstoppable thirst for battle that brings chaos in its wake.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337277",
-      "type": "series",
-      "name": "Magical Girl Raising Project: Restart",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
-      "description": "Once again, sixteen Magical Girls have been assembled for a high-stakes challenge. Every three days, their Magical Phone pulls them into an RPG-like simulation where they have to work together to fight enemies, solve puzzles, and earn Magical Candy to advance. A staggering ten billion yen reward awaits them at the end—but only for the players who land the finishing blow. With such a tantalizing prize on the line, it's only a matter of time before the girls turn on each other—and if their hit points drop to zero, a game over will be the least of their worries...",
       "releaseInfo": "2026"
     },
     {
