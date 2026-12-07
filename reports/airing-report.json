@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:16:03.000Z",
+  "generatedAt": "2026-12-07T10:52:09.000Z",
   "active": 71,
   "output": 55,
   "scheduled": 54,
@@ -32,7 +32,7 @@
       "title": "From Far Away",
       "episode": 10,
       "airingAt": 1796569200,
-      "popularity": 6838,
+      "popularity": 6878,
       "tmdbTitle": "From Far Away",
       "rank": 1
     },
@@ -42,7 +42,7 @@
       "title": "HOTEL INHUMANS Season 2",
       "episode": 10,
       "airingAt": 1796568300,
-      "popularity": 4156,
+      "popularity": 4176,
       "tmdbTitle": "Hotel Inhumans",
       "rank": 2
     },
@@ -52,7 +52,7 @@
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
       "episode": 11,
       "airingAt": 1796567400,
-      "popularity": 33475,
+      "popularity": 33614,
       "tmdbTitle": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
       "rank": 3
     },
@@ -62,7 +62,7 @@
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "episode": 9,
       "airingAt": 1796567400,
-      "popularity": 28126,
+      "popularity": 28443,
       "tmdbTitle": "Full Clearing Another World Under a Goddess with Zero Believers",
       "rank": 4
     },
@@ -72,7 +72,7 @@
       "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "episode": 10,
       "airingAt": 1796567400,
-      "popularity": 16062,
+      "popularity": 16193,
       "tmdbTitle": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
       "rank": 5
     },
@@ -82,7 +82,7 @@
       "title": "Dragon Ball Super: Beerus",
       "episode": 9,
       "airingAt": 1796566500,
-      "popularity": 34221,
+      "popularity": 34372,
       "tmdbTitle": "Dragon Ball Super: Beerus",
       "rank": 6
     },
@@ -92,7 +92,7 @@
       "title": "TANK CHAIR",
       "episode": 10,
       "airingAt": 1796565600,
-      "popularity": 10497,
+      "popularity": 10568,
       "tmdbTitle": "TANK CHAIR",
       "rank": 7
     },
@@ -102,7 +102,7 @@
       "title": "Uncle's Obsession with Cute Things",
       "episode": 10,
       "airingAt": 1796562000,
-      "popularity": 6877,
+      "popularity": 6920,
       "tmdbTitle": "Uncle's Obsession with Cute Things",
       "rank": 8
     },
@@ -112,7 +112,7 @@
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "episode": 10,
       "airingAt": 1796560200,
-      "popularity": 34773,
+      "popularity": 35011,
       "tmdbTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "rank": 9
     },
@@ -122,7 +122,7 @@
       "title": "Ace of the Diamond act II -Second Season-",
       "episode": 9,
       "airingAt": 1796545800,
-      "popularity": 5206,
+      "popularity": 5263,
       "tmdbTitle": "Ace of the Diamond",
       "rank": 10
     },
@@ -132,7 +132,7 @@
       "title": "Aoashi Season 2",
       "episode": 10,
       "airingAt": 1796544000,
-      "popularity": 30217,
+      "popularity": 30382,
       "tmdbTitle": "Aoashi",
       "rank": 11
     },
@@ -142,7 +142,7 @@
       "title": "Mission: Yozakura Family Season 2 Part 2",
       "episode": 9,
       "airingAt": 1796544000,
-      "popularity": 11775,
+      "popularity": 11840,
       "tmdbTitle": "Mission: Yozakura Family",
       "rank": 12
     },
@@ -152,7 +152,7 @@
       "title": "Blue Box Season 2",
       "episode": 9,
       "airingAt": 1796542200,
-      "popularity": 56622,
+      "popularity": 56879,
       "tmdbTitle": "Blue Box",
       "rank": 13
     },
@@ -162,7 +162,7 @@
       "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "episode": 10,
       "airingAt": 1796488200,
-      "popularity": 30788,
+      "popularity": 31003,
       "tmdbTitle": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
       "rank": 14
     },
@@ -172,7 +172,7 @@
       "title": "Ranma1/2 (2024) Season 3",
       "episode": 10,
       "airingAt": 1796486100,
-      "popularity": 19854,
+      "popularity": 19919,
       "tmdbTitle": "Ranma1/2",
       "rank": 15
     },
@@ -182,7 +182,7 @@
       "title": "Even the Student Council Has Its Holes!",
       "episode": 9,
       "airingAt": 1796484600,
-      "popularity": 61610,
+      "popularity": 62095,
       "tmdbTitle": "Even the Student Council Has Its Holes!",
       "rank": 16
     },
@@ -192,7 +192,7 @@
       "title": "HORROR COLLECTOR",
       "episode": 9,
       "airingAt": 1796481900,
-      "popularity": 8000,
+      "popularity": 8026,
       "tmdbTitle": "HORROR COLLECTOR",
       "rank": 17
     },
@@ -202,7 +202,7 @@
       "title": "#I'm Looking For a Zombie",
       "episode": 9,
       "airingAt": 1796481000,
-      "popularity": 13209,
+      "popularity": 13268,
       "tmdbTitle": "#I'm Looking for a Zombie",
       "rank": 18
     },
@@ -212,7 +212,7 @@
       "title": "VERTEX FORCE",
       "episode": 10,
       "airingAt": 1796481000,
-      "popularity": 5437,
+      "popularity": 5452,
       "tmdbTitle": "VERTEX FORCE",
       "rank": 19
     },
@@ -222,7 +222,7 @@
       "title": "Black Clover Season 2",
       "episode": 10,
       "airingAt": 1796479200,
-      "popularity": 117604,
+      "popularity": 118059,
       "tmdbTitle": "Black Clover",
       "rank": 20
     },
@@ -232,7 +232,7 @@
       "title": "The Seven Knights of the Marronnier Kingdom",
       "episode": 10,
       "airingAt": 1796462700,
-      "popularity": 8424,
+      "popularity": 8468,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
       "rank": 21
     },
@@ -242,7 +242,7 @@
       "title": "The Vermilion Mask",
       "episode": 9,
       "airingAt": 1796459400,
-      "popularity": 20250,
+      "popularity": 20341,
       "tmdbTitle": "The Vermilion Mask",
       "rank": 22
     },
@@ -252,7 +252,7 @@
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "episode": 10,
       "airingAt": 1796401380,
-      "popularity": 42639,
+      "popularity": 42743,
       "tmdbTitle": "Tokyo Revengers",
       "rank": 23
     },
@@ -262,7 +262,7 @@
       "title": "Please Excuse My Younger Brothers",
       "episode": 22,
       "airingAt": 1796396400,
-      "popularity": 14552,
+      "popularity": 14577,
       "tmdbTitle": "Please Excuse My Younger Brothers",
       "rank": 24
     },
@@ -272,7 +272,7 @@
       "title": "Firefly Wedding",
       "episode": 9,
       "airingAt": 1796394600,
-      "popularity": 64658,
+      "popularity": 65137,
       "tmdbTitle": "Firefly Wedding",
       "rank": 25
     },
@@ -282,7 +282,7 @@
       "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
       "episode": 10,
       "airingAt": 1796394600,
-      "popularity": 24298,
+      "popularity": 24391,
       "tmdbTitle": "Tougen Anki",
       "rank": 26
     },
@@ -292,7 +292,7 @@
       "title": "The Apothecary Diaries Season 3",
       "episode": 10,
       "airingAt": 1796392800,
-      "popularity": 120851,
+      "popularity": 121220,
       "tmdbTitle": "The Apothecary Diaries",
       "rank": 27
     },
@@ -302,7 +302,7 @@
       "title": "A Certain Dark Item",
       "episode": 9,
       "airingAt": 1796391000,
-      "popularity": 19396,
+      "popularity": 19470,
       "tmdbTitle": "A Certain Dark Item",
       "rank": 28
     },
@@ -312,7 +312,7 @@
       "title": "Welsh & Shedar",
       "episode": 10,
       "airingAt": 1796387100,
-      "popularity": 5853,
+      "popularity": 5877,
       "tmdbTitle": "Welsh & Shedar",
       "rank": 29
     },
@@ -322,7 +322,7 @@
       "title": "Pokémon Horizons: The Series",
       "episode": 160,
       "airingAt": 1796378100,
-      "popularity": 25279,
+      "popularity": 25290,
       "tmdbTitle": "Pokémon Horizons",
       "rank": 30
     },
@@ -332,7 +332,7 @@
       "title": "The Iceblade Sorcerer Shall Rule the World II",
       "episode": 9,
       "airingAt": 1796315280,
-      "popularity": 25946,
+      "popularity": 26018,
       "tmdbTitle": "The Iceblade Sorcerer Shall Rule the World",
       "rank": 31
     },
@@ -342,7 +342,7 @@
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "episode": 23,
       "airingAt": 1796311560,
-      "popularity": 81053,
+      "popularity": 81177,
       "tmdbTitle": "The Exiled Heavy Knight Knows How to Game the System",
       "rank": 32
     },
@@ -352,7 +352,7 @@
       "title": "TETSURYO! Meet With Tetsudou Musume",
       "episode": 9,
       "airingAt": 1796310000,
-      "popularity": 4718,
+      "popularity": 4724,
       "tmdbTitle": "TETSURYO! Meet with Tetsudou Musume",
       "rank": 33
     },
@@ -362,7 +362,7 @@
       "title": "The Ramparts of Ice Season 2",
       "episode": 10,
       "airingAt": 1796309760,
-      "popularity": 44723,
+      "popularity": 44915,
       "tmdbTitle": "The Ramparts of Ice",
       "rank": 34
     },
@@ -372,7 +372,7 @@
       "title": "FX Fighter Kurumi-chan",
       "episode": 10,
       "airingAt": 1796301000,
-      "popularity": 21340,
+      "popularity": 21387,
       "tmdbTitle": "FX Fighter Kurumi-chan",
       "rank": 35
     },
@@ -382,7 +382,7 @@
       "title": "A Returner's Magic Should be Special Season 2",
       "episode": 9,
       "airingAt": 1796226300,
-      "popularity": 38632,
+      "popularity": 38714,
       "tmdbTitle": "A Returner's Magic Should Be Special",
       "rank": 36
     },
@@ -392,7 +392,7 @@
       "title": "Dandivine",
       "episode": 9,
       "airingAt": 1796225400,
-      "popularity": 3870,
+      "popularity": 3879,
       "tmdbTitle": "Dandivine",
       "rank": 37
     },
@@ -402,7 +402,7 @@
       "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
       "episode": 10,
       "airingAt": 1796223600,
-      "popularity": 1693,
+      "popularity": 1701,
       "tmdbTitle": "The Prince of Tennis II U-17 WORLD CUP",
       "rank": 38
     },
@@ -412,7 +412,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": 9,
       "airingAt": 1796222700,
-      "popularity": 13256,
+      "popularity": 13272,
       "tmdbTitle": "Magic Knight Rayearth",
       "rank": 39
     },
@@ -422,7 +422,7 @@
       "title": "The World's Strongest Witch",
       "episode": 9,
       "airingAt": 1796216400,
-      "popularity": 26091,
+      "popularity": 26187,
       "tmdbTitle": "The World's Strongest Witch",
       "rank": 40
     },
@@ -432,7 +432,7 @@
       "title": "Sasaki and Peeps Season 2",
       "episode": 9,
       "airingAt": 1796216400,
-      "popularity": 17540,
+      "popularity": 17566,
       "tmdbTitle": "Sasaki and Peeps",
       "rank": 41
     },
@@ -442,7 +442,7 @@
       "title": "The Detective Is Already Dead Season 2",
       "episode": 9,
       "airingAt": 1796214600,
-      "popularity": 28287,
+      "popularity": 28321,
       "tmdbTitle": "The Detective Is Already Dead",
       "rank": 42
     },
@@ -452,7 +452,7 @@
       "title": "DARK MACHINE THE ANIMATION",
       "episode": 8,
       "airingAt": 1796143500,
-      "popularity": 3772,
+      "popularity": 3781,
       "tmdbTitle": "DARK MACHINE THE ANIMATION",
       "rank": 43
     },
@@ -462,7 +462,7 @@
       "title": "Red River",
       "episode": 22,
       "airingAt": 1796142900,
-      "popularity": 12470,
+      "popularity": 12489,
       "tmdbTitle": "Red River",
       "rank": 44
     },
@@ -472,7 +472,7 @@
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "episode": 9,
       "airingAt": 1796137200,
-      "popularity": 59793,
+      "popularity": 60015,
       "tmdbTitle": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "rank": 45
     },
@@ -482,7 +482,7 @@
       "title": "Suikoden",
       "episode": 9,
       "airingAt": 1796135400,
-      "popularity": 8481,
+      "popularity": 8499,
       "tmdbTitle": "Suikoden: The Anime",
       "rank": 46
     },
@@ -492,7 +492,7 @@
       "title": "Chitose Is in the Ramune Bottle 2nd Cour",
       "episode": 8,
       "airingAt": 1796133600,
-      "popularity": 18390,
+      "popularity": 18454,
       "tmdbTitle": "Chitose Is in the Ramune Bottle",
       "rank": 47
     },
@@ -502,7 +502,7 @@
       "title": "Super Psychic Policeman Chojo",
       "episode": 9,
       "airingAt": 1796133600,
-      "popularity": 8329,
+      "popularity": 8344,
       "tmdbTitle": "Super Psychic Policeman Chojo",
       "rank": 48
     },
@@ -512,7 +512,7 @@
       "title": "Battle Spirits [Re] Zekkai No Ku",
       "episode": 9,
       "airingAt": 1796133600,
-      "popularity": 2163,
+      "popularity": 2168,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
       "rank": 49
     },
@@ -522,7 +522,7 @@
       "title": "The Cold Sato-san is Only Sweet to Me",
       "episode": 9,
       "airingAt": 1796130000,
-      "popularity": 26422,
+      "popularity": 26496,
       "tmdbTitle": "The Cold Sato-san Is Only Sweet to Me",
       "rank": 50
     },
@@ -532,7 +532,7 @@
       "title": "Nia Liston: The Merciless Maiden",
       "episode": 9,
       "airingAt": 1796127900,
-      "popularity": 36043,
+      "popularity": 36197,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
       "rank": 51
     },
@@ -542,7 +542,7 @@
       "title": "MAGICAL GIRL RAISING PROJECT restart",
       "episode": 9,
       "airingAt": 1796058000,
-      "popularity": 8199,
+      "popularity": 8208,
       "tmdbTitle": "Magical Girl Raising Project: Restart",
       "rank": 52
     },
@@ -552,7 +552,7 @@
       "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
       "episode": 9,
       "airingAt": 1796041800,
-      "popularity": 38069,
+      "popularity": 38214,
       "tmdbTitle": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
       "rank": 53
     },
@@ -562,7 +562,7 @@
       "title": "PSYREN",
       "episode": 6,
       "airingAt": 1794837600,
-      "popularity": 26052,
+      "popularity": 26104,
       "tmdbTitle": "PSYREN",
       "rank": 54
     },
