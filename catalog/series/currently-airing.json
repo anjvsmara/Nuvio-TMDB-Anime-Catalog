@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tmdb:312850",
+      "type": "series",
+      "name": "Nia Liston: The Merciless Maiden",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2xZIY3rxJJzoNLvBvOsAQgMkCBT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
+      "description": "A dying girl is saved when a fallen warrior’s soul is placed in her body, giving her new life, healing powers, and an unstoppable thirst for battle that brings chaos in its wake.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:337277",
       "type": "series",
       "name": "Magical Girl Raising Project: Restart",
@@ -528,16 +538,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/eInC49veg0lHg13BaBiKmQiPk6U.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
       "description": "Sato may be the most beautiful girl in school but she's also the coldest, never smiling at anyone. When her classmate Oshio spots her at a café, he learns Sato's secret: she's actually just shy and clumsy. As Sato and Oshio bond over their shared interests in photography and desserts, a sweet romance starts to blossom between two socially awkward people.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:312850",
-      "type": "series",
-      "name": "Nia Liston: The Merciless Maiden",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2xZIY3rxJJzoNLvBvOsAQgMkCBT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
-      "description": "A dying girl is saved when a fallen warrior’s soul is placed in her body, giving her new life, healing powers, and an unstoppable thirst for battle that brings chaos in its wake.",
       "releaseInfo": "2026"
     },
     {
