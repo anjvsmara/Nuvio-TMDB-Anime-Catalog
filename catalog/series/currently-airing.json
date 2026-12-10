@@ -1,6 +1,46 @@
 {
   "metas": [
     {
+      "id": "tmdb:200777",
+      "type": "series",
+      "name": "The Iceblade Sorcerer Shall Rule the World",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
+      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:270603",
+      "type": "series",
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rQmzx7qyoK5YiXJHnv0jdgVlKyl.jpg",
+      "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:302020",
+      "type": "series",
+      "name": "TETSURYO! Meet with Tetsudou Musume",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rvByMyqAdcziOnJQkQYa8ghNueF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
+      "description": "Misaki wants to escape her everyday life and set out on a journey somewhere. And while she doesn’t yet know what she will be in the future, Misaki knows for certain that she wants to find something she is passionate about. Soon after arriving on campus to start her college life, she meets the members of the Railway Travel Club. Misaki’s heart now beats with excitement for the new world that lies ahead on the railway.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:283428",
+      "type": "series",
+      "name": "The Ramparts of Ice",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7Vj92GlRvdZtzeRzJDHfr0JiP8Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:311842",
       "type": "series",
       "name": "FX Fighter Kurumi-chan",
@@ -489,46 +529,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
       "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:200777",
-      "type": "series",
-      "name": "The Iceblade Sorcerer Shall Rule the World",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
-      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
-      "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:270603",
-      "type": "series",
-      "name": "The Exiled Heavy Knight Knows How to Game the System",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rQmzx7qyoK5YiXJHnv0jdgVlKyl.jpg",
-      "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:302020",
-      "type": "series",
-      "name": "TETSURYO! Meet with Tetsudou Musume",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rvByMyqAdcziOnJQkQYa8ghNueF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
-      "description": "Misaki wants to escape her everyday life and set out on a journey somewhere. And while she doesn’t yet know what she will be in the future, Misaki knows for certain that she wants to find something she is passionate about. Soon after arriving on campus to start her college life, she meets the members of the Railway Travel Club. Misaki’s heart now beats with excitement for the new world that lies ahead on the railway.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:283428",
-      "type": "series",
-      "name": "The Ramparts of Ice",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/x7o4iZDnwCZphxkWzFyW3RujLMO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:316551",
