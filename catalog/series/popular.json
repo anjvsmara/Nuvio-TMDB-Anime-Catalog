@@ -26,7 +26,7 @@
       "name": "JUJUTSU KAISEN",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qpin8cASXEVtwhzNsprHYFiOAGk.jpg",
       "description": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
       "releaseInfo": "2020"
     },
@@ -166,7 +166,7 @@
       "name": "Assassination Classroom",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dOCpqck500K9JmdEIOye6Ivmoip.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/62pIwEsYX2dtlyMJjDSM6zpDTU2.jpg",
       "description": "The students of Class 3-E have a mission: kill their teacher before graduation. He has already destroyed the moon, and has promised to destroy the Earth if he can not be killed within a year. But how can this class of misfits kill a tentacled monster, capable of reaching Mach 20 speed, who may be the best teacher any of them have ever had?",
       "releaseInfo": "2015"
     },
@@ -201,16 +201,6 @@
       "releaseInfo": "2016"
     },
     {
-      "id": "tmdb:42509",
-      "type": "series",
-      "name": "Steins;Gate",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/96R4bV7dB8ramaWceNKsxvJgCUd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/36Ech63X2KU8JUXIBAo167kIC2k.jpg",
-      "description": "A group of friends have customized their microwave so that it can send text messages to the past. As they perform different experiments, an organization named SERN who has been doing their own research on time travel tracks them down and now the characters have to find a way to avoid being captured by them.",
-      "releaseInfo": "2011"
-    },
-    {
       "id": "tmdb:73223",
       "type": "series",
       "name": "Black Clover",
@@ -219,6 +209,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
       "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
       "releaseInfo": "2017"
+    },
+    {
+      "id": "tmdb:42509",
+      "type": "series",
+      "name": "Steins;Gate",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/96R4bV7dB8ramaWceNKsxvJgCUd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/36Ech63X2KU8JUXIBAo167kIC2k.jpg",
+      "description": "A group of friends have customized their microwave so that it can send text messages to the past. As they perform different experiments, an organization named SERN who has been doing their own research on time travel tracks them down and now the characters have to find a way to avoid being captured by them.",
+      "releaseInfo": "2011"
     },
     {
       "id": "tmdb:60863",
@@ -406,7 +406,7 @@
       "name": "Neon Genesis Evangelion",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/y2ah9t0navXyIvoHg1uIbIHO3tt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2NNKYsWXoO9w8fMctWX7utqyh95.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/awR8ZpAmieF0Pnc1AXxcCbEUjug.jpg",
       "description": "At the turn of the century, the Angels returned to Earth, seeking to wipe out humanity in an apocalyptic fury. Devastated, mankind's last remnants moved underground to wait for the day when the Angels would come back to finish the job. Fifteen years later, that day has come... but this time, humanity is ready to fight back with terrifying bio-mechanical weapons known as the Evangelions. Watch as Shinji, Rei, Asuka and the rest of the mysterious shadow agency Nerv battle to save earth from total annihilation.",
       "releaseInfo": "1995"
     },
@@ -441,16 +441,6 @@
       "releaseInfo": "2012"
     },
     {
-      "id": "tmdb:30991",
-      "type": "series",
-      "name": "Cowboy Bebop",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xDiXDfZwC6XYC6fxHI1jl3A3Ill.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A4PHx94G7mvM3b8vsDJ5HEaQ6uv.jpg",
-      "description": "In 2071, roughly fifty years after an accident with a hyperspace gateway made the Earth almost uninhabitable, humanity has colonized most of the rocky planets and moons of the Solar System. Amid a rising crime rate, the Inter Solar System Police (ISSP) set up a legalized contract system, in which registered bounty hunters, also referred to as \"Cowboys\", chase criminals and bring them in alive in return for a reward.",
-      "releaseInfo": "1998"
-    },
-    {
       "id": "tmdb:82684",
       "type": "series",
       "name": "That Time I Got Reincarnated as a Slime",
@@ -461,6 +451,26 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tmdb:30991",
+      "type": "series",
+      "name": "Cowboy Bebop",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xDiXDfZwC6XYC6fxHI1jl3A3Ill.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A4PHx94G7mvM3b8vsDJ5HEaQ6uv.jpg",
+      "description": "In 2071, roughly fifty years after an accident with a hyperspace gateway made the Earth almost uninhabitable, humanity has colonized most of the rocky planets and moons of the Solar System. Amid a rising crime rate, the Inter Solar System Police (ISSP) set up a legalized contract system, in which registered bounty hunters, also referred to as \"Cowboys\", chase criminals and bring them in alive in return for a reward.",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "tmdb:94664",
+      "type": "series",
+      "name": "Mushoku Tensei: Jobless Reincarnation",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/lDS7WuWrq6i1XC1AaKlf9qvJBVi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4n254E5RVKprQbJNV86Kr5WuZaI.jpg",
+      "description": "When a 34-year-old underachiever gets run over by a truck, his story doesn't end there. Reincarnated in a new world as an infant, Rudy will seize every opportunity to live the life he's always wanted. Armed with new friends, some freshly acquired magical abilities, and the courage to do the things he's always dreamed of, he's embarking on an epic adventure—with all of his past experience intact!",
+      "releaseInfo": "2021"
+    },
+    {
       "id": "tmdb:61901",
       "type": "series",
       "name": "Death Parade",
@@ -469,16 +479,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/k6GynBEvx2u8v2tUOMh9hHJ4myd.jpg",
       "description": "There is a place after death that’s neither heaven nor hell. A bar that serves you one chance to win. You cannot leave until the game is over, and when it is, your life may be too.",
       "releaseInfo": "2015"
-    },
-    {
-      "id": "tmdb:94664",
-      "type": "series",
-      "name": "Mushoku Tensei: Jobless Reincarnation",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lDS7WuWrq6i1XC1AaKlf9qvJBVi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pfgndj46RLPVJRWkUSCJBgLJ93w.jpg",
-      "description": "When a 34-year-old underachiever gets run over by a truck, his story doesn't end there. Reincarnated in a new world as an infant, Rudy will seize every opportunity to live the life he's always wanted. Armed with new friends, some freshly acquired magical abilities, and the courage to do the things he's always dreamed of, he's embarking on an epic adventure—with all of his past experience intact!",
-      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:83095",
@@ -745,8 +745,8 @@
       "type": "series",
       "name": "Psycho-Pass",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/uWnP6qTcc4imPJ9ZHaXlPQlcYnB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4z8u57awz954GRuK7W86HlhyeeM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zXMYLmqRrKDz28unvu9HRI5uNCM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rtgECwP7CVWh9FNIko4p75Oo28j.jpg",
       "description": "In the near future, it's possible to measure each person's potential for violence. Inspector Akane Tsunemori joins a special unit of the police force that chases down those determined to be prospective criminals.",
       "releaseInfo": "2012"
     },
@@ -771,16 +771,6 @@
       "releaseInfo": "2012"
     },
     {
-      "id": "tmdb:45845",
-      "type": "series",
-      "name": "Fate/Zero",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/chUbHBiMX7buj8TzOEIjHHPCJfF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oLOSjFRONzNmrZWb2U3muznu555.jpg",
-      "description": "The Fourth Holy Grail War has begun, and seven mages must summon heroes from history to battle each other to the death. Only one mage-and-hero pair will remain to claim the Grail and have their wishes granted! Kiritsugu Emiya was once an assassin but now fights in this war to save the world from those who would destroy it with the Grail’s power.",
-      "releaseInfo": "2011"
-    },
-    {
       "id": "tmdb:30981",
       "type": "series",
       "name": "Monster",
@@ -789,6 +779,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/6T19aRp9zLMghZo1dTEwoNyreNZ.jpg",
       "description": "Kenzou Tenma, a Japanese brain surgeon in Germany, finds his life in utter turmoil after getting involved with a psychopath that was once a former patient.",
       "releaseInfo": "2004"
+    },
+    {
+      "id": "tmdb:45845",
+      "type": "series",
+      "name": "Fate/Zero",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/chUbHBiMX7buj8TzOEIjHHPCJfF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oLOSjFRONzNmrZWb2U3muznu555.jpg",
+      "description": "The Fourth Holy Grail War has begun, and seven mages must summon heroes from history to battle each other to the death. Only one mage-and-hero pair will remain to claim the Grail and have their wishes granted! Kiritsugu Emiya was once an assassin but now fights in this war to save the world from those who would destroy it with the Grail’s power.",
+      "releaseInfo": "2011"
     },
     {
       "id": "tmdb:220542",
@@ -861,14 +861,14 @@
       "releaseInfo": "2015"
     },
     {
-      "id": "tmdb:69291",
+      "id": "tmdb:39218",
       "type": "series",
-      "name": "Miss Kobayashi's Dragon Maid",
+      "name": "Puella Magi Madoka Magica",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/aDJC9SBNqUFoGQ6uuxs0EfBsqct.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vc3GVrH46tZPUk7RxRpQO6wH3ny.jpg",
-      "description": "Kobayashi lives alone in an apartment, until one day, Tohru appeared and they ended up living together. Tohru looks down on humans as inferior and foolish, but having been saved by Kobayashi-san, she does everything she can to repay the debt and help her with various things, although not everything goes according to plan. A mythical everyday life comedy about a hard working office lady living with a dragon girl.",
-      "releaseInfo": "2017"
+      "poster": "https://image.tmdb.org/t/p/w500/9Leopb4OB9j9FkP5JNHRZZlPPdg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uyGH4YtKi7iSyAxKWLFdQWc7oXT.jpg",
+      "description": "She has a loving family and best friends, laughs and cries from time to time... Madoka Kaname, an eighth grader of Mitakihara middle school, is one of those who lives such a life. One day, she had a very magical encounter. She doesn't know if it happened by chance or by fate yet. This is a fateful encounter that can change her destiny. This is a beginning of the new story of the magical witch girls.",
+      "releaseInfo": "2011"
     },
     {
       "id": "tmdb:78457",
@@ -881,14 +881,14 @@
       "releaseInfo": "2018"
     },
     {
-      "id": "tmdb:39218",
+      "id": "tmdb:69291",
       "type": "series",
-      "name": "Puella Magi Madoka Magica",
+      "name": "Miss Kobayashi's Dragon Maid",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/9Leopb4OB9j9FkP5JNHRZZlPPdg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uyGH4YtKi7iSyAxKWLFdQWc7oXT.jpg",
-      "description": "She has a loving family and best friends, laughs and cries from time to time... Madoka Kaname, an eighth grader of Mitakihara middle school, is one of those who lives such a life. One day, she had a very magical encounter. She doesn't know if it happened by chance or by fate yet. This is a fateful encounter that can change her destiny. This is a beginning of the new story of the magical witch girls.",
-      "releaseInfo": "2011"
+      "poster": "https://image.tmdb.org/t/p/w500/aDJC9SBNqUFoGQ6uuxs0EfBsqct.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vc3GVrH46tZPUk7RxRpQO6wH3ny.jpg",
+      "description": "Kobayashi lives alone in an apartment, until one day, Tohru appeared and they ended up living together. Tohru looks down on humans as inferior and foolish, but having been saved by Kobayashi-san, she does everything she can to repay the debt and help her with various things, although not everything goes according to plan. A mythical everyday life comedy about a hard working office lady living with a dragon girl.",
+      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:84669",
@@ -1061,16 +1061,6 @@
       "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:45783",
-      "type": "series",
-      "name": "Kuroko's Basketball",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/qi8dlAgQEeahpEn1AOb5BJEOcVB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg",
-      "description": "In the story, Kagami Taiga has just enrolled into Seirin High School when he meets Kuroko Tetsuya of the school's basketball team. Kuroko happens to be the shadowy sixth member of the legendary Generation of Miracles basketball team. Together, Kagami and Kuroko aim to take their team to the inter-high school championship - against Kuroko's former teammates.",
-      "releaseInfo": "2012"
-    },
-    {
       "id": "tmdb:138357",
       "type": "series",
       "name": "Call of the Night",
@@ -1079,6 +1069,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/ohgC4YPhYO4mjTW64JRK0abx6lQ.jpg",
       "description": "Ko's new companion, Nazuna, could offer him dark gifts and a vampire's immortality. But there are conditions that Ko must meet before he can sink his teeth into vampirism, and he'll discover just how far he's willing to go to satisfy his desires.",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:45783",
+      "type": "series",
+      "name": "Kuroko's Basketball",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/qi8dlAgQEeahpEn1AOb5BJEOcVB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg",
+      "description": "In the story, Kagami Taiga has just enrolled into Seirin High School when he meets Kuroko Tetsuya of the school's basketball team. Kuroko happens to be the shadowy sixth member of the legendary Generation of Miracles basketball team. Together, Kagami and Kuroko aim to take their team to the inter-high school championship - against Kuroko's former teammates.",
+      "releaseInfo": "2012"
     },
     {
       "id": "tmdb:56998",
@@ -1181,6 +1181,16 @@
       "releaseInfo": "2020"
     },
     {
+      "id": "tmdb:256721",
+      "type": "series",
+      "name": "Gachiakuta",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jH78nLFrTU6aP7hY7KO6DZHFLoX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vlFoUig0nHKH0cH0OY1tk2uxGRL.jpg",
+      "description": "Accused of murder and thrown into the Pit, a young orphan joins a group of monster fighters with special powers to uncover the truth and seek vengeance.",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:105556",
       "type": "series",
       "name": "DON'T TOY WITH ME, MISS NAGATORO",
@@ -1199,16 +1209,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/cY7FuCOp9RdbOrZ6rmTvnOpknSJ.jpg",
       "description": "Raku Ichijo is an average high school student. He also happens to be the sole heir to the head of a Yakuza Family called the Shuei-gumi. 10 years ago, Raku made a promise… a secret promise with a girl he met. They promised one another that they will “get married when they reunite.” Since then, Raku never let go of the pendant the girl gave him.",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:256721",
-      "type": "series",
-      "name": "Gachiakuta",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jH78nLFrTU6aP7hY7KO6DZHFLoX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vlFoUig0nHKH0cH0OY1tk2uxGRL.jpg",
-      "description": "Accused of murder and thrown into the Pit, a young orphan joins a group of monster fighters with special powers to uncover the truth and seek vengeance.",
-      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:67389",
@@ -1321,16 +1321,6 @@
       "releaseInfo": "1998"
     },
     {
-      "id": "tmdb:12598",
-      "type": "series",
-      "name": "Black Lagoon",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oZvUMGTASnjdl9Dfq8OOl85qCML.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9Sz85jzgFAt2NUWV6e9AfJUSRkM.jpg",
-      "description": "The story follows a team of pirate mercenaries known as the Lagoon Company, that smuggles goods in and around the seas of Southeast Asia in the early to mid 1990s. Their base of operations is located in the fictional harbor city of Roanapur in southeast Thailand near the border of Cambodia.",
-      "releaseInfo": "2006"
-    },
-    {
       "id": "tmdb:68854",
       "type": "series",
       "name": "From Me to You: Kimi ni Todoke",
@@ -1339,6 +1329,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/nh0BS0sLXozmkTpOe1Ve33MyxlK.jpg",
       "description": "Nicknamed \"Sadako\" for her spooky appearance, high schooler Sawako begins to break out of her shell when she befriends popular boy Kazehaya.",
       "releaseInfo": "2009"
+    },
+    {
+      "id": "tmdb:12598",
+      "type": "series",
+      "name": "Black Lagoon",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oZvUMGTASnjdl9Dfq8OOl85qCML.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9Sz85jzgFAt2NUWV6e9AfJUSRkM.jpg",
+      "description": "The story follows a team of pirate mercenaries known as the Lagoon Company, that smuggles goods in and around the seas of Southeast Asia in the early to mid 1990s. Their base of operations is located in the fictional harbor city of Roanapur in southeast Thailand near the border of Cambodia.",
+      "releaseInfo": "2006"
     },
     {
       "id": "tmdb:64706",
@@ -1511,16 +1511,6 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:49471",
-      "type": "series",
-      "name": "Danganronpa: The Animation",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2XKziwAUwPiOonJfSJxnEzFPNSU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eAj5C3Sb4LCQReg3LMCnJ2wh45T.jpg",
-      "description": "Being just a normal student without a special talent, Makoto Naegi wins a lottery to attend the prestigious Hope's Peak Academy where only the top prodigies attend. However, instead of this being the beginning of a wonderful high school life, it's a ticket to despair, because the only way to graduate from Hope's Peak Academy is to kill one of your fellow students or be one of their victims.",
-      "releaseInfo": "2013"
-    },
-    {
       "id": "tmdb:86034",
       "type": "series",
       "name": "Arifureta: From Commonplace to World's Strongest",
@@ -1529,6 +1519,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/fWzHIkoTCnt4oBwHK1g5ljekit0.jpg",
       "description": "Hajime Nagumo and his high school class are suddenly summoned to a fantastical land as heroes. But while most of his classmates have powerful stats and abilities, Hajime does not. Underappreciated and unprepared, he tumbles into the depths of a monster-infested dungeon where voracity and sacrifice are his only options. To thrive in this savage world, he’ll have no choice but to welcome the abyss.",
       "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:49471",
+      "type": "series",
+      "name": "Danganronpa: The Animation",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/2XKziwAUwPiOonJfSJxnEzFPNSU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eAj5C3Sb4LCQReg3LMCnJ2wh45T.jpg",
+      "description": "Being just a normal student without a special talent, Makoto Naegi wins a lottery to attend the prestigious Hope's Peak Academy where only the top prodigies attend. However, instead of this being the beginning of a wonderful high school life, it's a ticket to despair, because the only way to graduate from Hope's Peak Academy is to kill one of your fellow students or be one of their victims.",
+      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:60654",
@@ -1901,16 +1901,6 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:60834",
-      "type": "series",
-      "name": "Black Bullet",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aVyL6XmD7wQMfTm6QIcpVsLRkfy.jpg",
-      "description": "A near future, where humans have been defeated by the viral parasites named Gastrea. They have been exiled into a small territory and live in despair, side-by-side in terror.\n\nIn this world trapped in darkness—\n\nRentaro, a boy living near Tokyo and member of the \"Civil Security\"—an organization specializing in fighting against the Gastrea—is used to accomplishing dangerous tasks. His partner is Enju, a precocious young girl. They fight thanks to their peculiar powers until one day, when they receive a special assignment from the government. This top secret mission is to prevent the destruction of Tokyo...\n\nSet in a near future, this thrilling heroic-action story... starts now!",
-      "releaseInfo": "2014"
-    },
-    {
       "id": "tmdb:223500",
       "type": "series",
       "name": "WIND BREAKER",
@@ -1919,6 +1909,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/czrAvoN103RYYX8lhkZPs2zgnkl.jpg",
       "description": "Furin High School's delinquents get bad grades, but they excel at protecting their town. Then a victory-obsessed newcomer threatens the balance of power.",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:60834",
+      "type": "series",
+      "name": "Black Bullet",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aVyL6XmD7wQMfTm6QIcpVsLRkfy.jpg",
+      "description": "A near future, where humans have been defeated by the viral parasites named Gastrea. They have been exiled into a small territory and live in despair, side-by-side in terror.\n\nIn this world trapped in darkness—\n\nRentaro, a boy living near Tokyo and member of the \"Civil Security\"—an organization specializing in fighting against the Gastrea—is used to accomplishing dangerous tasks. His partner is Enju, a precocious young girl. They fight thanks to their peculiar powers until one day, when they receive a special assignment from the government. This top secret mission is to prevent the destruction of Tokyo...\n\nSet in a near future, this thrilling heroic-action story... starts now!",
+      "releaseInfo": "2014"
     },
     {
       "id": "tmdb:26867",
@@ -1971,16 +1971,6 @@
       "releaseInfo": "2016"
     },
     {
-      "id": "tmdb:45807",
-      "type": "series",
-      "name": "Kokoro Connect",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xcIUwuVA0mHy3HHuEvUZyTz9lyh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dKy393eW24snVf02CU3FBpu8oQz.jpg",
-      "description": "Five members of the school culture club—Taichi Yaegashi, Iori Nagase, Himeko Inaba, Yui Kiriyama, and Yoshifumi Aoki—encounter a bizarre phenomenon one day when Aoki and Yui switch personalities without warning. The same begins to happen to the other club members, throwing their daily lives into chaos. At first the five students find some amusement among the confusion, but this connection also exposes the painful scars hidden within their hearts... When their calm lives are shattered, the relationships between the five students also begin to change!",
-      "releaseInfo": "2012"
-    },
-    {
       "id": "tmdb:62568",
       "type": "series",
       "name": "Yamada-kun and the Seven Witches",
@@ -1989,6 +1979,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/udCwCPDlWTfKDxXIqMNqxXcibfu.jpg",
       "description": "One day, high-school boy Yamada bumps into the beautiful girl Shiraishi on the stairs (literally), and their lips touch as they fall. When they regain their wits, they realize that they have swapped bodies. As time progresses, the two realize that this is not the only mysterious happening in the school.",
       "releaseInfo": "2015"
+    },
+    {
+      "id": "tmdb:45807",
+      "type": "series",
+      "name": "Kokoro Connect",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xcIUwuVA0mHy3HHuEvUZyTz9lyh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dKy393eW24snVf02CU3FBpu8oQz.jpg",
+      "description": "Five members of the school culture club—Taichi Yaegashi, Iori Nagase, Himeko Inaba, Yui Kiriyama, and Yoshifumi Aoki—encounter a bizarre phenomenon one day when Aoki and Yui switch personalities without warning. The same begins to happen to the other club members, throwing their daily lives into chaos. At first the five students find some amusement among the confusion, but this connection also exposes the painful scars hidden within their hearts... When their calm lives are shattered, the relationships between the five students also begin to change!",
+      "releaseInfo": "2012"
     },
     {
       "id": "tmdb:67676",
