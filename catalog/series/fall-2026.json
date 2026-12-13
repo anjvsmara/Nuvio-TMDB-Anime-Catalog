@@ -41,16 +41,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:230050",
-      "type": "series",
-      "name": "A Returner's Magic Should Be Special",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/svwCvfLCUqc5tn85lijkKqTXQLF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
-      "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:313068",
       "type": "series",
       "name": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
@@ -61,11 +51,21 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:230050",
+      "type": "series",
+      "name": "A Returner's Magic Should Be Special",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/svwCvfLCUqc5tn85lijkKqTXQLF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
+      "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tmdb:312850",
       "type": "series",
       "name": "Nia Liston: The Merciless Maiden",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/vsEJaex0keh3dmBC9sVymiKfSwA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2xZIY3rxJJzoNLvBvOsAQgMkCBT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
       "description": "A dying girl is saved when a fallen warrior’s soul is placed in her body, giving her new life, healing powers, and an unstoppable thirst for battle that brings chaos in its wake.",
       "releaseInfo": "2026"
@@ -105,20 +105,10 @@
       "type": "series",
       "name": "Aoashi",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/uvWHFUtgD0V8Xy5lolwijRAN82O.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
       "description": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:117061",
-      "type": "series",
-      "name": "The Detective Is Already Dead",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
-      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
-      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:288588",
@@ -129,6 +119,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/4hKtdyTXt4O2hy4zqadlENY1qpM.jpg",
       "description": "An isekai fantasy where an ordinary gamer reincarnates without special powers, teams up with a minor goddess, and rises from the weakest to the strongest in a new world.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:117061",
+      "type": "series",
+      "name": "The Detective Is Already Dead",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
+      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!",
+      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:316891",
@@ -231,16 +231,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:303272",
-      "type": "series",
-      "name": "Magic Knight Rayearth",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ypWyKHE9Db1y81lMvyRTjDJMAO0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
-      "description": "A school trip to Tokyo Tower turns into a battle for another world when Hikaru, Umi, and Fuu are summoned to Cefiro! With Princess Emeraude captured, the magical world teeters on the brink of collapse. To save her, the three girls must awaken their powers, become the Legendary Magic Knights, and face deadly enemies before Cefiro is lost forever!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:301139",
       "type": "series",
       "name": "#I'm Looking for a Zombie",
@@ -248,6 +238,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/c26lzZbNEJTX5zxhlLSYEZerS3V.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yeRnq9N1HkZHXRxeyUec5lTLpfp.jpg",
       "description": "It may be a ruined city ravaged by zombies, but to Aki and her friends, it's amazing! Having grown up only hearing stories of the old world and the mysterious outbreak that wiped out humanity, she sets off with her childhood friends in search of her missing father. Things quickly become a fight for survival outside the safety of their small village, yet they've never felt more alive.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:303272",
+      "type": "series",
+      "name": "Magic Knight Rayearth",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ypWyKHE9Db1y81lMvyRTjDJMAO0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
+      "description": "A school trip to Tokyo Tower turns into a battle for another world when Hikaru, Umi, and Fuu are summoned to Cefiro! With Princess Emeraude captured, the magical world teeters on the brink of collapse. To save her, the three girls must awaken their powers, become the Legendary Magic Knights, and face deadly enemies before Cefiro is lost forever!",
       "releaseInfo": "2026"
     },
     {
@@ -261,16 +261,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:285710",
-      "type": "series",
-      "name": "Suikoden: The Anime",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/wxBOOumDhgoW3d2t0DuFg2cLhFy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sqfxKwR0mYva1LJlkMqIMNb2W36.jpg",
-      "description": "Two young boys… the hero, Riliu, and his best friend Jowy, were members of a youth brigade of their home nation, the Highland Kingdom – a powerful military nation located in the north-east of the Dunan region. The two of them looked up at the same starry skies, slept in the same tent, and believed in the same future. Once the fighting was over, and the night ended, their daily lives were sure to return. Contrary to their hopes, the two boys become swept up in the whirlpool of fate, guided by the flames of war. The powerless boys reached for, and grasped immense power. As the 108 stars shine brightly in the murky horizon, the boys step forward, each with their own beliefs for an answer-less question.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:324326",
       "type": "series",
       "name": "The Seven Knights of the Marronnier Kingdom",
@@ -278,6 +268,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/rYB2YdEaZKL08Bi91uZfZnCq8vv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/59oBbiLeG3jeDOUmx6zF6Qfmea3.jpg",
       "description": "At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:285710",
+      "type": "series",
+      "name": "Suikoden: The Anime",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wxBOOumDhgoW3d2t0DuFg2cLhFy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sqfxKwR0mYva1LJlkMqIMNb2W36.jpg",
+      "description": "Two young boys… the hero, Riliu, and his best friend Jowy, were members of a youth brigade of their home nation, the Highland Kingdom – a powerful military nation located in the north-east of the Dunan region. The two of them looked up at the same starry skies, slept in the same tent, and believed in the same future. Once the fighting was over, and the night ended, their daily lives were sure to return. Contrary to their hopes, the two boys become swept up in the whirlpool of fate, guided by the flames of war. The powerless boys reached for, and grasped immense power. As the 108 stars shine brightly in the murky horizon, the boys step forward, each with their own beliefs for an answer-less question.",
       "releaseInfo": "2026"
     },
     {
@@ -421,16 +421,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:334504",
-      "type": "series",
-      "name": "The Lonely Snow Widow and the Cursed Ring",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dYJOSnFf9O9hDcTbSyZPQb5Xnb8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fo8rXXfSluWR6vHTslFiT10uSp3.jpg",
-      "description": "Satoru Takahashi, a young man who inherits his late father's apartment complex in a modern world where humans and yokai (supernatural creatures) coexist.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:326247",
       "type": "series",
       "name": "Fool Night",
@@ -438,6 +428,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
       "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:334504",
+      "type": "series",
+      "name": "The Lonely Snow Widow and the Cursed Ring",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dYJOSnFf9O9hDcTbSyZPQb5Xnb8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fo8rXXfSluWR6vHTslFiT10uSp3.jpg",
+      "description": "Satoru Takahashi, a young man who inherits his late father's apartment complex in a modern world where humans and yokai (supernatural creatures) coexist.",
       "releaseInfo": "2026"
     },
     {
@@ -481,16 +481,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:328010",
-      "type": "series",
-      "name": "Devils' Crest",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
-      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:335194",
       "type": "series",
       "name": "Magical Explorer",
@@ -521,13 +511,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:336654",
+      "id": "tmdb:328010",
       "type": "series",
-      "name": "My Girlfriend's Friend",
+      "name": "Devils' Crest",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-      "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
+      "poster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
+      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go.",
       "releaseInfo": "2026"
     },
     {
@@ -538,6 +528,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
       "description": "When office worker Akira Yagami gives his life saving a child, he awakens in another world as a weak goblin. But luckily, he’s granted a unique skill that extends his lifespan decades beyond their species limit and allows him to inherit the abilities of fallen goblins. In a realm of powerful races like demons and elves, Akira’s rise to becoming the strongest goblin begins.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:336654",
+      "type": "series",
+      "name": "My Girlfriend's Friend",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
+      "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
       "releaseInfo": "2026"
     },
     {
@@ -561,33 +561,23 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:342075",
+      "id": "tmdb:338314",
       "type": "series",
-      "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "name": "デジモン30th 僕らが選んだベストアドベンチャー",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
-      "description": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.",
+      "poster": "https://image.tmdb.org/t/p/w500/u4syKEDb6Mse8rsRoNYGHFDsN4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e5SXx37xMXZMUrUaEVfB20s1Sr3.jpg",
+      "description": "",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:330431",
+      "id": "tmdb:341099",
       "type": "series",
-      "name": "Re:ゼロから始める異世界生活 新編集版",
+      "name": "Spirit Circle",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/tnd9LTNjE9898grwQBxbtxGQsDz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hJwgKSIb5qNWbb98loQyjJFhwPC.jpg",
-      "description": "",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:337290",
-      "type": "series",
-      "name": "Tanuki and Kitsune",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/a2oeAbJ1njIbh2YBTpnjQFP35wG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2SRjaHJd4eW6aJ1rwUgGuXytps2.jpg",
-      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/4xzrAtYo1RJtQFum3j8fnbfeHtX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2DPQXuEklSTgp2KGWtjjYMAX3Lp.jpg",
+      "description": "Confronted with a grave sin committed by his own soul... Fuuta Okeya is a middle school student who can see spirits. His life is turned upside down when he meets Kouko Ishigami, a mysterious transfer student. Kouko reveals that the two share a fateful connection stretching back to their previous lives. Why is Kouko after his life? And why must he fight her? Determined to uncover the truth, Fuuta embarks on an extraordinary journey through his past lives, traveling across time and space—from the distant ancient past to the far future. When all the secrets are finally revealed, will their intertwined destinies lead to destruction... or salvation?",
       "releaseInfo": "2026"
     },
     {
@@ -601,6 +591,36 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:342075",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
+      "description": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:337290",
+      "type": "series",
+      "name": "Tanuki and Kitsune",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/a2oeAbJ1njIbh2YBTpnjQFP35wG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2SRjaHJd4eW6aJ1rwUgGuXytps2.jpg",
+      "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:344876",
+      "type": "series",
+      "name": "総集編 薬屋のひとりごと",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xbKX08dDouIvNLzJbUzM2FTnhsc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3qZ0sAeNbCmRc7mIqzUUQKnbupu.jpg",
+      "description": "",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:337069",
       "type": "series",
       "name": "Chocotto Yabacity",
@@ -608,16 +628,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/21B8lbtKam0H1qFLWQT5OaraVDn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qGOVjsR3AtPYU3AJO6TAeimI3u.jpg",
       "description": "Anime based on the mascot characters of the Mazimeni Yabacity YouTube commentary group.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337456",
-      "type": "series",
-      "name": "YU-SANCHi! from YU-HACHi",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hrtFhQtCZiwmFhpN6pze0B5vqwW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/48UTYa2IarFeN3u16XpLtSBiQSw.jpg",
-      "description": "From \"Big Bee\", a short, stocky, and mysterious creature, to \"Pisu-chan\", a silent fish hanging inside a convenience store, and an unreliable, clumsy raccoon dog - what kind of zany daily life will these quirky, endearing oddballs weave alongside humans? Step into a strangely addictive world with this new slice-of-life comedy short anime, guaranteed to make you chuckle and help you unwind.",
       "releaseInfo": "2026"
     },
     {
@@ -631,6 +641,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:337456",
+      "type": "series",
+      "name": "YU-SANCHi! from YU-HACHi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hrtFhQtCZiwmFhpN6pze0B5vqwW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/48UTYa2IarFeN3u16XpLtSBiQSw.jpg",
+      "description": "From \"Big Bee\", a short, stocky, and mysterious creature, to \"Pisu-chan\", a silent fish hanging inside a convenience store, and an unreliable, clumsy raccoon dog - what kind of zany daily life will these quirky, endearing oddballs weave alongside humans? Step into a strangely addictive world with this new slice-of-life comedy short anime, guaranteed to make you chuckle and help you unwind.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:339014",
       "type": "series",
       "name": "Girls und Panzer - Operation: More Love Love!",
@@ -638,6 +658,24 @@
       "poster": "https://image.tmdb.org/t/p/w500/8OqPFD6zktmAqagok3BuCHNojv6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xDS1bQ1JJKTcbYgVeFNYutgWaSw.jpg",
       "description": "Girls und Panzer - Operation: More Love Love!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:337195",
+      "type": "series",
+      "name": "Sirotan",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dlYiEcuj9YSJQ1JKQfFaedVxFtV.jpg",
+      "description": "Today as well, Shirotan is feeling positive! Whether it's a day when you find yourself overthinking or trying a little too hard, Shirotan's soft and gentle words are here to encourage everyone. With friends like Rakkoinu, Shell, and Ramune gathering together, it's the start of a fun adventure that gently unwinds everyone's hearts.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:337299",
+      "type": "series",
+      "name": "Yuruyuru Zukan",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/46yezKNjJ1WPKhImfCqkyS2qTS2.jpg",
+      "description": "Gakken's hugely popular illustrated encyclopedia series, which everyone can enjoy with its laid-back four-panel comics, is finally being adapted into a TV anime!\n\nDiscover surprising aspects and fun facts about living creatures—full of secrets that will make you say, \"Wow!\"\n\nEnjoy this new kind of anime that makes even scary things fun and easy to watch, with its cute art style.",
       "releaseInfo": "2026"
     },
     {
@@ -660,21 +698,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:337195",
+      "id": "tmdb:345576",
       "type": "series",
-      "name": "Sirotan",
+      "name": "DemVAMPS",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dlYiEcuj9YSJQ1JKQfFaedVxFtV.jpg",
-      "description": "Today as well, Shirotan is feeling positive! Whether it's a day when you find yourself overthinking or trying a little too hard, Shirotan's soft and gentle words are here to encourage everyone. With friends like Rakkoinu, Shell, and Ramune gathering together, it's the start of a fun adventure that gently unwinds everyone's hearts.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337299",
-      "type": "series",
-      "name": "Yuruyuru Zukan",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/46yezKNjJ1WPKhImfCqkyS2qTS2.jpg",
-      "description": "Gakken's hugely popular illustrated encyclopedia series, which everyone can enjoy with its laid-back four-panel comics, is finally being adapted into a TV anime!\n\nDiscover surprising aspects and fun facts about living creatures—full of secrets that will make you say, \"Wow!\"\n\nEnjoy this new kind of anime that makes even scary things fun and easy to watch, with its cute art style.",
+      "background": "https://image.tmdb.org/t/p/w1280/gsRspmbQQndWEKQqEABWGuIfCkF.jpg",
+      "description": "Lavinia, a mysterious vampire girl, and Yoh, the boy destined to serve her…  Lavinia has lived in seclusion, hidden from the human world, upon a throne left behind by her former master.  Now, vampires are gathering in Tokyo.  Can Lavinia survive in this world? Or...",
       "releaseInfo": "2026"
     }
   ]

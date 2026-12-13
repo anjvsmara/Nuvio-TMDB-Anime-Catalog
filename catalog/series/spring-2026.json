@@ -65,7 +65,7 @@
       "type": "series",
       "name": "The Ramparts of Ice",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/x7o4iZDnwCZphxkWzFyW3RujLMO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7Vj92GlRvdZtzeRzJDHfr0JiP8Z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
       "releaseInfo": "2026"
@@ -193,7 +193,7 @@
     {
       "id": "tmdb:297438",
       "type": "series",
-      "name": "Akane-banashi",
+      "name": "Akane-Banashi",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/wqpVouqT0vX8CQ0hO3DUdDQbZcP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tD1pMgt3DNGoJn2M0QaDyaN3FfJ.jpg",
@@ -391,16 +391,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:305567",
-      "type": "series",
-      "name": "Eren the Southpaw",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/AkhxnKGDcNKikr1xDP4mi1wpfEr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lfbfiNYyiM27U6BwT94taynXXH.jpg",
-      "description": "As high school reaches its midpoint, Koichi Asakura—who dreams of studying design at art school—has his plans shaken by explosive graffiti on a museum wall. The artist is Eren Yamagishi, a left-handed girl who buried her talent after a past incident. Drawn together by art, Koichi pursues design as Eren returns to painting, but fear, ambition, and old scars threaten their paths.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:60761",
       "type": "series",
       "name": "Ace of the Diamond",
@@ -409,6 +399,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
       "description": "Scouted for his potential, brash left-handed pitcher Eijun Sawamura joins baseball powerhouse Seido High to become the undisputed ace of the team.",
       "releaseInfo": "2013"
+    },
+    {
+      "id": "tmdb:305567",
+      "type": "series",
+      "name": "Eren the Southpaw",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/AkhxnKGDcNKikr1xDP4mi1wpfEr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lfbfiNYyiM27U6BwT94taynXXH.jpg",
+      "description": "As high school reaches its midpoint, Koichi Asakura—who dreams of studying design at art school—has his plans shaken by explosive graffiti on a museum wall. The artist is Eren Yamagishi, a left-handed girl who buried her talent after a past incident. Drawn together by art, Koichi pursues design as Eren returns to painting, but fear, ambition, and old scars threaten their paths.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:306121",
@@ -480,6 +480,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:315816",
+      "type": "series",
+      "name": "Marika's Love Meter Malfunction",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/goTRtjrMg5vpSmJXioMbis9RFG1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fxkcclraLCONUZEJLylKACAgRdt.jpg",
+      "description": "Now I can see how much my crush likes me. I lack the courage to confess to my childhood friend, Marika. One day, I make a strong wish upon a shooting star: To read someone's feelings like in a dating sim. The very next day, much to my surprise, that wish came true…?! Lovemeters now appear over the girls in my class. Confused by this surreal sight, I check Marika's, only to find her meter's plummeted to the rotten depths of hell...?! Marika, if you hate me, then why were you always so kind...? What are Marika's hidden true feelings? Does she really hate me, or...?!",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:94404",
       "type": "series",
       "name": "Dorohedoro",
@@ -488,6 +498,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/sASxGVO6wioRG6jNM2LHOjBAgWu.jpg",
       "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat.",
       "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:196950",
+      "type": "series",
+      "name": "Witch Hat Atelier",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/78m1Tv3suHmUryTI9VNPwKLKjHZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y3dVSmz75MI4yX7Fyib8GY8aswB.jpg",
+      "description": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:80867",
@@ -500,13 +520,13 @@
       "releaseInfo": "2018"
     },
     {
-      "id": "tmdb:196950",
+      "id": "tmdb:303460",
       "type": "series",
-      "name": "Witch Hat Atelier",
+      "name": "The Strongest Job Is Apparently Not a Hero or a Sage, But an Appraiser (Provisional)!",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/78m1Tv3suHmUryTI9VNPwKLKjHZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5NmmaK9dt38UXOwzPC2t9yR3HTv.jpg",
-      "description": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope.",
+      "poster": "https://image.tmdb.org/t/p/w500/87ZIlbgDSVMCN9ThYHjxJIhAyg9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8nKINQCBmp3uvA393G8VIc6wOub.jpg",
+      "description": "High schooler Hibiki is transported to a monster-filled fantasy world, where he possesses only non-combat skills. However, through key encounters, he discovers hidden powers and embarks on an epic adventure.",
       "releaseInfo": "2026"
     },
     {
@@ -530,26 +550,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:296436",
-      "type": "series",
-      "name": "The Oblivious Saint Can't Contain Her Power",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xrgC96oAFYSSjCysOg8oCAVzVSg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5JJNvKX3OEJ29If8RQTTaY45nFp.jpg",
-      "description": "Overshadowed by her saintly sister Flora, plain Carolina seizes a chance to be useful by agreeing to political marriage with a prince rumored to be cruel. But the prince is nothing as expected—he’s a gentleman, and Carolina feels valued for once in her life. As Carolina blossoms, she discovers a sense of self-worth and a mysterious power, while Flora’s perfect life back home starts to crumble.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:303460",
-      "type": "series",
-      "name": "The Strongest Job Is Apparently Not a Hero or a Sage, But an Appraiser (Provisional)!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/87ZIlbgDSVMCN9ThYHjxJIhAyg9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8nKINQCBmp3uvA393G8VIc6wOub.jpg",
-      "description": "High schooler Hibiki is transported to a monster-filled fantasy world, where he possesses only non-combat skills. However, through key encounters, he discovers hidden powers and embarks on an epic adventure.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:299144",
       "type": "series",
       "name": "Rilakkuma",
@@ -570,23 +570,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:315816",
+      "id": "tmdb:296436",
       "type": "series",
-      "name": "Marika's Love Meter Malfunction",
+      "name": "The Oblivious Saint Can't Contain Her Power",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/goTRtjrMg5vpSmJXioMbis9RFG1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fxkcclraLCONUZEJLylKACAgRdt.jpg",
-      "description": "Now I can see how much my crush likes me. I lack the courage to confess to my childhood friend, Marika. One day, I make a strong wish upon a shooting star: To read someone's feelings like in a dating sim. The very next day, much to my surprise, that wish came true…?! Lovemeters now appear over the girls in my class. Confused by this surreal sight, I check Marika's, only to find her meter's plummeted to the rotten depths of hell...?! Marika, if you hate me, then why were you always so kind...? What are Marika's hidden true feelings? Does she really hate me, or...?!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:310921",
-      "type": "series",
-      "name": "Monster Eater",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/x94rK6guvTJ0XhStGho1Bjpis2U.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uKGWyKucpzWHMPSUQXeIf03oxO5.jpg",
-      "description": "Rudd, an E-rank adventurer.His only skill, \"Status Ailment Nullification,\" is a niche ability considered useful only for gathering medicinal herbs in miasma-choked dungeons. With virtually zero combat prowess, his fellow adventurers mock him with the nickname \"Miasma Scavenger.\" In a desperate bid to change his life, Rudd ventures into a new dungeon—only to be betrayed by his party and left for dead. With his supplies gone and his life fading, he makes a forbidden choice: to consume the flesh of a monster. So begins the tale of Rudd’s \"Monster Devouring\" adventure, where he gains new skills by simply consuming his foes!",
+      "poster": "https://image.tmdb.org/t/p/w500/xrgC96oAFYSSjCysOg8oCAVzVSg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5JJNvKX3OEJ29If8RQTTaY45nFp.jpg",
+      "description": "Overshadowed by her saintly sister Flora, plain Carolina seizes a chance to be useful by agreeing to political marriage with a prince rumored to be cruel. But the prince is nothing as expected—he’s a gentleman, and Carolina feels valued for once in her life. As Carolina blossoms, she discovers a sense of self-worth and a mysterious power, while Flora’s perfect life back home starts to crumble.",
       "releaseInfo": "2026"
     },
     {
@@ -610,23 +600,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:312383",
+      "id": "tmdb:310921",
       "type": "series",
-      "name": "Candy Caries",
+      "name": "Monster Eater",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/a7sm6GnT2NfO9l7N4e8JGpYw7eN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7UywPXaiCJ43zysmaq82RKoGIEi.jpg",
-      "description": "Ame is a child who loves sweets. Living inside her mouth is a cavity named Caries! Caries calls Ame \"Mom,\" turns teeth into furniture, and even hijacks her body. Ame is always being pushed around by this free-spirited cavity. \"I'm not your Mom!\" Ame cries. \"Yes you are! You gave me a room and feed me sweets,\" retorts Caries. Enjoy this slapstick comedy about a slightly strange parent-child pair!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:316427",
-      "type": "series",
-      "name": "Ingoku Danchi: Deviant's Apartment Complex",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oEGZCXMAqa4aGZTwmXigdHiihCU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhi4eb4Rx8gwUcTXbFneFyKK7VG.jpg",
-      "description": "Yoshida is a tiny, frail high school graduate who became an unwilling manager of an apartment complex when his father, the former manager, injured himself. Unbeknownst to him, this apartment complex houses quite a few women with very... unusual sexual preferences. This becomes a problem when a mysterious entity begins giving \"Libido Cloth\" to these women—skimpy outfits that give them superpowers and cause them to go on lewd rampages! Will Yoshida be able to stop them?",
+      "poster": "https://image.tmdb.org/t/p/w500/x94rK6guvTJ0XhStGho1Bjpis2U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uKGWyKucpzWHMPSUQXeIf03oxO5.jpg",
+      "description": "Rudd, an E-rank adventurer.His only skill, \"Status Ailment Nullification,\" is a niche ability considered useful only for gathering medicinal herbs in miasma-choked dungeons. With virtually zero combat prowess, his fellow adventurers mock him with the nickname \"Miasma Scavenger.\" In a desperate bid to change his life, Rudd ventures into a new dungeon—only to be betrayed by his party and left for dead. With his supplies gone and his life fading, he makes a forbidden choice: to consume the flesh of a monster. So begins the tale of Rudd’s \"Monster Devouring\" adventure, where he gains new skills by simply consuming his foes!",
       "releaseInfo": "2026"
     },
     {
@@ -640,6 +620,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:312383",
+      "type": "series",
+      "name": "Candy Caries",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/a7sm6GnT2NfO9l7N4e8JGpYw7eN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7UywPXaiCJ43zysmaq82RKoGIEi.jpg",
+      "description": "Ame is a child who loves sweets. Living inside her mouth is a cavity named Caries! Caries calls Ame \"Mom,\" turns teeth into furniture, and even hijacks her body. Ame is always being pushed around by this free-spirited cavity. \"I'm not your Mom!\" Ame cries. \"Yes you are! You gave me a room and feed me sweets,\" retorts Caries. Enjoy this slapstick comedy about a slightly strange parent-child pair!",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:318478",
       "type": "series",
       "name": "Beyond Twilight",
@@ -650,16 +640,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:299962",
-      "type": "series",
-      "name": "Little Mouse's Red Vest",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jci1UzaAZeT38UpakXIGvE9lGlC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d6sITUCgpGm6TOZvqZvldAcBxJd.jpg",
-      "description": "",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:313395",
       "type": "series",
       "name": "The Regression of Great Sage Riddle",
@@ -667,6 +647,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/nI42iJ6GAWN6U4MkJgLq75vGNmx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wwYoyiPWgYiVQU36vHeIqgsiTTG.jpg",
       "description": "Reclaim everything you lost—in your second run through the world. The mysterious group “Box of Malice” has taken everything from the young man Ryddel—his companions, his world, his future. Standing at the edge of despair, he grasps one final idea: What if I could return to the time before everything was destroyed? Having survived a thousand years and transformed into an inhuman being, Ryddel finally succeeds in reversing time. “This time… I will stop it all!” Carrying a millennium of knowledge and experience back into his youthful body, the great sage Ryddel begins his journey of time reversal!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:299962",
+      "type": "series",
+      "name": "Little Mouse's Red Vest",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jci1UzaAZeT38UpakXIGvE9lGlC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d6sITUCgpGm6TOZvqZvldAcBxJd.jpg",
+      "description": "",
       "releaseInfo": "2026"
     },
     {
@@ -690,26 +680,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:321147",
-      "type": "series",
-      "name": "That Nerd is my Brother in Law Animated Version",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oXw4surtRTe3tJwwyODNNsc7oxr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vzkLCsS8aVacR5KRlFK6OQZDFtm.jpg",
-      "description": "A Boys' Love story where a popular student and a gloomy one become stepbrothers after their parents remarry—and their relationship slowly turns into romance.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:318963",
-      "type": "series",
-      "name": "Loveez",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/e0zHS6ge3ZdgNCA09WsxY8ZfsHZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/el6C1BSaWgBtO7rvEAu2p7sKFRK.jpg",
-      "description": "Lonely Sumoppi and tsundere Pyonchi. This short animation, which gently depicts the slightly bittersweet and hilarious, loving daily lives of these two, has become hugely popular, especially on social media!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:323711",
       "type": "series",
       "name": "The Bloody Mary",
@@ -730,14 +700,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:329623",
+      "id": "tmdb:321038",
       "type": "series",
-      "name": "大きい女の子は好きですか？",
+      "name": "名侦探柯南剧场版合集",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ie6qSDIcakMFzsadycoT0jsWlh5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1fRfFIvoWd3IuRLoarfPbsUouem.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ztmR9sUL6k5rPxF3TwI2Qg8k2sB.jpg",
       "description": "",
-      "releaseInfo": "2026"
+      "releaseInfo": "1997"
     },
     {
       "id": "tmdb:319455",
@@ -750,22 +719,33 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:321038",
+      "id": "tmdb:318963",
       "type": "series",
-      "name": "名侦探柯南剧场版合集",
+      "name": "Loveez",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ztmR9sUL6k5rPxF3TwI2Qg8k2sB.jpg",
-      "description": "",
-      "releaseInfo": "1997"
+      "poster": "https://image.tmdb.org/t/p/w500/e0zHS6ge3ZdgNCA09WsxY8ZfsHZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/el6C1BSaWgBtO7rvEAu2p7sKFRK.jpg",
+      "description": "Lonely Sumoppi and tsundere Pyonchi. This short animation, which gently depicts the slightly bittersweet and hilarious, loving daily lives of these two, has become hugely popular, especially on social media!",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:320988",
+      "id": "tmdb:329623",
       "type": "series",
-      "name": "283 Production XXXX Performance XXX= S/N-GUL4R1TY",
+      "name": "大きい女の子は好きですか？",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/6VbAilTVsGwMiXkfveHVHLgsRgi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vpOmPs0ycx4HOcA2z8TNYBj9U9J.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ie6qSDIcakMFzsadycoT0jsWlh5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1fRfFIvoWd3IuRLoarfPbsUouem.jpg",
       "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:321147",
+      "type": "series",
+      "name": "That Nerd is my Brother in Law Animated Version",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oXw4surtRTe3tJwwyODNNsc7oxr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vzkLCsS8aVacR5KRlFK6OQZDFtm.jpg",
+      "description": "A Boys' Love story where a popular student and a gloomy one become stepbrothers after their parents remarry—and their relationship slowly turns into romance.",
       "releaseInfo": "2026"
     },
     {
@@ -775,6 +755,16 @@
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/txvr9AlCRoqEe4P8J70aBvRoX3p.jpg",
       "description": "Commander, there's no need to sortie today.\n\nNo emergency missions. No roaring gunfire.\n\nAt this moment in the Outpost, all that remains are the Nikkes' everyday moments, laughter, and little unexpected happenings.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:320988",
+      "type": "series",
+      "name": "283 Production XXXX Performance XXX= S/N-GUL4R1TY",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/6VbAilTVsGwMiXkfveHVHLgsRgi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vpOmPs0ycx4HOcA2z8TNYBj9U9J.jpg",
+      "description": "",
       "releaseInfo": "2026"
     }
   ]
