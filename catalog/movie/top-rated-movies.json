@@ -36,7 +36,7 @@
       "name": "Gintama the Movie 2026: Yoshiwara in Flames",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/ih3mFlEZzsN9uQT7P4Zvaq4GkSm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8qSFFK9AcMl2Ecp249f5J3Nr8MK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sS8kgDkLWAi0Mx57DauMI5ZIZuu.jpg",
       "description": "Upon meeting a young boy named Seita who makes a living as a pickpocket, Gintoki discovers that he is pickpocketing out of a desire to meet his long-lost mother, Hinowa, Yoshiwara's number one courtesan. Gintoki and his friends venture to Yoshiwara to fulfill Seita's wish, but standing in their way is Housen, the Night King who rules Yoshiwara.",
       "releaseInfo": "2026"
     },
@@ -65,7 +65,7 @@
       "type": "movie",
       "name": "Spirited Away",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
       "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
       "releaseInfo": "2001"
@@ -246,7 +246,7 @@
       "name": "100 METERS",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/kQyS2UrSbkd5AF0seuTSvRqWIdh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3vvRZ4jrASzTObkhfne6Mky8LBP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qtZYZeE9Ijx8bvWSBy5dI9Y3Wkg.jpg",
       "description": "A gifted runner trains a determined but unskilled classmate, unaware he's creating a rival who will challenge him on the track for years to come.",
       "releaseInfo": "2025"
     },
@@ -371,6 +371,16 @@
       "releaseInfo": "2025"
     },
     {
+      "id": "tmdb:822653",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+      "description": "After the events of Rebellion, the world appears to be in balance—but that peace is fragile. As a new threat connected to Walpurgisnacht emerges, Homura Akemi is forced to face the consequences of her choices and question how far she is willing to go to protect Madoka.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:1047041",
       "type": "movie",
       "name": "Detective Conan: Black Iron Submarine",
@@ -389,16 +399,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/zVBaDSCDFCebkjqghnh4B4ZZ4fo.jpg",
       "description": "It’s an alien vs. zombie showdown! Zombie idol group Franchouchou is ready to rock the upcoming Saga Expo—until an alien spaceship appears and rains destruction. As if things couldn’t get any worse, the legendary Tae Yamada regains consciousness and announces her intention to go solo to stop the invasion. With Franchouchou scattered and Earth in peril, can the group reunite in time to save Saga?",
       "releaseInfo": "2025"
-    },
-    {
-      "id": "tmdb:822653",
-      "type": "movie",
-      "name": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
-      "description": "After the events of Rebellion, the world appears to be in balance—but that peace is fragile. As a new threat connected to Walpurgisnacht emerges, Homura Akemi is forced to face the consequences of her choices and question how far she is willing to go to protect Madoka.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:568160",
@@ -686,7 +686,7 @@
       "name": "Stand by Me Doraemon 2",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/vBv8iOFPLnXmtELUjcFc7OKHsR4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fStC0dSCRQslE9NzXa36EyOom81.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5J1h4rafKQynM1sxJNrVPWCJiCe.jpg",
       "description": "Nobita travels to the future to show his beloved grandma his bride, but adult Nobita has fled his own wedding.",
       "releaseInfo": "2020"
     },
@@ -716,7 +716,7 @@
       "name": "Detective Conan: The Bride of Halloween",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/zfsLhI6yAHH9pdhY6EConmUCumX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7DBdVT5KEhjnMLpoejbYylfzd92.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ypxG3qTIUSYKvobIZzvkoWR0aCt.jpg",
       "description": "Shibuya, Tokyo, is bustling with the Halloween season. A wedding is being held at Shibuya Hikarie, where Detective Miwako Sato of the Metropolitan Police Department is dressed in a wedding dress. While Conan and the other invited guests are watching, an assailant suddenly bursts in, and Detective Wataru Takagi, who was trying to protect Sato, is injured. Takagi survived and the situation was settled, but in Sato's eyes, the image of the grim reaper that she had seen when Detective Matsuda, the man she had been in love with, had been killed in a series of bombings three years ago, overlapped with Takagi's.",
       "releaseInfo": "2022"
     },
@@ -1356,7 +1356,7 @@
       "name": "COLORFUL STAGE! The Movie: A Miku Who Can't Sing",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/uiQ6wj8TPYHueuIJRsNlPruzogT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p6zsgnwEymmJO9YQcWOk5RjZjrd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sp5GHxIn1VckVaPIfOSkizTIjP0.jpg",
       "description": "Ichika is a high school musician who can enter a mysterious place called “SEKAI,” where she and her friends express their innermost emotions through music alongside Hatsune Miku. One day after giving a live performance, Ichika meets a new Miku that she has never seen before. No matter how hard this new Miku tries to sing, she struggles connecting with the hearts of her listeners. Miku must rely on the help of others to find a way to sing again.",
       "releaseInfo": "2025"
     },
@@ -1596,7 +1596,7 @@
       "name": "Doraemon: Nobita's Sky Utopia",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/uux6M8z3hxLDkq8LXSzq8528mrq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zaAo7ytwAIaQZxIPBC4kfRSPlM0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6qZd49Sg1os0xuOA9yOugnWkHKF.jpg",
       "description": "Doraemon, Nobita and his friends go to find Utopia, a perfect land in the sky where everyone lives with happiness, using an airship having a time warp function.",
       "releaseInfo": "2023"
     },
@@ -1941,16 +1941,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:1146972",
-      "type": "movie",
-      "name": "Mobile Suit Gundam SEED FREEDOM",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1EBnttleJaKnWWyyEqfiSn76ZjT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fU3oaBud5SZadw6k1ycftYedmXJ.jpg",
-      "description": "In C.E.75, the fighting still continues. There are independence movements, and aggression by Blue Cosmos... In order to calm the situation, a global peace monitoring agency called COMPASS is established, with Lacus as its first president. As members of COMPASS, Kira and his comrades intervene into various regional battles. Then a newly established nation called Foundation proposes a joint operation against a Blue Cosmos stronghold.",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:432057",
       "type": "movie",
       "name": "Magical Girl Lyrical Nanoha: Reflection",
@@ -1999,6 +1989,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/anb6GDkC5dOnBDkGehxZdPdUrfr.jpg",
       "description": "Upon hearing about the story of Treasure Island, Nobita dreams of discovering and exploring his own treasure island, despite the fact all of the Earth has been mapped already.",
       "releaseInfo": "2018"
+    },
+    {
+      "id": "tmdb:431821",
+      "type": "movie",
+      "name": "The Irregular at Magic High School: The Girl Who Summons the Stars",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/iUttStQFPGp8rCXn7JYfC5IIlQF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eEMbx4fMsE4mOnncJW70CumI1TQ.jpg",
+      "description": "In the story, the seasons have changed and it will soon be the second spring. Tatsuya and Miyuki have finished their first year at First Magic High School and are on their spring break. The two go to their villa on the Ogasawara Island archipelago. After only a small moment of peace a lone young woman named Kokoa appears before them. She has abandoned the Naval base and she tells Tatsuya her one wish.",
+      "releaseInfo": "2017"
     }
   ]
 }

@@ -115,8 +115,8 @@
       "type": "series",
       "name": "Tomorrow's Joe",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/b7xpXIT5imM3G92Asshnobt8VNi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tFwx94xIVKI5heRXdcmYLoI0GhU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/r4Md98JillwZrjnuu1ehaZjynv0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l68oaI0Si0N8i0wFUm78tUSWVtq.jpg",
       "description": "A young drifter named Joe Yabuki wanders through the slums of Tokyo, but when the local ruffians try to give him a hard time he teaches them a rough lesson with his fists. The spectacle sparks a gleam in the eye of an old drunk who happens to be watching—Danpei Tange, a failed boxer and former coach who sees something special in the boy. He pleads with Joe to train with him off, but the cocky young fighter brushes him. Later, though, when Joe is arrested and put in a juvenile detention facility, he realizes that he’s going to need to hone his raw fighting skills if he wants to survive. Thus is born a partnership that might just take Joe all the way to the top…",
       "releaseInfo": "1970"
     },
@@ -286,7 +286,7 @@
       "name": "JUJUTSU KAISEN",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qpin8cASXEVtwhzNsprHYFiOAGk.jpg",
       "description": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
       "releaseInfo": "2020"
     },
@@ -326,7 +326,7 @@
       "name": "Mushoku Tensei: Jobless Reincarnation",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/lDS7WuWrq6i1XC1AaKlf9qvJBVi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pfgndj46RLPVJRWkUSCJBgLJ93w.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4n254E5RVKprQbJNV86Kr5WuZaI.jpg",
       "description": "When a 34-year-old underachiever gets run over by a truck, his story doesn't end there. Reincarnated in a new world as an infant, Rudy will seize every opportunity to live the life he's always wanted. Armed with new friends, some freshly acquired magical abilities, and the courage to do the things he's always dreamed of, he's embarking on an epic adventure—with all of his past experience intact!",
       "releaseInfo": "2021"
     },
@@ -701,6 +701,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:283428",
+      "type": "series",
+      "name": "The Ramparts of Ice",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7Vj92GlRvdZtzeRzJDHfr0JiP8Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:83097",
       "type": "series",
       "name": "The Promised Neverland",
@@ -736,7 +746,7 @@
       "name": "Neon Genesis Evangelion",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/y2ah9t0navXyIvoHg1uIbIHO3tt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2NNKYsWXoO9w8fMctWX7utqyh95.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/awR8ZpAmieF0Pnc1AXxcCbEUjug.jpg",
       "description": "At the turn of the century, the Angels returned to Earth, seeking to wipe out humanity in an apocalyptic fury. Devastated, mankind's last remnants moved underground to wait for the day when the Angels would come back to finish the job. Fifteen years later, that day has come... but this time, humanity is ready to fight back with terrifying bio-mechanical weapons known as the Evangelions. Watch as Shinji, Rei, Asuka and the rest of the mysterious shadow agency Nerv battle to save earth from total annihilation.",
       "releaseInfo": "1995"
     },
@@ -746,7 +756,7 @@
       "name": "Assassination Classroom",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dOCpqck500K9JmdEIOye6Ivmoip.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/62pIwEsYX2dtlyMJjDSM6zpDTU2.jpg",
       "description": "The students of Class 3-E have a mission: kill their teacher before graduation. He has already destroyed the moon, and has promised to destroy the Earth if he can not be killed within a year. But how can this class of misfits kill a tentacled monster, capable of reaching Mach 20 speed, who may be the best teacher any of them have ever had?",
       "releaseInfo": "2015"
     },
@@ -881,16 +891,6 @@
       "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:283428",
-      "type": "series",
-      "name": "The Ramparts of Ice",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/x7o4iZDnwCZphxkWzFyW3RujLMO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:85843",
       "type": "series",
       "name": "Kono Oto Tomare!: Sounds of Life",
@@ -991,6 +991,16 @@
       "releaseInfo": "2012"
     },
     {
+      "id": "tmdb:207347",
+      "type": "series",
+      "name": "Blue Box",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
+      "releaseInfo": "2024"
+    },
+    {
       "id": "tmdb:76128",
       "type": "series",
       "name": "IDOLiSH7",
@@ -1041,16 +1051,6 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:42253",
-      "type": "series",
-      "name": "K-ON!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/70hf2538UAf7mzzNgvqTlWq6PDf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pYa81GUfKspR81chpcyVuTDqPCC.jpg",
-      "description": "Yui Hirasawa has no clue which club to join, but she’s determined to do something this year. As luck would have it, she discovers a flyer for the Light Music Club and decides this is the club for her. But there's one problem: She first must learn guitar!",
-      "releaseInfo": "2009"
-    },
-    {
       "id": "tmdb:119495",
       "type": "series",
       "name": "The Eminence in Shadow",
@@ -1059,6 +1059,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/htD5SJpPOvkmAowU80KrWnN59WO.jpg",
       "description": "Shadowbrokers are those who go unnoticed, posing as unremarkable people, when in truth, they control everything from behind the scenes. Sid wants to be someone just like that more than anything, and something as insignificant as boring reality isn’t going to get in his way! He trains in secret every single night, preparing for his eventual rise to power—only to be denied his destiny by a run-of-the-mill (yet deadly) traffic accident. But when he wakes up in a another world and suddenly finds himself at the head of an actual secret organization doing battle with evil in the shadows, he’ll finally get a chance to act out all of his delusional fantasies!",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:42253",
+      "type": "series",
+      "name": "K-ON!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/70hf2538UAf7mzzNgvqTlWq6PDf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pYa81GUfKspR81chpcyVuTDqPCC.jpg",
+      "description": "Yui Hirasawa has no clue which club to join, but she’s determined to do something this year. As luck would have it, she discovers a flyer for the Light Music Club and decides this is the club for her. But there's one problem: She first must learn guitar!",
+      "releaseInfo": "2009"
     },
     {
       "id": "tmdb:256721",
@@ -1311,16 +1321,6 @@
       "releaseInfo": "2014"
     },
     {
-      "id": "tmdb:224207",
-      "type": "series",
-      "name": "BanG Dream! It's MyGO!!!!!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rV5YhLd0J1nf0DYUCTKQegAjYLw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8BSS4y9oGSBoi117PABLdGs1h9U.jpg",
-      "description": "The best way to fit in at a new school? Start a band! Anon has just transferred to Haneoka Girls’ Academy where girl bands are all the rage. But she started school late, so there aren’t many girls left to recruit. Then she meets her first friend and Haneoka’s misfit, Tomori, who’s hesitant to join. Still, Anon is determined to persuade Tomori and experience the true power of friendship and music.",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:283905",
       "type": "series",
       "name": "Botan Kamiina Fully Blossoms When Drunk",
@@ -1331,14 +1331,14 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:274580",
+      "id": "tmdb:224207",
       "type": "series",
-      "name": "Ave Mujica - The Die Is Cast -",
+      "name": "BanG Dream! It's MyGO!!!!!",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/56u6DChw9wA6qbyyFmyhkvFXxit.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A2d4FQhXbwTFwQwNNnIrHfLOLmf.jpg",
-      "description": "After losing everything in a single night, Sakiko Togawa reaches out toward an even deeper abyss, one that will drag everyone around her down as well. Gathering the lives of girls burdened with their own troubles and desires, Sakiko raises the curtain on a perfect masquerade. On a stage where sorrow, death, fear, love—even the solace of forgetting—are stripped away, will their masks be torn off and shatter into oblivion?",
-      "releaseInfo": "2025"
+      "poster": "https://image.tmdb.org/t/p/w500/rV5YhLd0J1nf0DYUCTKQegAjYLw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8BSS4y9oGSBoi117PABLdGs1h9U.jpg",
+      "description": "The best way to fit in at a new school? Start a band! Anon has just transferred to Haneoka Girls’ Academy where girl bands are all the rage. But she started school late, so there aren’t many girls left to recruit. Then she meets her first friend and Haneoka’s misfit, Tomori, who’s hesitant to join. Still, Anon is determined to persuade Tomori and experience the true power of friendship and music.",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:32676",
@@ -1371,21 +1371,11 @@
       "releaseInfo": "2004"
     },
     {
-      "id": "tmdb:207347",
-      "type": "series",
-      "name": "Blue Box",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
-      "description": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:126437",
       "type": "series",
       "name": "Aoashi",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/uvWHFUtgD0V8Xy5lolwijRAN82O.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
       "description": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
       "releaseInfo": "2022"
@@ -1445,8 +1435,8 @@
       "type": "series",
       "name": "Psycho-Pass",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/uWnP6qTcc4imPJ9ZHaXlPQlcYnB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4z8u57awz954GRuK7W86HlhyeeM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zXMYLmqRrKDz28unvu9HRI5uNCM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rtgECwP7CVWh9FNIko4p75Oo28j.jpg",
       "description": "In the near future, it's possible to measure each person's potential for violence. Inspector Akane Tsunemori joins a special unit of the police force that chases down those determined to be prospective criminals.",
       "releaseInfo": "2012"
     },
@@ -1751,6 +1741,16 @@
       "releaseInfo": "2009"
     },
     {
+      "id": "tmdb:274580",
+      "type": "series",
+      "name": "Ave Mujica - The Die Is Cast -",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/56u6DChw9wA6qbyyFmyhkvFXxit.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A2d4FQhXbwTFwQwNNnIrHfLOLmf.jpg",
+      "description": "After losing everything in a single night, Sakiko Togawa reaches out toward an even deeper abyss, one that will drag everyone around her down as well. Gathering the lives of girls burdened with their own troubles and desires, Sakiko raises the curtain on a perfect masquerade. On a stage where sorrow, death, fear, love—even the solace of forgetting—are stripped away, will their masks be torn off and shatter into oblivion?",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tmdb:91801",
       "type": "series",
       "name": "Welcome to Demon School! Iruma-kun",
@@ -1971,6 +1971,16 @@
       "releaseInfo": "2020"
     },
     {
+      "id": "tmdb:12143",
+      "type": "series",
+      "name": "Azumanga Daioh",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rvKqdJUmTjx99sOapCrTjIvwYP2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pJjSRchPAIpk1f9JsVlkLKx1oXj.jpg",
+      "description": "Ten year old child prodigy, Chiyo Mihama, is finding it tough fitting in at high school with the girls five years her elder: Osaka (dimwitted with a weird take on the world), Tomo (a powder keg that goes off at a moment’s notice), Kagura (the competitive athlete of the bunch), Yomi (the hothead), and Sakaki (timid and obsessed with a love of animals that isn’t reciprocated). Together with their teacher, they navigate the rough waters and fun times of high school.",
+      "releaseInfo": "2002"
+    },
+    {
       "id": "tmdb:42557",
       "type": "series",
       "name": "Kids on the Slope",
@@ -1989,16 +1999,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/leJEC6tORpACQXtW4HvSuRJBTsu.jpg",
       "description": "Ganta Nakami is a high school student who suffers from insomnia. He meets Isaki Magari, a girl with the same condition. A relationship forms as they share a secret and catch up on their sleep in their school’s abandoned observatory.",
       "releaseInfo": "2023"
-    },
-    {
-      "id": "tmdb:34164",
-      "type": "series",
-      "name": "Haibane Renmei",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/uSrIXnPIUkapk0JwMldDZTusl5O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sC7DcOOWmQ2WNEVDjLY0t8rEwqS.jpg",
-      "description": "A dream of falling from the sky...and then birth. Rakka is born from a large cocoon into the Old Home, greeted by a group of female beings with small wings on their backs and shining halos above their heads. Soon Rakka’s own wings grow, a halo is placed on her head and she is told that she must work in the nearby town of Grie. She soon realizes that the town and the entire world they live in are confined behind the Wall, a tall, impenetrable wall that none except the mysterious Toga are allowed to exit.",
-      "releaseInfo": "2002"
     }
   ]
 }
