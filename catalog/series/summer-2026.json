@@ -481,16 +481,6 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:219816",
-      "type": "series",
-      "name": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hKlys6GllFBL2Wdo1TKD9P40pfP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n6uozB4OnJ571yjsgPFcDqqF3nL.jpg",
-      "description": "The slapstick comedy manga follows humanity's last Master Ritsuka Fujimaru. Fujimaru played a large part in restoring humanity, but his flaw is said to be his meekness.",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:302519",
       "type": "series",
       "name": "Victoria of Many Faces",
@@ -499,6 +489,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/az2Y3Cfy3JcDUuCicU2u3MnNUo4.jpg",
       "description": "Betrayed by her own organization, Chloe flees her life as a spy and starts over under the new identity of Victoria in the Kingdom of Ashberry. Victoria wants a simple civilian life, but the locals have other plans, becoming enmeshed with an abandoned girl and a knight. As the trio bonds and Victoria’s past catches up to her, the skills she perfected as a spy prove useful in her new life.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:219816",
+      "type": "series",
+      "name": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hKlys6GllFBL2Wdo1TKD9P40pfP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n6uozB4OnJ571yjsgPFcDqqF3nL.jpg",
+      "description": "The slapstick comedy manga follows humanity's last Master Ritsuka Fujimaru. Fujimaru played a large part in restoring humanity, but his flaw is said to be his meekness.",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:302051",
@@ -541,16 +541,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:312020",
-      "type": "series",
-      "name": "The World Is Dancing",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/swh5mYGuqixQYwkrfDXfOcltRcl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yAjGiVs1W5PdkNgJAc7kyVvCTqU.jpg",
-      "description": "In 1374, amid the turmoil of the Northern and Southern Courts' long running conflict, a boy named Oniyasha is born into a family of sarugaku theater performers. He spends his days in a kind of quiet gloom, haunted by a simple but persistent question: Why do people dance? Then, one day, he witnesses a dance that he feels to be “good”—and everything begins to change. This is the story of the beautiful young boy who would one day shape the art of Noh and be remembered as Zeami.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:110837",
       "type": "series",
       "name": "Bungo Stray Dogs Wan!",
@@ -561,14 +551,14 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:109805",
+      "id": "tmdb:312020",
       "type": "series",
-      "name": "Anime AzurLane: Slow Ahead!",
+      "name": "The World Is Dancing",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/gEl21883FjTCndkAIJCOGZuAT7d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kuNbZYiODIgeSwf41ReSWtlcRIz.jpg",
-      "description": "This is a slightly peculiar world where the shipgirls live in. A lively and enjoyable school life for girls from different factions will begin at the naval port of Azur Lane. Living out their lives to the fullest, these girls get into various shenanigans—slowly but surely!",
-      "releaseInfo": "2021"
+      "poster": "https://image.tmdb.org/t/p/w500/swh5mYGuqixQYwkrfDXfOcltRcl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yAjGiVs1W5PdkNgJAc7kyVvCTqU.jpg",
+      "description": "In 1374, amid the turmoil of the Northern and Southern Courts' long running conflict, a boy named Oniyasha is born into a family of sarugaku theater performers. He spends his days in a kind of quiet gloom, haunted by a simple but persistent question: Why do people dance? Then, one day, he witnesses a dance that he feels to be “good”—and everything begins to change. This is the story of the beautiful young boy who would one day shape the art of Noh and be remembered as Zeami.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:284029",
@@ -581,6 +571,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:109805",
+      "type": "series",
+      "name": "Anime AzurLane: Slow Ahead!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gEl21883FjTCndkAIJCOGZuAT7d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kuNbZYiODIgeSwf41ReSWtlcRIz.jpg",
+      "description": "This is a slightly peculiar world where the shipgirls live in. A lively and enjoyable school life for girls from different factions will begin at the naval port of Azur Lane. Living out their lives to the fullest, these girls get into various shenanigans—slowly but surely!",
+      "releaseInfo": "2021"
+    },
+    {
       "id": "tmdb:296437",
       "type": "series",
       "name": "The Frontier Lord Begins with Zero Subjects",
@@ -591,16 +591,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:314554",
-      "type": "series",
-      "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/p4TE3kK2iyuADfDYIRDTxjahdNa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
-      "description": "The great sage Ephtal dies in despair after failing to reach the peak of magic—but 400 years later, he’s reborn with all his memories and power intact! In a world where magic has decayed and ancient spells are treated as miracles, Ephtal storms into a prestigious magic academy to reclaim the true art of sorcery. As his power shakes the world, long-forgotten legends begin to awaken!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:325052",
       "type": "series",
       "name": "KAMUI: He's Behind You",
@@ -608,6 +598,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/eB3kUvHD5WLzkEHJNM32v2O8PCY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xpTBqtyMY6YZuWuvE3yMQ2G68Fq.jpg",
       "description": "Shizuka is a normal high school girl with the ability to see ghosts. Due to her peculiar tendency to attract ghosts, she works as an assistant to Kamui, a famous psychic. Kamui takes pride in his top-notch psychic abilities, but the way he exorcises ghosts is rather unusual!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:314554",
+      "type": "series",
+      "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/p4TE3kK2iyuADfDYIRDTxjahdNa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
+      "description": "The great sage Ephtal dies in despair after failing to reach the peak of magic—but 400 years later, he’s reborn with all his memories and power intact! In a world where magic has decayed and ancient spells are treated as miracles, Ephtal storms into a prestigious magic academy to reclaim the true art of sorcery. As his power shakes the world, long-forgotten legends begin to awaken!",
       "releaseInfo": "2026"
     },
     {
@@ -631,16 +631,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:326697",
-      "type": "series",
-      "name": "Chikyuu Daisuki! Kikkun",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5DeX1qTH98C52Tmlxc0QxFVPwyp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uTKlQPzUP4DK0fFuFJcB2UUkN81.jpg",
-      "description": "The anime centers on Kikkun, an extraterrestrial life form who came from a distant planet to invade Earth. But the invasion team members assigned in Japan finds the country comfortable, and now wants to protect Japan and Earth, forgetting their original motive.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:326191",
       "type": "series",
       "name": "Saved by the Ice Cold Prince's Embrace",
@@ -651,23 +641,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:334103",
+      "id": "tmdb:326697",
       "type": "series",
-      "name": "Ghost Meets Gal!",
+      "name": "Chikyuu Daisuki! Kikkun",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lmckivRH2w5KDzCaX3jc9EWAFPj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tRKExfBgUi4LzZ4z1bZ0W7RRg6w.jpg",
-      "description": "Cardfight!! Vanguard spin-off centered on two girls aiming to become idols.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:314561",
-      "type": "series",
-      "name": "Perfect Addiction",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/yvqBzg1YHek499OQP2k6MWWI23X.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/phmgxm6Zovk2ALOfkegQF13jEcS.jpg",
-      "description": "Akihito, a college student with a penchant for pretty faces and a penchant for womanizing, finds Sae's beautiful face and aloof attitude utterly irritating. At a group date, he discovers that the girl he was targeting was only interested in Sae, pushing his frustration to its peak. Just then, Akihito stumbles upon Sae arguing with a man in a hotel district. Seeing Sae so vulnerable, a stark contrast to his usual self, Akihito is provoked and forcefully pushes him down. However, his unexpected reaction causes him to lose control...?!",
+      "poster": "https://image.tmdb.org/t/p/w500/5DeX1qTH98C52Tmlxc0QxFVPwyp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uTKlQPzUP4DK0fFuFJcB2UUkN81.jpg",
+      "description": "The anime centers on Kikkun, an extraterrestrial life form who came from a distant planet to invade Earth. But the invasion team members assigned in Japan finds the country comfortable, and now wants to protect Japan and Earth, forgetting their original motive.",
       "releaseInfo": "2026"
     },
     {
@@ -681,14 +661,24 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:304577",
+      "id": "tmdb:314561",
       "type": "series",
-      "name": "The Lenticulars",
+      "name": "Perfect Addiction",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lWl2JaPTYeHMMQeTDqZ0gXyVsZ6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ednbj8nPU6Ugnzh0uNR7TOVZuOt.jpg",
-      "description": "",
-      "releaseInfo": "2025"
+      "poster": "https://image.tmdb.org/t/p/w500/yvqBzg1YHek499OQP2k6MWWI23X.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/phmgxm6Zovk2ALOfkegQF13jEcS.jpg",
+      "description": "Akihito, a college student with a penchant for pretty faces and a penchant for womanizing, finds Sae's beautiful face and aloof attitude utterly irritating. At a group date, he discovers that the girl he was targeting was only interested in Sae, pushing his frustration to its peak. Just then, Akihito stumbles upon Sae arguing with a man in a hotel district. Seeing Sae so vulnerable, a stark contrast to his usual self, Akihito is provoked and forcefully pushes him down. However, his unexpected reaction causes him to lose control...?!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:334103",
+      "type": "series",
+      "name": "Ghost Meets Gal!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/lmckivRH2w5KDzCaX3jc9EWAFPj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tRKExfBgUi4LzZ4z1bZ0W7RRg6w.jpg",
+      "description": "Cardfight!! Vanguard spin-off centered on two girls aiming to become idols.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:328237",
@@ -701,14 +691,14 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:336630",
+      "id": "tmdb:304577",
       "type": "series",
-      "name": "Delivery Kitten Unyan",
+      "name": "The Lenticulars",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/4RRVUg4wWW7tTw8JBhKXXjpSYG2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/imovaeMmuoU307QwAzna9kl7j8Z.jpg",
-      "description": "Unyan is a tiny kitten who has just started working as a delivery person.\n\nWhether it's giving in to the temptation of donuts or dropping a pizza, no matter how hard he try, things just don't seem to go as planned.\n\nBut Unyan sets off straight for his deliveries every day.\n\nThe townspeople quietly watch over U-nyan, sometimes lending a helping hand, and rejoice in his growth as if it were their own, cheering him on.",
-      "releaseInfo": "2026"
+      "poster": "https://image.tmdb.org/t/p/w500/lWl2JaPTYeHMMQeTDqZ0gXyVsZ6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ednbj8nPU6Ugnzh0uNR7TOVZuOt.jpg",
+      "description": "",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:327228",
@@ -718,6 +708,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/gBNB83kkOlpoxy1gxUdUE9lpuny.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/i8bvB0SFpWOJv1jYZnFrLDxfMVe.jpg",
       "description": "A bakery in the middle of the night, when everyone is asleep, bread doughs, commonly known as \"baby bread,\" are quietly resting in the refrigerator.\n\nActually, they'd secretly get up, gather together, chat, clean, and even argue. Alternatively, they bask in the sun on the roof during the day. Because it's still \"dough\" before it's baked, it can change and has endless possibilities.\n\nThis is an everyday adventure story about ignorant, timid, and sometimes brave baby bread.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:336630",
+      "type": "series",
+      "name": "Delivery Kitten Unyan",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/4RRVUg4wWW7tTw8JBhKXXjpSYG2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/imovaeMmuoU307QwAzna9kl7j8Z.jpg",
+      "description": "Unyan is a tiny kitten who has just started working as a delivery person.\n\nWhether it's giving in to the temptation of donuts or dropping a pizza, no matter how hard he try, things just don't seem to go as planned.\n\nBut Unyan sets off straight for his deliveries every day.\n\nThe townspeople quietly watch over U-nyan, sometimes lending a helping hand, and rejoice in his growth as if it were their own, cheering him on.",
       "releaseInfo": "2026"
     },
     {

@@ -46,7 +46,7 @@
       "name": "Chained Soldier",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/9SFBctEZE0X4t1A2q16MC7EJrsC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t02dITrzFNNFEaogaxSOgibpZfp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A2uy6wdgIghrUoX4NoE8dSMre4v.jpg",
       "description": "Destructive monsters from the Mato dimension threaten the earth, while women gifted with powers from Peaches try to stop them. But to save the world, Yuuki must be willing to become Chief Kyoka's servant both on the battlefield and at home.",
       "releaseInfo": "2024"
     },
@@ -410,16 +410,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:276393",
-      "type": "series",
-      "name": "Tamon's B-Side",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
-      "description": "Utage Kinoshita is a high school girl who works part-time as a housekeeper. She has devoted her life to her favorite idol, Tamon Fukuhara, from the group F/ACE. Then one day, Utage ends up being assigned to Tamon’s house! There she discovers that off-stage, he is nothing like his wild idol persona. A gloomy, introverted boy with no self-confidence, Utage still finds herself falling for him anyway.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:300054",
       "type": "series",
       "name": "BAKI-DOU: The Invincible Samurai",
@@ -427,6 +417,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/frtzbwANetYd0M4zdrZ5gx0E89q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg",
       "description": "Baki and the strongest Underground Arena fighters face a threat of historical proportions: the resurrected Musashi Miyamoto, Japan's greatest samurai.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:276393",
+      "type": "series",
+      "name": "Tamon's B-Side",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
+      "description": "Utage Kinoshita is a high school girl who works part-time as a housekeeper. She has devoted her life to her favorite idol, Tamon Fukuhara, from the group F/ACE. Then one day, Utage ends up being assigned to Tamon’s house! There she discovers that off-stage, he is nothing like his wild idol persona. A gloomy, introverted boy with no self-confidence, Utage still finds herself falling for him anyway.",
       "releaseInfo": "2026"
     },
     {
@@ -470,16 +470,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:294280",
-      "type": "series",
-      "name": "The Demon King's Daughter Is Too Kind!!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oit4HWGxF8xncV7DniAfbGUOMVP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7BDhqdsznowpcEDMQ334WAaCPcK.jpg",
-      "description": "Once feared as the ruler of all demons, Demon King Ahriman seeks to conquer the world…until he’s stopped by an unexpected force: his daughter, Dou! Too kind for chaos and too gentle for war, Dou melts the hearts of demons, humans, and even angels. Desperate to restore demon pride, Ahriman’s aide Jahi vows to train Dou to become a proper demon. But is Jahi any match for Dou’s compassion?!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:282946",
       "type": "series",
       "name": "Kunon the Sorcerer Can See",
@@ -487,6 +477,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/kGGdMa1fEwMiyyFB1AnUox5cshy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jliuY8wmHTSB6WtpZUXAUF547t4.jpg",
       "description": "Kunon, a young man who cannot see, has the goal of creating new eyes with water magic. After just five months of learning sorcery, Kunon surpassed his own mentor and honed his talent as he tried to do a feat that's never been done before.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:294280",
+      "type": "series",
+      "name": "The Demon King's Daughter Is Too Kind!!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oit4HWGxF8xncV7DniAfbGUOMVP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7BDhqdsznowpcEDMQ334WAaCPcK.jpg",
+      "description": "Once feared as the ruler of all demons, Demon King Ahriman seeks to conquer the world…until he’s stopped by an unexpected force: his daughter, Dou! Too kind for chaos and too gentle for war, Dou melts the hearts of demons, humans, and even angels. Desperate to restore demon pride, Ahriman’s aide Jahi vows to train Dou to become a proper demon. But is Jahi any match for Dou’s compassion?!",
       "releaseInfo": "2026"
     },
     {
@@ -520,16 +520,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:304023",
-      "type": "series",
-      "name": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mvh4P253MjQ9T46hfTrMy1CN6B7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vYCCqokQu4maSSDF5l586NaUDax.jpg",
-      "description": "Alba has been reincarnated as the son of an impoverished noble family. When his mother remarried into a dukedom, he was introduced to his stepbrother, Orsis, his \"favorite person\" from his previous life. “Does this mean my favorite is now my stepbrother?” he thought joyfully, But he suddenly remembers that he was the reason his beloved stepbrother lost his smile… To avoid his impending fate, and continue loving his favorite, Alba will do everything in his power to twist fate! This popular series, which has sold over 170,000 copies, brings you a warm and touching story story of a boy's reincarnated life in another world!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:291414",
       "type": "series",
       "name": "Does It Count If You Lose Your Innocence to an Android?",
@@ -537,6 +527,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/3gBgvOoYmnImpQ1pPx3u1xryNIn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9zPC2aRwIko0gT1CP86mp8LSfOK.jpg",
       "description": "Office Lady Tsuda Akane, age 28, seems like she's got it all together. Beautiful, brainy, and an indispensable office worker for a robotics manufacturer, Akane's admired at work...because her colleagues can't see her at home. Privately, Akane's a hot mess with an apartment that looks more like a landfill than a living space. Good thing she drunkenly ordered a new android named Nadeshiko to help her clean up! Well, maybe not good, because the beautiful lady android that arrives is a horny hottie. Akane's about to get more service than she expected!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:304023",
+      "type": "series",
+      "name": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mvh4P253MjQ9T46hfTrMy1CN6B7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vYCCqokQu4maSSDF5l586NaUDax.jpg",
+      "description": "Alba has been reincarnated as the son of an impoverished noble family. When his mother remarried into a dukedom, he was introduced to his stepbrother, Orsis, his \"favorite person\" from his previous life. “Does this mean my favorite is now my stepbrother?” he thought joyfully, But he suddenly remembers that he was the reason his beloved stepbrother lost his smile… To avoid his impending fate, and continue loving his favorite, Alba will do everything in his power to twist fate! This popular series, which has sold over 170,000 copies, brings you a warm and touching story story of a boy's reincarnated life in another world!",
       "releaseInfo": "2026"
     },
     {

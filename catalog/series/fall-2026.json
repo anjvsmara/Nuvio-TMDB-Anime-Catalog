@@ -431,6 +431,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:324502",
+      "type": "series",
+      "name": "Overgeared",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+      "description": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can't seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he's leveling up and crafting some seriously god-tier goods.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:334504",
       "type": "series",
       "name": "The Lonely Snow Widow and the Cursed Ring",
@@ -441,13 +451,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:324502",
+      "id": "tmdb:335790",
       "type": "series",
-      "name": "Overgeared",
+      "name": "I'm Dating a Dark Summoner",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
-      "description": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can't seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he's leveling up and crafting some seriously god-tier goods.",
+      "poster": "https://image.tmdb.org/t/p/w500/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
+      "description": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
       "releaseInfo": "2026"
     },
     {
@@ -459,16 +469,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
       "description": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "tmdb:335790",
-      "type": "series",
-      "name": "I'm Dating a Dark Summoner",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
-      "description": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:334779",
@@ -488,6 +488,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/jQ90m50ZKL3m6bdt5V3xbIV4YL6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
       "description": "Reborn in his favorite bishojo game, Kousuke gets the worst role possible: the forgettable sidekick. But armed with his knowledge of the game and this world’s largest mana pool, he might even surpass the hero! Now Kousuke must rewrite his fate and battle his way toward the heroines’ happy endings!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:336654",
+      "type": "series",
+      "name": "My Girlfriend's Friend",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
+      "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
       "releaseInfo": "2026"
     },
     {
@@ -511,16 +521,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:328010",
-      "type": "series",
-      "name": "Devils' Crest",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
-      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:316694",
       "type": "series",
       "name": "So What's Wrong with Getting Reborn as a Goblin?",
@@ -531,13 +531,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:336654",
+      "id": "tmdb:328010",
       "type": "series",
-      "name": "My Girlfriend's Friend",
+      "name": "Devils' Crest",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-      "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?",
+      "poster": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg",
+      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go.",
       "releaseInfo": "2026"
     },
     {
@@ -551,16 +551,6 @@
       "releaseInfo": "2025"
     },
     {
-      "id": "tmdb:284880",
-      "type": "series",
-      "name": "Duel Masters LOST",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/i7klsQKCFE9oQ66AnrBY0UGIy6j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vrP1OcW30lspdyd2nAkLwgestGz.jpg",
-      "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:338314",
       "type": "series",
       "name": "デジモン30th 僕らが選んだベストアドベンチャー",
@@ -569,6 +559,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/e5SXx37xMXZMUrUaEVfB20s1Sr3.jpg",
       "description": "",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:284880",
+      "type": "series",
+      "name": "Duel Masters LOST",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/i7klsQKCFE9oQ66AnrBY0UGIy6j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vrP1OcW30lspdyd2nAkLwgestGz.jpg",
+      "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:341099",
@@ -581,16 +581,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:309202",
-      "type": "series",
-      "name": "PANDOROBO",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1vhGbttw7Pf4QYwd4GngBiMsjGu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tZy81uEJH83fqqj9Q8glYXePdRq.jpg",
-      "description": "The picture books center on a piece of bread that also steals bread from bakeries in the city.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:342075",
       "type": "series",
       "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
@@ -598,6 +588,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
       "description": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:309202",
+      "type": "series",
+      "name": "PANDOROBO",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1vhGbttw7Pf4QYwd4GngBiMsjGu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tZy81uEJH83fqqj9Q8glYXePdRq.jpg",
+      "description": "The picture books center on a piece of bread that also steals bread from bakeries in the city.",
       "releaseInfo": "2026"
     },
     {

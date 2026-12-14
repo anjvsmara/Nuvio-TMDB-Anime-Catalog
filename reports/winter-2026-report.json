@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:16:36.838Z",
+  "generatedAt": "2026-12-14T07:21:36.746Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 60,
   "matched": 36,
@@ -293,15 +293,15 @@
     },
     {
       "rank": 42,
-      "id": "tmdb:276393",
-      "title": "Tamon's B-Side",
+      "id": "tmdb:300054",
+      "title": "BAKI-DOU: The Invincible Samurai",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 43,
-      "id": "tmdb:300054",
-      "title": "BAKI-DOU: The Invincible Samurai",
+      "id": "tmdb:276393",
+      "title": "Tamon's B-Side",
       "anilistId": null,
       "popularity": null
     },
@@ -335,15 +335,15 @@
     },
     {
       "rank": 48,
-      "id": "tmdb:294280",
-      "title": "The Demon King's Daughter Is Too Kind!!",
+      "id": "tmdb:282946",
+      "title": "Kunon the Sorcerer Can See",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 49,
-      "id": "tmdb:282946",
-      "title": "Kunon the Sorcerer Can See",
+      "id": "tmdb:294280",
+      "title": "The Demon King's Daughter Is Too Kind!!",
       "anilistId": null,
       "popularity": null
     },
@@ -370,15 +370,15 @@
     },
     {
       "rank": 53,
-      "id": "tmdb:304023",
-      "title": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
+      "id": "tmdb:291414",
+      "title": "Does It Count If You Lose Your Innocence to an Android?",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 54,
-      "id": "tmdb:291414",
-      "title": "Does It Count If You Lose Your Innocence to an Android?",
+      "id": "tmdb:304023",
+      "title": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
       "anilistId": null,
       "popularity": null
     },

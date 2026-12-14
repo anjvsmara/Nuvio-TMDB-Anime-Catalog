@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:16:23.926Z",
+  "generatedAt": "2026-12-14T07:21:23.464Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 71,
   "matched": 42,
@@ -307,29 +307,29 @@
     },
     {
       "rank": 44,
-      "id": "tmdb:334504",
-      "title": "The Lonely Snow Widow and the Cursed Ring",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 45,
       "id": "tmdb:324502",
       "title": "Overgeared",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 45,
+      "id": "tmdb:334504",
+      "title": "The Lonely Snow Widow and the Cursed Ring",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 46,
-      "id": "tmdb:134667",
-      "title": "Reincarnated as a Sword",
+      "id": "tmdb:335790",
+      "title": "I'm Dating a Dark Summoner",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 47,
-      "id": "tmdb:335790",
-      "title": "I'm Dating a Dark Summoner",
+      "id": "tmdb:134667",
+      "title": "Reincarnated as a Sword",
       "anilistId": null,
       "popularity": null
     },
@@ -349,22 +349,22 @@
     },
     {
       "rank": 50,
+      "id": "tmdb:336654",
+      "title": "My Girlfriend's Friend",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 51,
       "id": "tmdb:305313",
       "title": "Romelia War Chronicle",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 51,
+      "rank": 52,
       "id": "tmdb:285899",
       "title": "A Tale of the Secret Saint",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 52,
-      "id": "tmdb:328010",
-      "title": "Devils' Crest",
       "anilistId": null,
       "popularity": null
     },
@@ -377,8 +377,8 @@
     },
     {
       "rank": 54,
-      "id": "tmdb:336654",
-      "title": "My Girlfriend's Friend",
+      "id": "tmdb:328010",
+      "title": "Devils' Crest",
       "anilistId": null,
       "popularity": null
     },
@@ -391,15 +391,15 @@
     },
     {
       "rank": 56,
-      "id": "tmdb:284880",
-      "title": "Duel Masters LOST",
+      "id": "tmdb:338314",
+      "title": "デジモン30th 僕らが選んだベストアドベンチャー",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 57,
-      "id": "tmdb:338314",
-      "title": "デジモン30th 僕らが選んだベストアドベンチャー",
+      "id": "tmdb:284880",
+      "title": "Duel Masters LOST",
       "anilistId": null,
       "popularity": null
     },
@@ -412,15 +412,15 @@
     },
     {
       "rank": 59,
-      "id": "tmdb:309202",
-      "title": "PANDOROBO",
+      "id": "tmdb:342075",
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 60,
-      "id": "tmdb:342075",
-      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "id": "tmdb:309202",
+      "title": "PANDOROBO",
       "anilistId": null,
       "popularity": null
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:16:32.540Z",
+  "generatedAt": "2026-12-14T07:21:32.323Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 77,
   "matched": 48,
@@ -370,15 +370,15 @@
     },
     {
       "rank": 53,
-      "id": "tmdb:303460",
-      "title": "The Strongest Job Is Apparently Not a Hero or a Sage, But an Appraiser (Provisional)!",
+      "id": "tmdb:312474",
+      "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 54,
-      "id": "tmdb:312474",
-      "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "id": "tmdb:303460",
+      "title": "The Strongest Job Is Apparently Not a Hero or a Sage, But an Appraiser (Provisional)!",
       "anilistId": null,
       "popularity": null
     },
@@ -391,15 +391,15 @@
     },
     {
       "rank": 56,
-      "id": "tmdb:299144",
-      "title": "Rilakkuma",
+      "id": "tmdb:288590",
+      "title": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 57,
-      "id": "tmdb:288590",
-      "title": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+      "id": "tmdb:299144",
+      "title": "Rilakkuma",
       "anilistId": null,
       "popularity": null
     },
@@ -426,22 +426,22 @@
     },
     {
       "rank": 61,
-      "id": "tmdb:310921",
-      "title": "Monster Eater",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 62,
       "id": "tmdb:316973",
       "title": "Dandelion",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 63,
+      "rank": 62,
       "id": "tmdb:312383",
       "title": "Candy Caries",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 63,
+      "id": "tmdb:310921",
+      "title": "Monster Eater",
       "anilistId": null,
       "popularity": null
     },
@@ -503,22 +503,22 @@
     },
     {
       "rank": 72,
+      "id": "tmdb:329623",
+      "title": "大きい女の子は好きですか？",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 73,
       "id": "tmdb:319455",
       "title": "Shou 3 Ashibe QQ Goma-chan",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 73,
+      "rank": 74,
       "id": "tmdb:318963",
       "title": "Loveez",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 74,
-      "id": "tmdb:329623",
-      "title": "大きい女の子は好きですか？",
       "anilistId": null,
       "popularity": null
     },
