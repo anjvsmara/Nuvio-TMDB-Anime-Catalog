@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T11:16:03.000Z",
-  "active": 69,
-  "output": 53,
-  "scheduled": 52,
+  "generatedAt": "2026-12-17T14:16:16.000Z",
+  "active": 68,
+  "output": 52,
+  "scheduled": 51,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -517,16 +517,6 @@
       "rank": 49
     },
     {
-      "id": 311842,
-      "anilistId": 206401,
-      "title": "FX Fighter Kurumi-chan",
-      "episode": 11,
-      "airingAt": 1796905800,
-      "popularity": 21947,
-      "tmdbTitle": "FX Fighter Kurumi-chan",
-      "rank": 50
-    },
-    {
       "id": 303272,
       "anilistId": 178868,
       "title": "Magic Knight Rayearth (2026)",
@@ -534,7 +524,7 @@
       "airingAt": 1796827500,
       "popularity": 13544,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 51
+      "rank": 50
     },
     {
       "id": 284580,
@@ -544,7 +534,7 @@
       "airingAt": 1796391000,
       "popularity": 19895,
       "tmdbTitle": "A Certain Dark Item",
-      "rank": 52
+      "rank": 51
     },
     {
       "id": 37854,
@@ -554,7 +544,7 @@
       "airingAt": 0,
       "popularity": 778383,
       "tmdbTitle": "One Piece",
-      "rank": 53
+      "rank": 52
     }
   ]
 }
