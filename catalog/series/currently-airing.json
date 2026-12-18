@@ -481,16 +481,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:220150",
-      "type": "series",
-      "name": "Pokémon Horizons",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
-      "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:303272",
       "type": "series",
       "name": "Magic Knight Rayearth",
