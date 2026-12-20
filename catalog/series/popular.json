@@ -65,7 +65,7 @@
       "type": "series",
       "name": "One-Punch Man",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3yvPziuLr2lT6DGP3M0jO7yjBVt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
       "description": "Saitama is a hero who only became a hero for fun. After three years of “special” training, though, he’s become so strong that he’s practically invincible. In fact, he’s too strong—even his mightiest opponents are taken out with a single punch, and it turns out that being devastatingly powerful is actually kind of a bore. With his passion for being a hero lost along with his hair, yet still faced with new enemies every day, how much longer can he keep it going?",
       "releaseInfo": "2015"
@@ -141,16 +141,6 @@
       "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:67075",
-      "type": "series",
-      "name": "Mob Psycho 100",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/vR7hwaGQ0ySRoq1WobiNRaPs4WO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kP5duNJEbTfXpBs6CITsaZ88pQi.jpg",
-      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?",
-      "releaseInfo": "2016"
-    },
-    {
       "id": "tmdb:65942",
       "type": "series",
       "name": "Re:ZERO -Starting Life in Another World-",
@@ -158,6 +148,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7ZruEnSnHD6Jx5mF0hBt1E306Vt.jpg",
       "description": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tmdb:67075",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vR7hwaGQ0ySRoq1WobiNRaPs4WO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kP5duNJEbTfXpBs6CITsaZ88pQi.jpg",
+      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?",
       "releaseInfo": "2016"
     },
     {
@@ -236,7 +236,7 @@
       "name": "Rascal Does Not Dream of Bunny Girl Senpai",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/bZ7ih7sC7VJ7Lmm6177lqwXt5PI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8165gnzhyRbkKfm3WFBINdkDQBR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4i7jjgEXSZbp5e2eOM7OeMKP1NU.jpg",
       "description": "Puberty Syndrome—a rumored, mysterious syndrome that only affects those in their puberty. For example, a bunny girl suddenly appeared in front of Sakuta Azusagawa. The bunny girl's real identity is Mai Sakurajima, a teenage celebrity who is currently an inactive high school senior. For some reason, her charming figure does not reflect in the eyes of others. In the course of revealing the mystery behind this phenomenon, Sakuta begins to explore his feelings towards Mai. Set in a city where the skies and seas shine, Sakuta unfolds the meaning behind his bizarre encounters on women with the said syndrome.",
       "releaseInfo": "2018"
     },
@@ -281,16 +281,6 @@
       "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:75214",
-      "type": "series",
-      "name": "Violet Evergarden",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/61EwFPqc0r1uJo6la49J55F8bQ8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2e2AEk7Jmn8CztM62hoUyEEWw0B.jpg",
-      "description": "The war is over, and Violet Evergarden needs a job. Scarred and emotionless, she takes a job as a letter writer to understand herself and her past.",
-      "releaseInfo": "2018"
-    },
-    {
       "id": "tmdb:110070",
       "type": "series",
       "name": "Horimiya",
@@ -299,6 +289,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/ldUbhEbyI28M6PiAkL0hZ2o8bOT.jpg",
       "description": "A secret life is the one thing they have in common. At school, Hori is a prim and perfect social butterfly, but the truth is she's a brash homebody. Meanwhile, under a gloomy facade, Miyamura hides a gentle heart, along with piercings and tattoos. In a chance meeting, they both reveal a side they've never shown. Could this blossom into something new?",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:75214",
+      "type": "series",
+      "name": "Violet Evergarden",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/61EwFPqc0r1uJo6la49J55F8bQ8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2e2AEk7Jmn8CztM62hoUyEEWw0B.jpg",
+      "description": "The war is over, and Violet Evergarden needs a job. Scarred and emotionless, she takes a job as a letter writer to understand herself and her past.",
+      "releaseInfo": "2018"
     },
     {
       "id": "tmdb:42916",
@@ -491,16 +491,6 @@
       "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:38464",
-      "type": "series",
-      "name": "Blue Exorcist",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wJzHFl5mq6JFbD6equTleJuzlnk.jpg",
-      "description": "Humans live in the world of Assiah, demons in Gehenna. The two dimensions are not meant to interfere with each other, but demons still possess creatures in Assiah in spite of this. The humans who can fight these demons are known as exorcists. Rin Okumura is a boy who bears the curse of being Satan's illegitimate son. His foster father sacrificed himself to save him from demons. To avenge his foster father's death as well as to prove himself, Rin decides to follow the path of an exorcist and defeat his own father, Satan. To hone his raw skills, Rin enters True Cross Academy to train with other exorcist candidates.",
-      "releaseInfo": "2011"
-    },
-    {
       "id": "tmdb:127532",
       "type": "series",
       "name": "Solo Leveling",
@@ -509,6 +499,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/xMNH87maNLt9n2bMDYeI6db5VFm.jpg",
       "description": "They say whatever doesn’t kill you makes you stronger, but that’s not the case for the world’s weakest hunter Sung Jinwoo. After being brutally slaughtered by monsters in a high-ranking dungeon, Jinwoo came back with the System, a program only he could see, that’s leveling him up in every way. Now, he’s inspired to discover the secrets behind his powers and the dungeon that spawned them.",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:38464",
+      "type": "series",
+      "name": "Blue Exorcist",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJzHFl5mq6JFbD6equTleJuzlnk.jpg",
+      "description": "Humans live in the world of Assiah, demons in Gehenna. The two dimensions are not meant to interfere with each other, but demons still possess creatures in Assiah in spite of this. The humans who can fight these demons are known as exorcists. Rin Okumura is a boy who bears the curse of being Satan's illegitimate son. His foster father sacrificed himself to save him from demons. To avenge his foster father's death as well as to prove himself, Rin decides to follow the path of an exorcist and defeat his own father, Satan. To hone his raw skills, Rin enters True Cross Academy to train with other exorcist candidates.",
+      "releaseInfo": "2011"
     },
     {
       "id": "tmdb:72305",
@@ -641,16 +641,6 @@
       "releaseInfo": "2015"
     },
     {
-      "id": "tmdb:37305",
-      "type": "series",
-      "name": "Soul Eater",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/8ROoGBnHBscVIIomFl7DjlGidYk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg",
-      "description": "Set in the Shinigami technical school for weapon meisters, the series revolves around 3 groups of each a weapon meister and a human weapon. Trying to make the latter a \"Death Scythe\" which is the highest title for a weapon and thus fit for use by the Shinigami, they must collect the souls of 99 evil humans and 1 witch. Maka & Soul Eater, Black Star & Tsubaki, and Death the Kid with Patty and Liz Thompson are the characters Soul Eater revolves around. Besides taking the time to gather souls, these students of Shibusen defend Death City from some of the most powerful of creatures while still attending school and trying to become stronger.",
-      "releaseInfo": "2008"
-    },
-    {
       "id": "tmdb:240411",
       "type": "series",
       "name": "Dan Da Dan",
@@ -659,6 +649,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/uNTrRKIOyKYISthoeizghtXPEOK.jpg",
       "description": "In a bet to prove whether ghosts or aliens exist, two high schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in love?!",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:37305",
+      "type": "series",
+      "name": "Soul Eater",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8ROoGBnHBscVIIomFl7DjlGidYk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg",
+      "description": "Set in the Shinigami technical school for weapon meisters, the series revolves around 3 groups of each a weapon meister and a human weapon. Trying to make the latter a \"Death Scythe\" which is the highest title for a weapon and thus fit for use by the Shinigami, they must collect the souls of 99 evil humans and 1 witch. Maka & Soul Eater, Black Star & Tsubaki, and Death the Kid with Patty and Liz Thompson are the characters Soul Eater revolves around. Besides taking the time to gather souls, these students of Shibusen defend Death City from some of the most powerful of creatures while still attending school and trying to become stronger.",
+      "releaseInfo": "2008"
     },
     {
       "id": "tmdb:45997",
@@ -901,16 +901,6 @@
       "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:123876",
-      "type": "series",
-      "name": "Komi Can't Communicate",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rOEaKS6jdZacivHnM56NQ4yhccW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2bHGk7j4OD21qeXRRDYrKVhxzRc.jpg",
-      "description": "At a high school full of unique characters, Tadano helps his shy and unsociable classmate Komi reach her goal of making friends with 100 people.",
-      "releaseInfo": "2021"
-    },
-    {
       "id": "tmdb:119495",
       "type": "series",
       "name": "The Eminence in Shadow",
@@ -919,6 +909,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/htD5SJpPOvkmAowU80KrWnN59WO.jpg",
       "description": "Shadowbrokers are those who go unnoticed, posing as unremarkable people, when in truth, they control everything from behind the scenes. Sid wants to be someone just like that more than anything, and something as insignificant as boring reality isn’t going to get in his way! He trains in secret every single night, preparing for his eventual rise to power—only to be denied his destiny by a run-of-the-mill (yet deadly) traffic accident. But when he wakes up in a another world and suddenly finds himself at the head of an actual secret organization doing battle with evil in the shadows, he’ll finally get a chance to act out all of his delusional fantasies!",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:123876",
+      "type": "series",
+      "name": "Komi Can't Communicate",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rOEaKS6jdZacivHnM56NQ4yhccW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2bHGk7j4OD21qeXRRDYrKVhxzRc.jpg",
+      "description": "At a high school full of unique characters, Tadano helps his shy and unsociable classmate Komi reach her goal of making friends with 100 people.",
+      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:97525",
@@ -986,7 +986,7 @@
       "name": "Clannad",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/2Js34XrgobWACykMn3kAmHSYmOf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vB7HwJNhlRA9tPViK32bK0hVCmb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f5bPghngEUWmdnpsNGuMKisAKx5.jpg",
       "description": "Tomoya Okazaki is a third year high school student resentful of his life. His mother passed away from a car accident when he was younger, causing his father to resort to alcohol and cigarettes. This results in fights between the two until Tomoya's shoulder is injured in a fight. Since then, Tomoya has had distant relationships with his father, causing him to become a delinquent over time. While on a walk to school, he meets a strange girl named Nagisa Furukawa who is a year older, but is repeating due to illness. Due to this, she is often alone as most of her friends have moved on. The two begin hanging out and slowly, as time goes by, Tomoya finds his life shifting in a new direction.",
       "releaseInfo": "2007"
     },
@@ -1141,16 +1141,6 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:50325",
-      "type": "series",
-      "name": "The Pet Girl of Sakurasou",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/euzCsaY9Jb49gSqUWXSDonBF3su.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e71C9MewUyNaRkOz9p1DvmOnhle.jpg",
-      "description": "Sorata Kanda, a high school sophomore living in Sakurasou, the den of their academy's problem children, spends his days being dragged around by the strange residents, swearing he's going to escape Sakurasou one day.",
-      "releaseInfo": "2012"
-    },
-    {
       "id": "tmdb:42671",
       "type": "series",
       "name": "Elfen Lied",
@@ -1159,6 +1149,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/1g7fMpp0c5tOlHoLMABx6LI7gMu.jpg",
       "description": "The Diclonius, a mutated homo sapien that is said to be selected by God and will eventually become the destruction of mankind, possesses two horns in their heads, and has a \"sixth sense\" which gives it telekinetic abilities. Due to this dangerous power, they have been captured and isolated in laboratories by the government. Lucy, a young and psychotic Diclonius, manages to break free of her confines and brutally murder most of the guards in the laboratory, only to get shot in the head as she makes her escape. She survives and manages to drift along to a beach, where two teenagers named Kouta and Yuka discovers her. Having lost her memories, she was named after the only thing that she can now say, \"Nyuu,\" and the two allow her to stay at Kouta's home. However, it appears that the evil \"Lucy\" is not dead just yet...",
       "releaseInfo": "2004"
+    },
+    {
+      "id": "tmdb:50325",
+      "type": "series",
+      "name": "The Pet Girl of Sakurasou",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/euzCsaY9Jb49gSqUWXSDonBF3su.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e71C9MewUyNaRkOz9p1DvmOnhle.jpg",
+      "description": "Sorata Kanda, a high school sophomore living in Sakurasou, the den of their academy's problem children, spends his days being dragged around by the strange residents, swearing he's going to escape Sakurasou one day.",
+      "releaseInfo": "2012"
     },
     {
       "id": "tmdb:119100",
@@ -1171,16 +1171,6 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:97617",
-      "type": "series",
-      "name": "The Misfit of Demon King Academy",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xBNR7V4s5b0qQfRCiyEvIC5PS6v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sOVhlzyHlu75e4deZVwQtrBj9NB.jpg",
-      "description": "Anos Voldigord was a tyrannical Demon King that eradicated humans, spirits, and even the gods, but became bored of eternal warfare and reincarnated with dreams of a peaceful world. However, what awaited him in reincarnation after 2000 years were descendants who became too weak after being accustomed to peace, and all sorts of magic that deteriorated to the extreme. Anos enters Demon King Academy that gathers and educates those who are viewed as the reincarnation of the Demon King, but the academy could not see through his true powers and ends up branding him as a misfit.",
-      "releaseInfo": "2020"
-    },
-    {
       "id": "tmdb:256721",
       "type": "series",
       "name": "Gachiakuta",
@@ -1189,6 +1179,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/vlFoUig0nHKH0cH0OY1tk2uxGRL.jpg",
       "description": "Accused of murder and thrown into the Pit, a young orphan joins a group of monster fighters with special powers to uncover the truth and seek vengeance.",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:97617",
+      "type": "series",
+      "name": "The Misfit of Demon King Academy",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xBNR7V4s5b0qQfRCiyEvIC5PS6v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sOVhlzyHlu75e4deZVwQtrBj9NB.jpg",
+      "description": "Anos Voldigord was a tyrannical Demon King that eradicated humans, spirits, and even the gods, but became bored of eternal warfare and reincarnated with dreams of a peaceful world. However, what awaited him in reincarnation after 2000 years were descendants who became too weak after being accustomed to peace, and all sorts of magic that deteriorated to the extreme. Anos enters Demon King Academy that gathers and educates those who are viewed as the reincarnation of the Demon King, but the academy could not see through his true powers and ends up branding him as a misfit.",
+      "releaseInfo": "2020"
     },
     {
       "id": "tmdb:105556",
@@ -1256,7 +1256,7 @@
       "name": "Black Butler",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/iXGs130TRoUplHf0o86zp9MqAYc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5U0dYTkHXPhoExNnEm5iKrpDqtr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wBJhKrPaGWyq9SwjeJf5z8jrolN.jpg",
       "description": "In Victorian London, 12-year-old business magnate Ciel Phantomhive thwarts dangers to the queen as he's watched over by his demon butler, Sebastian.",
       "releaseInfo": "2008"
     },
@@ -1355,7 +1355,7 @@
       "type": "series",
       "name": "Deadman Wonderland",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/m12JbXsDdB35RGAC1g3ImNQT4h5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/Am7pGXOmbmpZ6Aq4ddxPtHC6izo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iHA3JmrA8k4TSeGlcDhfBKvRdBZ.jpg",
       "description": "Ganta is the only survivor after a mysterious man in red slaughters a classroom full of teenagers. He's framed for the carnage, sentenced to die, and locked away in the most twisted prison ever built: Deadman Wonderland. And then it gets worse.",
       "releaseInfo": "2011"
@@ -1621,16 +1621,6 @@
       "releaseInfo": "2018"
     },
     {
-      "id": "tmdb:61379",
-      "type": "series",
-      "name": "Monthly Girls' Nozaki-kun",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/kvRKSYYF9KR3mMAGU1qUvR5aw5q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kyKmIypYjtjbdKwQ7wHugC4NewP.jpg",
-      "description": "High school student Chiyo Sakura has a crush on schoolmate Umetarō Nozaki, but when she confesses her love to him, he mistakes her for a fan and gives her an autograph. When she says that she always wants to be with him, he invites her to his house and has her help on some drawings. Chiyo discovers that Nozaki is actually a renowned shōjo manga artist named Sakiko Yumeno. She then agrees to be his assistant in order to get closer to him. As they work on his manga Let's Fall in Love (恋しよっ), they encounter other schoolmates who assist them or serve as inspirations for characters in the stories.",
-      "releaseInfo": "2014"
-    },
-    {
       "id": "tmdb:271607",
       "type": "series",
       "name": "The Fragrant Flower Blooms with Dignity",
@@ -1639,6 +1629,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/lxVEmUsZscXk3xyCg4V5FCbvliF.jpg",
       "description": "When the intimidating Rintaro meets the open-minded Kaoruko, the unlikely duo grows closer. The issue? Their neighboring high schools hate each other.",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:61379",
+      "type": "series",
+      "name": "Monthly Girls' Nozaki-kun",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kvRKSYYF9KR3mMAGU1qUvR5aw5q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kyKmIypYjtjbdKwQ7wHugC4NewP.jpg",
+      "description": "High school student Chiyo Sakura has a crush on schoolmate Umetarō Nozaki, but when she confesses her love to him, he mistakes her for a fan and gives her an autograph. When she says that she always wants to be with him, he invites her to his house and has her help on some drawings. Chiyo discovers that Nozaki is actually a renowned shōjo manga artist named Sakiko Yumeno. She then agrees to be his assistant in order to get closer to him. As they work on his manga Let's Fall in Love (恋しよっ), they encounter other schoolmates who assist them or serve as inspirations for characters in the stories.",
+      "releaseInfo": "2014"
     },
     {
       "id": "tmdb:62715",
@@ -1691,16 +1691,6 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:65336",
-      "type": "series",
-      "name": "March Comes In Like a Lion",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/sokReNdjEwG2TkdUzJcVnD6sChT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mLzJpP9YRexGbvgiqunirAM5HAA.jpg",
-      "description": "This is a gentle tale about people trying to regain something. And it is a tale of battle. Rei Kiriyama had lost his family in an accident when he was young. Now he is a 17-year-old pro shogi player who is burdened with deep loneliness. Rei lives alone in an old town in Tokyo, but after becoming acquainted with three sisters, Akari, Hinata and Momo, he begins to change little by little...",
-      "releaseInfo": "2016"
-    },
-    {
       "id": "tmdb:235758",
       "type": "series",
       "name": "Alya Sometimes Hides Her Feelings in Russian",
@@ -1709,6 +1699,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/3197ZU1CWDjdFsmqvWPZGXAYaoi.jpg",
       "description": "Alya is a transfer student enjoying popularity at her new high school, often sporting a cold shoulder while earning high marks in class. She ignores her nerdy classmate, Kuze Masachika, except for when she blurts out a flirtatious line to him in Russian. Little does she know, Kuze understands Russian, though he pretends not to. Let’s see where this wacky love story takes them!",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:65336",
+      "type": "series",
+      "name": "March Comes In Like a Lion",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/sokReNdjEwG2TkdUzJcVnD6sChT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mLzJpP9YRexGbvgiqunirAM5HAA.jpg",
+      "description": "This is a gentle tale about people trying to regain something. And it is a tale of battle. Rei Kiriyama had lost his family in an accident when he was young. Now he is a 17-year-old pro shogi player who is burdened with deep loneliness. Rei lives alone in an old town in Tokyo, but after becoming acquainted with three sisters, Akari, Hinata and Momo, he begins to change little by little...",
+      "releaseInfo": "2016"
     },
     {
       "id": "tmdb:154494",
@@ -1761,6 +1761,16 @@
       "releaseInfo": "2006"
     },
     {
+      "id": "tmdb:118821",
+      "type": "series",
+      "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/iusQCT2pje1Mc8A8LKnW1uZ5BOO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aTIE2FOGSl0jFP46kSFc47vUKIp.jpg",
+      "description": "The world's number one assassin has been reincarnated as the eldest son of a family of aristocrat assassins. In exchange for being reincarnated in another world, a goddess has imposed upon him one condition. \"Kill the Hero who is prophesied to destroy the world.\" This was to be the mission in his new life. The synergistic effect of the vast knowledge and experience he gained that made all manner of assassinations possible in the modern world, and the secret techniques and magic of the fantasy world's most powerful family of assassins turn him into the greatest assassin of all time.",
+      "releaseInfo": "2021"
+    },
+    {
       "id": "tmdb:63323",
       "type": "series",
       "name": "SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn't Exist",
@@ -1769,16 +1779,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/zwU5YOrOIGJrDF5ZEUtbAOxY15q.jpg",
       "description": "Sixteen years after the \"Law for Public Order and Morals in Healthy Child-Raising\" banned coarse language in the country, Tanukichi Okuma enrolls in the country's leading elite public morals school and is soon invited into the Anti-Societal Organization (SOX) by its founder, Ayame Kajou. As a member blackmailed into joining by Ayame, Tanukichi ends up taking part in obscene acts of terrorism against the talented student council president Anna (for whom Tanukichi has a crush on).",
       "releaseInfo": "2015"
-    },
-    {
-      "id": "tmdb:118821",
-      "type": "series",
-      "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/iusQCT2pje1Mc8A8LKnW1uZ5BOO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8gzjmLZSQHmCU0MylgSzrWSIqUf.jpg",
-      "description": "The world's number one assassin has been reincarnated as the eldest son of a family of aristocrat assassins. In exchange for being reincarnated in another world, a goddess has imposed upon him one condition. \"Kill the Hero who is prophesied to destroy the world.\" This was to be the mission in his new life. The synergistic effect of the vast knowledge and experience he gained that made all manner of assassinations possible in the modern world, and the secret techniques and magic of the fantasy world's most powerful family of assassins turn him into the greatest assassin of all time.",
-      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:80563",
@@ -1881,16 +1881,6 @@
       "releaseInfo": "2014"
     },
     {
-      "id": "tmdb:65945",
-      "type": "series",
-      "name": "Kabaneri of the Iron Fortress",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/a9lY3DCLU3DWvUshho6hAX2hKKh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rGpgCQbdWvAThLKASFlFWWPdj3r.jpg",
-      "description": "In the midst of an industrial revolution, the people of Hinomoto fight hordes of undead creatures, known as Kabane, using powerful armored trains.",
-      "releaseInfo": "2016"
-    },
-    {
       "id": "tmdb:205050",
       "type": "series",
       "name": "Shangri-La Frontier",
@@ -1899,6 +1889,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/xcgdODcDuzngTXRtV7AtnAFpWzu.jpg",
       "description": "Rakuro Hizutome only cares about one thing: beating crappy VR games. He devotes his entire life to these buggy games and could clear them all in his sleep. One day, he decides to challenge himself and play a popular god-tier game called Shangri-La Frontier. But he quickly learns just how difficult it is. Will his expert skills be enough to uncover its hidden secrets?",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:65945",
+      "type": "series",
+      "name": "Kabaneri of the Iron Fortress",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/a9lY3DCLU3DWvUshho6hAX2hKKh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rGpgCQbdWvAThLKASFlFWWPdj3r.jpg",
+      "description": "In the midst of an industrial revolution, the people of Hinomoto fight hordes of undead creatures, known as Kabane, using powerful armored trains.",
+      "releaseInfo": "2016"
     },
     {
       "id": "tmdb:223500",
