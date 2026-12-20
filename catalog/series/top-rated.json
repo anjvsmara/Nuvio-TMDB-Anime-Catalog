@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tmdb:1429",
+      "type": "series",
+      "name": "Attack on Titan",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
+      "description": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
+      "releaseInfo": "2013"
+    },
+    {
       "id": "tmdb:31911",
       "type": "series",
       "name": "Fullmetal Alchemist: Brotherhood",
@@ -49,16 +59,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg",
       "description": "Gon, a young boy who lives on Whale Island, dreams of becoming a Hunter like his father, who left when Gon was still young.",
       "releaseInfo": "2011"
-    },
-    {
-      "id": "tmdb:1429",
-      "type": "series",
-      "name": "Attack on Titan",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
-      "description": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
-      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:42509",
@@ -126,7 +126,7 @@
       "name": "Clannad",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/2Js34XrgobWACykMn3kAmHSYmOf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vB7HwJNhlRA9tPViK32bK0hVCmb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f5bPghngEUWmdnpsNGuMKisAKx5.jpg",
       "description": "Tomoya Okazaki is a third year high school student resentful of his life. His mother passed away from a car accident when he was younger, causing his father to resort to alcohol and cigarettes. This results in fights between the two until Tomoya's shoulder is injured in a fight. Since then, Tomoya has had distant relationships with his father, causing him to become a delinquent over time. While on a walk to school, he meets a strange girl named Nagisa Furukawa who is a year older, but is repeating due to illness. Due to this, she is often alone as most of her friends have moved on. The two begin hanging out and slowly, as time goes by, Tomoya finds his life shifting in a new direction.",
       "releaseInfo": "2007"
     },
@@ -281,6 +281,16 @@
       "releaseInfo": "2015"
     },
     {
+      "id": "tmdb:85937",
+      "type": "series",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
+      "description": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
+      "releaseInfo": "2019"
+    },
+    {
       "id": "tmdb:95479",
       "type": "series",
       "name": "JUJUTSU KAISEN",
@@ -311,16 +321,6 @@
       "releaseInfo": "2014"
     },
     {
-      "id": "tmdb:207250",
-      "type": "series",
-      "name": "The Dangers in My Heart",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/bC8Bx0VHLZzvPCXzuDnvTIbzVIU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/31VJnwcy3VOhoqETJEFIO58ZVfF.jpg",
-      "description": "Kyotaro Ichikawa, a boy barely clinging to the bottom rung of his school's social ladder, secretly believes he’s the tortured lead in some psychological thriller. He spends his days dreaming up ways to disrupt his classmates' peaceful lives and pining after Anna Yamada, the class idol. But Kyotaro's not nearly the troubled teen he pretends to be…and it turns out Anna's a bit odd herself!",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:94664",
       "type": "series",
       "name": "Mushoku Tensei: Jobless Reincarnation",
@@ -329,6 +329,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/4n254E5RVKprQbJNV86Kr5WuZaI.jpg",
       "description": "When a 34-year-old underachiever gets run over by a truck, his story doesn't end there. Reincarnated in a new world as an infant, Rudy will seize every opportunity to live the life he's always wanted. Armed with new friends, some freshly acquired magical abilities, and the courage to do the things he's always dreamed of, he's embarking on an epic adventure—with all of his past experience intact!",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:207250",
+      "type": "series",
+      "name": "The Dangers in My Heart",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bC8Bx0VHLZzvPCXzuDnvTIbzVIU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/31VJnwcy3VOhoqETJEFIO58ZVfF.jpg",
+      "description": "Kyotaro Ichikawa, a boy barely clinging to the bottom rung of his school's social ladder, secretly believes he’s the tortured lead in some psychological thriller. He spends his days dreaming up ways to disrupt his classmates' peaceful lives and pining after Anna Yamada, the class idol. But Kyotaro's not nearly the troubled teen he pretends to be…and it turns out Anna's a bit odd herself!",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:204635",
@@ -399,16 +409,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/9ZfSM7eZVLbjYdZB31tlUi2egR8.jpg",
       "description": "Set in the early 24th century against the backdrop of the city of Neo Venezia on the planet Mars. No longer the barren red planet, Mars has been flooded, inhabited and is something of a tourist hub for those looking for rest, relaxation and a gondola ride – the primary mode of travel in Neo Venezia. The Undines are professional gondoliers, tour guides for the people passing through. Akari Mizunashi is an Undine in training and this is a piece of her story.",
       "releaseInfo": "2005"
-    },
-    {
-      "id": "tmdb:85937",
-      "type": "series",
-      "name": "Demon Slayer: Kimetsu no Yaiba",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
-      "description": "After a demon attack leaves his family slain and his sister cursed, Tanjiro embarks upon a perilous journey to find a cure and avenge those he's lost.",
-      "releaseInfo": "2019"
     },
     {
       "id": "tmdb:75214",
@@ -591,6 +591,16 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tmdb:67676",
+      "type": "series",
+      "name": "The Disastrous Life of Saiki K.",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tpym31HVeQgenaubvCxkMF3kFHy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hI76O9slOz3vPkhQWWQoN36WyhG.jpg",
+      "description": "High school sophomore Kusuo Saiki swore as a child that he would keep his psychic talents hidden, but his abilities still make his life difficult.",
+      "releaseInfo": "2016"
+    },
+    {
       "id": "tmdb:271607",
       "type": "series",
       "name": "The Fragrant Flower Blooms with Dignity",
@@ -606,7 +616,7 @@
       "name": "Berserk",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/xctRBSZzvoHDHz38ZZUGxRYetvG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/99Y64VK0KwyRWfaW6VdpDfPKNMo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bXi8lEPppxvtNFDkgIw7nj19psC.jpg",
       "description": "Guts, a wandering mercenary, joins the Band of the Hawk after being defeated in a duel by Griffith, the group's leader and founder. Together, they dominate every battle, but something menacing lurks in the shadows.",
       "releaseInfo": "1997"
     },
@@ -705,7 +715,7 @@
       "type": "series",
       "name": "The Ramparts of Ice",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/7Vj92GlRvdZtzeRzJDHfr0JiP8Z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
       "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
       "releaseInfo": "2026"
@@ -719,6 +729,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/u7Q2C10SQlhPoKm7ersFL5f991q.jpg",
       "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing.",
       "releaseInfo": "2019"
+    },
+    {
+      "id": "tmdb:31910",
+      "type": "series",
+      "name": "Naruto Shippūden",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z0YhJvomqedHF85bplUJEotkN5l.jpg",
+      "description": "After 2 and a half years Naruto finally returns to his village of Konoha, and sets about putting his ambitions to work. It will not be easy though as he has amassed a few more dangerous enemies, in the likes of the shinobi organization; Akatsuki.",
+      "releaseInfo": "2007"
     },
     {
       "id": "tmdb:114410",
@@ -779,26 +799,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/uyGH4YtKi7iSyAxKWLFdQWc7oXT.jpg",
       "description": "She has a loving family and best friends, laughs and cries from time to time... Madoka Kaname, an eighth grader of Mitakihara middle school, is one of those who lives such a life. One day, she had a very magical encounter. She doesn't know if it happened by chance or by fate yet. This is a fateful encounter that can change her destiny. This is a beginning of the new story of the magical witch girls.",
       "releaseInfo": "2011"
-    },
-    {
-      "id": "tmdb:88040",
-      "type": "series",
-      "name": "given",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lTP5yFKt2wzv8vM4EheNgIejEVu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k76NuWGNLInN9WjhH7zhAcXBxvX.jpg",
-      "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them.",
-      "releaseInfo": "2019"
-    },
-    {
-      "id": "tmdb:67676",
-      "type": "series",
-      "name": "The Disastrous Life of Saiki K.",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/tpym31HVeQgenaubvCxkMF3kFHy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hI76O9slOz3vPkhQWWQoN36WyhG.jpg",
-      "description": "High school sophomore Kusuo Saiki swore as a child that he would keep his psychic talents hidden, but his abilities still make his life difficult.",
-      "releaseInfo": "2016"
     },
     {
       "id": "tmdb:112613",
@@ -1015,20 +1015,10 @@
       "type": "series",
       "name": "One-Punch Man",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3yvPziuLr2lT6DGP3M0jO7yjBVt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
       "description": "Saitama is a hero who only became a hero for fun. After three years of “special” training, though, he’s become so strong that he’s practically invincible. In fact, he’s too strong—even his mightiest opponents are taken out with a single punch, and it turns out that being devastatingly powerful is actually kind of a bore. With his passion for being a hero lost along with his hair, yet still faced with new enemies every day, how much longer can he keep it going?",
       "releaseInfo": "2015"
-    },
-    {
-      "id": "tmdb:31910",
-      "type": "series",
-      "name": "Naruto Shippūden",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z0YhJvomqedHF85bplUJEotkN5l.jpg",
-      "description": "After 2 and a half years Naruto finally returns to his village of Konoha, and sets about putting his ambitions to work. It will not be easy though as he has amassed a few more dangerous enemies, in the likes of the shinobi organization; Akatsuki.",
-      "releaseInfo": "2007"
     },
     {
       "id": "tmdb:61415",
@@ -1049,6 +1039,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/5VL7HC4aeLhepAaGxaQBUBWgIGo.jpg",
       "description": "So exactly what’s going to happen when Hachiman Hikigaya, an isolated high school student with no friends, no interest in making any and a belief that everyone else’s supposedly great high school experiences are either delusions or outright lies, is coerced by a well meaning faculty member into joining the one member “Volunteer Services Club” run by Yukino Yukinoshita, who’s smart, attractive and generally considers everyone in her school to be her complete inferior?",
       "releaseInfo": "2013"
+    },
+    {
+      "id": "tmdb:88040",
+      "type": "series",
+      "name": "given",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/lTP5yFKt2wzv8vM4EheNgIejEVu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k76NuWGNLInN9WjhH7zhAcXBxvX.jpg",
+      "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them.",
+      "releaseInfo": "2019"
     },
     {
       "id": "tmdb:119495",
@@ -1231,16 +1231,6 @@
       "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:82739",
-      "type": "series",
-      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/bZ7ih7sC7VJ7Lmm6177lqwXt5PI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8165gnzhyRbkKfm3WFBINdkDQBR.jpg",
-      "description": "Puberty Syndrome—a rumored, mysterious syndrome that only affects those in their puberty. For example, a bunny girl suddenly appeared in front of Sakuta Azusagawa. The bunny girl's real identity is Mai Sakurajima, a teenage celebrity who is currently an inactive high school senior. For some reason, her charming figure does not reflect in the eyes of others. In the course of revealing the mystery behind this phenomenon, Sakuta begins to explore his feelings towards Mai. Set in a city where the skies and seas shine, Sakuta unfolds the meaning behind his bizarre encounters on women with the said syndrome.",
-      "releaseInfo": "2018"
-    },
-    {
       "id": "tmdb:30983",
       "type": "series",
       "name": "Detective Conan",
@@ -1249,6 +1239,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
       "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
       "releaseInfo": "1996"
+    },
+    {
+      "id": "tmdb:82739",
+      "type": "series",
+      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bZ7ih7sC7VJ7Lmm6177lqwXt5PI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4i7jjgEXSZbp5e2eOM7OeMKP1NU.jpg",
+      "description": "Puberty Syndrome—a rumored, mysterious syndrome that only affects those in their puberty. For example, a bunny girl suddenly appeared in front of Sakuta Azusagawa. The bunny girl's real identity is Mai Sakurajima, a teenage celebrity who is currently an inactive high school senior. For some reason, her charming figure does not reflect in the eyes of others. In the course of revealing the mystery behind this phenomenon, Sakuta begins to explore his feelings towards Mai. Set in a city where the skies and seas shine, Sakuta unfolds the meaning behind his bizarre encounters on women with the said syndrome.",
+      "releaseInfo": "2018"
     },
     {
       "id": "tmdb:229858",
@@ -1339,6 +1339,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/8BSS4y9oGSBoi117PABLdGs1h9U.jpg",
       "description": "The best way to fit in at a new school? Start a band! Anon has just transferred to Haneoka Girls’ Academy where girl bands are all the rage. But she started school late, so there aren’t many girls left to recruit. Then she meets her first friend and Haneoka’s misfit, Tomori, who’s hesitant to join. Still, Anon is determined to persuade Tomori and experience the true power of friendship and music.",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:274580",
+      "type": "series",
+      "name": "Ave Mujica - The Die Is Cast -",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/56u6DChw9wA6qbyyFmyhkvFXxit.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A2d4FQhXbwTFwQwNNnIrHfLOLmf.jpg",
+      "description": "After losing everything in a single night, Sakiko Togawa reaches out toward an even deeper abyss, one that will drag everyone around her down as well. Gathering the lives of girls burdened with their own troubles and desires, Sakiko raises the curtain on a perfect masquerade. On a stage where sorrow, death, fear, love—even the solace of forgetting—are stripped away, will their masks be torn off and shatter into oblivion?",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:32676",
@@ -1439,6 +1449,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/rtgECwP7CVWh9FNIko4p75Oo28j.jpg",
       "description": "In the near future, it's possible to measure each person's potential for violence. Inspector Akane Tsunemori joins a special unit of the police force that chases down those determined to be prospective criminals.",
       "releaseInfo": "2012"
+    },
+    {
+      "id": "tmdb:1043",
+      "type": "series",
+      "name": "Ouran High School Host Club",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5B8DAu0cfmzwZNny2B6NYNkDrTS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/77TdSJAkYelWhEeBEZ8pR3Ns6To.jpg",
+      "description": "New student Haruhi stumbles on the Ouran High School Host Club, an all-male group that makes money by entertaining the girls of the school.",
+      "releaseInfo": "2006"
     },
     {
       "id": "tmdb:207468",
@@ -1581,16 +1601,6 @@
       "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:278196",
-      "type": "series",
-      "name": "The Summer Hikaru Died",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/x0wiTO87UMiVCUe24nKaHlp7AIc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fhkZqCjCE8GIxyqfKfknIQBmdns.jpg",
-      "description": "Six months ago, Hikaru vanished for a week. Now, as his best friend Yoshiki senses something amiss and confronts him, the harrowing truth emerges.",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:121964",
       "type": "series",
       "name": "The Case Study of Vanitas",
@@ -1599,6 +1609,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/u8QlDE78tI6ValBADKa4NEOWihQ.jpg",
       "description": "In 19th-century Paris, young vampire Noé finds the Book of Vanitas in human hands. Calling himself Vanitas, this doctor wields its power and tempts Noé with a plan to “cure” all vampires. Allying with him may be dangerous, but does he have a choice?",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:278196",
+      "type": "series",
+      "name": "The Summer Hikaru Died",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/x0wiTO87UMiVCUe24nKaHlp7AIc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fhkZqCjCE8GIxyqfKfknIQBmdns.jpg",
+      "description": "Six months ago, Hikaru vanished for a week. Now, as his best friend Yoshiki senses something amiss and confronts him, the harrowing truth emerges.",
+      "releaseInfo": "2025"
     },
     {
       "id": "tmdb:35790",
@@ -1681,6 +1701,16 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tmdb:35610",
+      "type": "series",
+      "name": "InuYasha",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rQHTNaynedeKurm0sNOsbAZg2oe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mVE1ULmLaYhCkBQPt3JC5xZC6T6.jpg",
+      "description": "Kagome Higurashi is a modern day young girl who lives with her family by the old Higure shrine. Unbeknownst to Kagome, she is the reincarnation of priestess Kikyo and posseses the \"Jewel of Four Souls\" (the Shikon jewel). One ill-fated day, Kagome locates an ancient well near her home and is abruptly transported through the well and into a feudal Japan, inhabited by demons. There, she encounters Inuyasha, son of a powerful demon father and a human mother, who is pinned to a tree by an enchanted arrow.",
+      "releaseInfo": "2000"
+    },
+    {
       "id": "tmdb:22366",
       "type": "series",
       "name": "One Outs",
@@ -1741,16 +1771,6 @@
       "releaseInfo": "2009"
     },
     {
-      "id": "tmdb:274580",
-      "type": "series",
-      "name": "Ave Mujica - The Die Is Cast -",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/56u6DChw9wA6qbyyFmyhkvFXxit.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A2d4FQhXbwTFwQwNNnIrHfLOLmf.jpg",
-      "description": "After losing everything in a single night, Sakiko Togawa reaches out toward an even deeper abyss, one that will drag everyone around her down as well. Gathering the lives of girls burdened with their own troubles and desires, Sakiko raises the curtain on a perfect masquerade. On a stage where sorrow, death, fear, love—even the solace of forgetting—are stripped away, will their masks be torn off and shatter into oblivion?",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:91801",
       "type": "series",
       "name": "Welcome to Demon School! Iruma-kun",
@@ -1776,7 +1796,7 @@
       "name": "Black Butler",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/iXGs130TRoUplHf0o86zp9MqAYc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5U0dYTkHXPhoExNnEm5iKrpDqtr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wBJhKrPaGWyq9SwjeJf5z8jrolN.jpg",
       "description": "In Victorian London, 12-year-old business magnate Ciel Phantomhive thwarts dangers to the queen as he's watched over by his demon butler, Sebastian.",
       "releaseInfo": "2008"
     },
@@ -1839,16 +1859,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/n5J23cWQW4FUWhifL530qEkstFY.jpg",
       "description": "Yato may just be a minor god now, but he’s determined to make it big and he’s got a plan. Unfortunately, things just don’t seem to be going his way. He doesn’t have a single shrine dedicated to him, his partner has just quit, and now he’s got to find a new divine weapon. Just when things look bleak, he meets a girl named Hiyori and changes her life forever.",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:1043",
-      "type": "series",
-      "name": "Ouran High School Host Club",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5B8DAu0cfmzwZNny2B6NYNkDrTS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/77TdSJAkYelWhEeBEZ8pR3Ns6To.jpg",
-      "description": "New student Haruhi stumbles on the Ouran High School Host Club, an all-male group that makes money by entertaining the girls of the school.",
-      "releaseInfo": "2006"
     },
     {
       "id": "tmdb:1087",
@@ -1931,16 +1941,6 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:212963",
-      "type": "series",
-      "name": "Buddy Daddies",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/l0zb33W1oLG8sI6n2rTjHCjpCWs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ztR4oaMzDh4hzeMdgBn6iD3Uswi.jpg",
-      "description": "Two assassins who never miss their mark must juggle fatherhood with their demanding job when they suddenly find themselves raising a four-year-old girl.",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:249907",
       "type": "series",
       "name": "Sentenced to Be a Hero",
@@ -1949,6 +1949,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
       "description": "In a world where heroism is a punishment, Xylo Forbartz, a condemned goddess killer, battles endless hordes of monstrous abominations as part of Penal Hero Unit 9004. Death is no escape, only a cycle of resurrection and relentless combat. But when Xylo encounters a mysterious new goddess, their unlikely alliance sparks a rebellion that could shatter the chains of eternal punishment.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:212963",
+      "type": "series",
+      "name": "Buddy Daddies",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/l0zb33W1oLG8sI6n2rTjHCjpCWs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ztR4oaMzDh4hzeMdgBn6iD3Uswi.jpg",
+      "description": "Two assassins who never miss their mark must juggle fatherhood with their demanding job when they suddenly find themselves raising a four-year-old girl.",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:25760",
@@ -1989,16 +1999,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/veLDNOr8omsQN6hX3HWgq5PVD1P.jpg",
       "description": "Two different students - a successful but aloof academic and a rebellious but kindhearted delinquent - form a friendship through their love for music.",
       "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:155440",
-      "type": "series",
-      "name": "Insomniacs After School",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/qChtK3uuCc5L5CpSeBpVV4MFRHD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/leJEC6tORpACQXtW4HvSuRJBTsu.jpg",
-      "description": "Ganta Nakami is a high school student who suffers from insomnia. He meets Isaki Magari, a girl with the same condition. A relationship forms as they share a secret and catch up on their sleep in their school’s abandoned observatory.",
-      "releaseInfo": "2023"
     }
   ]
 }
