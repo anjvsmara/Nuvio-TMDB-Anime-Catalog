@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:21:32.323Z",
+  "generatedAt": "2026-12-20T18:16:46.219Z",
   "source": "AniList season popularity; TMDB membership retained",
   "output": 77,
   "matched": 48,
@@ -9,348 +9,348 @@
       "id": "tmdb:82684",
       "title": "That Time I Got Reincarnated as a Slime",
       "anilistId": 182205,
-      "popularity": 152312
+      "popularity": 153103
     },
     {
       "rank": 2,
       "id": "tmdb:260463",
       "title": "Daemons of the Shadow Realm",
       "anilistId": 195600,
-      "popularity": 149746
+      "popularity": 150558
     },
     {
       "rank": 3,
       "id": "tmdb:245842",
       "title": "Wistoria: Wand and Sword",
       "anilistId": 182300,
-      "popularity": 128116
+      "popularity": 128783
     },
     {
       "rank": 4,
       "id": "tmdb:72517",
       "title": "Classroom of the Elite",
       "anilistId": 180745,
-      "popularity": 126765
+      "popularity": 127380
     },
     {
       "rank": 5,
       "id": "tmdb:290019",
       "title": "I Made Friends with the Second Prettiest Girl in My Class",
       "anilistId": 169580,
-      "popularity": 110655
+      "popularity": 111372
     },
     {
       "rank": 6,
       "id": "tmdb:301944",
-      "title": "Marriage Toxin",
+      "title": "MARRIAGETOXIN",
       "anilistId": 199547,
-      "popularity": 99121
+      "popularity": 99759
     },
     {
       "rank": 7,
       "id": "tmdb:283428",
       "title": "The Ramparts of Ice",
       "anilistId": 186497,
-      "popularity": 95740
+      "popularity": 97310
     },
     {
       "rank": 8,
       "id": "tmdb:154743",
       "title": "The Angel Next Door Spoils Me Rotten",
       "anilistId": 170019,
-      "popularity": 85182
+      "popularity": 85674
     },
     {
       "rank": 9,
       "id": "tmdb:309163",
       "title": "Gals Can't Be Kind to Otaku!?",
       "anilistId": 199588,
-      "popularity": 75870
+      "popularity": 76365
     },
     {
       "rank": 10,
       "id": "tmdb:293697",
       "title": "I Want to End This Love Game",
       "anilistId": 194393,
-      "popularity": 67095
+      "popularity": 67582
     },
     {
       "rank": 11,
       "id": "tmdb:273467",
       "title": "The Warrior Princess and the Barbaric King",
       "anilistId": 182483,
-      "popularity": 59430
+      "popularity": 59770
     },
     {
       "rank": 12,
       "id": "tmdb:196285",
       "title": "Farming Life in Another World",
       "anilistId": 197824,
-      "popularity": 56339
+      "popularity": 56647
     },
     {
       "rank": 13,
       "id": "tmdb:300131",
       "title": "KILL BLUE",
       "anilistId": 198113,
-      "popularity": 52864
+      "popularity": 53251
     },
     {
       "rank": 14,
       "id": "tmdb:285818",
       "title": "Mistress Kanan Is Devilishly Easy",
       "anilistId": 190704,
-      "popularity": 52555
+      "popularity": 52870
     },
     {
       "rank": 15,
       "id": "tmdb:274671",
       "title": "The Beginning After the End",
       "anilistId": 194317,
-      "popularity": 50771
+      "popularity": 50989
     },
     {
       "rank": 16,
       "id": "tmdb:300126",
       "title": "LIAR GAME",
       "anilistId": 197754,
-      "popularity": 46853
+      "popularity": 47021
     },
     {
       "rank": 17,
       "id": "tmdb:91801",
       "title": "Welcome to Demon School! Iruma-kun",
       "anilistId": 184492,
-      "popularity": 45954
+      "popularity": 46181
     },
     {
       "rank": 18,
       "id": "tmdb:91768",
       "title": "Ascendance of a Bookworm",
       "anilistId": 171110,
-      "popularity": 43005
+      "popularity": 43184
     },
     {
       "rank": 19,
       "id": "tmdb:305329",
       "title": "NEEDY GIRL OVERDOSE",
       "anilistId": 202102,
-      "popularity": 42745
+      "popularity": 42937
     },
     {
       "rank": 20,
       "id": "tmdb:297438",
       "title": "Akane-Banashi",
       "anilistId": 196935,
-      "popularity": 42456
+      "popularity": 42691
     },
     {
       "rank": 21,
       "id": "tmdb:288551",
       "title": "The Klutzy Class Monitor and the Girl with the Short Skirt",
       "anilistId": 189987,
-      "popularity": 41960
+      "popularity": 42257
     },
     {
       "rank": 22,
       "id": "tmdb:283905",
       "title": "Botan Kamiina Fully Blossoms When Drunk",
       "anilistId": 187869,
-      "popularity": 40370
+      "popularity": 40637
     },
     {
       "rank": 23,
       "id": "tmdb:261780",
       "title": "Petals of Reincarnation",
       "anilistId": 179950,
-      "popularity": 34993
+      "popularity": 35124
     },
     {
       "rank": 24,
       "id": "tmdb:216467",
       "title": "Mission: Yozakura Family",
       "anilistId": 182578,
-      "popularity": 28970
+      "popularity": 29140
     },
     {
       "rank": 25,
-      "id": "tmdb:284447",
-      "title": "Yowayowa Sensei",
-      "anilistId": 185211,
-      "popularity": 27981
-    },
-    {
-      "rank": 26,
       "id": "tmdb:297557",
       "title": "The Classroom of a Black Cat and a Witch",
       "anilistId": 196974,
-      "popularity": 27892
+      "popularity": 28273
+    },
+    {
+      "rank": 26,
+      "id": "tmdb:284447",
+      "title": "Yowayowa Sensei",
+      "anilistId": 185211,
+      "popularity": 28122
     },
     {
       "rank": 27,
       "id": "tmdb:316424",
       "title": "Haibara's Teenage New Game+",
       "anilistId": 195333,
-      "popularity": 26150
+      "popularity": 26286
     },
     {
       "rank": 28,
       "id": "tmdb:213326",
       "title": "The Most Heretical Last Boss Queen: From Villainess to Savior",
       "anilistId": 195268,
-      "popularity": 24650
+      "popularity": 24756
     },
     {
       "rank": 29,
       "id": "tmdb:304820",
       "title": "Always a Catch!",
       "anilistId": 201817,
-      "popularity": 24565
+      "popularity": 24736
     },
     {
       "rank": 30,
       "id": "tmdb:312522",
       "title": "My Ribdiculous Reincarnation",
       "anilistId": 206951,
-      "popularity": 23189
+      "popularity": 23336
     },
     {
       "rank": 31,
       "id": "tmdb:295999",
       "title": "MAO",
       "anilistId": 196012,
-      "popularity": 21315
+      "popularity": 21421
     },
     {
       "rank": 32,
       "id": "tmdb:296870",
       "title": "Kusunoki's Garden of Gods",
       "anilistId": 196029,
-      "popularity": 20555
+      "popularity": 20668
     },
     {
       "rank": 33,
       "id": "tmdb:312293",
       "title": "Killed Again, Mr. Detective.",
       "anilistId": 202381,
-      "popularity": 19193
+      "popularity": 19278
     },
     {
       "rank": 34,
       "id": "tmdb:284568",
       "title": "Even a Replica Can Fall in Love",
       "anilistId": 186744,
-      "popularity": 18742
+      "popularity": 18862
     },
     {
       "rank": 35,
       "id": "tmdb:296232",
       "title": "SNOWBALL EARTH",
       "anilistId": 196144,
-      "popularity": 16190
+      "popularity": 16293
     },
     {
       "rank": 36,
       "id": "tmdb:291403",
       "title": "A Hundred Scenes of AWAJIMA",
       "anilistId": 177501,
-      "popularity": 13910
+      "popularity": 13964
     },
     {
       "rank": 37,
       "id": "tmdb:306790",
       "title": "Pardon the Intrusion, I'm Home!",
       "anilistId": 202985,
-      "popularity": 12149
+      "popularity": 12232
     },
     {
       "rank": 38,
       "id": "tmdb:303870",
       "title": "Kirio Fan Club",
       "anilistId": 181284,
-      "popularity": 10774
+      "popularity": 10819
     },
     {
       "rank": 39,
       "id": "tmdb:295751",
       "title": "Ichijyoma Mankitsu Gurashi!",
       "anilistId": 195734,
-      "popularity": 10249
+      "popularity": 10281
     },
     {
       "rank": 40,
       "id": "tmdb:60761",
       "title": "Ace of the Diamond",
       "anilistId": 177634,
-      "popularity": 10007
+      "popularity": 10059
     },
     {
       "rank": 41,
       "id": "tmdb:305567",
       "title": "Eren the Southpaw",
       "anilistId": 158036,
-      "popularity": 9980
+      "popularity": 10000
     },
     {
       "rank": 42,
       "id": "tmdb:306121",
       "title": "The Drops of God",
       "anilistId": 202508,
-      "popularity": 6396
+      "popularity": 6412
     },
     {
       "rank": 43,
       "id": "tmdb:295357",
       "title": "Fist of the North Star: HOKUTO NO KEN",
       "anilistId": 169228,
-      "popularity": 6289
+      "popularity": 6299
     },
     {
       "rank": 44,
       "id": "tmdb:286361",
       "title": "Magical Sisters LuluttoLilly",
       "anilistId": 178749,
-      "popularity": 5806
+      "popularity": 5823
     },
     {
       "rank": 45,
       "id": "tmdb:283888",
       "title": "Kujima: Why Sing, When You Can Warble?",
       "anilistId": 177508,
-      "popularity": 5013
+      "popularity": 5031
     },
     {
       "rank": 46,
       "id": "tmdb:303796",
       "title": "GHOST CONCERT : missing Songs",
       "anilistId": 201090,
-      "popularity": 4487
+      "popularity": 4493
     },
     {
       "rank": 47,
       "id": "tmdb:317727",
       "title": "Komekami! Girls",
       "anilistId": 209940,
-      "popularity": 1129
+      "popularity": 1134
     },
     {
       "rank": 48,
       "id": "tmdb:312123",
       "title": "Onegai AiPri",
       "anilistId": 206523,
-      "popularity": 882
+      "popularity": 887
     },
     {
       "rank": 49,
-      "id": "tmdb:315816",
-      "title": "Marika's Love Meter Malfunction",
+      "id": "tmdb:94404",
+      "title": "Dorohedoro",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 50,
-      "id": "tmdb:94404",
-      "title": "Dorohedoro",
+      "id": "tmdb:80867",
+      "title": "I Want You to Make a Disgusted Face and Show Me Your Underwear",
       "anilistId": null,
       "popularity": null
     },
@@ -363,8 +363,8 @@
     },
     {
       "rank": 52,
-      "id": "tmdb:80867",
-      "title": "I Want You to Make a Disgusted Face and Show Me Your Underwear",
+      "id": "tmdb:303460",
+      "title": "The Strongest Job Is Apparently Not a Hero or a Sage, But an Appraiser (Provisional)!",
       "anilistId": null,
       "popularity": null
     },
@@ -377,8 +377,8 @@
     },
     {
       "rank": 54,
-      "id": "tmdb:303460",
-      "title": "The Strongest Job Is Apparently Not a Hero or a Sage, But an Appraiser (Provisional)!",
+      "id": "tmdb:299144",
+      "title": "Rilakkuma",
       "anilistId": null,
       "popularity": null
     },
@@ -398,43 +398,43 @@
     },
     {
       "rank": 57,
-      "id": "tmdb:299144",
-      "title": "Rilakkuma",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 58,
-      "id": "tmdb:296436",
-      "title": "The Oblivious Saint Can't Contain Her Power",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 59,
-      "id": "tmdb:280405",
-      "title": "Summoning a BL Fan to Another World: Mini Anime",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 60,
       "id": "tmdb:299134",
       "title": "The Food Diary of Miss Maid",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 61,
+      "rank": 58,
+      "id": "tmdb:280405",
+      "title": "Summoning a BL Fan to Another World: Mini Anime",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 59,
+      "id": "tmdb:312383",
+      "title": "Candy Caries",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 60,
       "id": "tmdb:316973",
       "title": "Dandelion",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 61,
+      "id": "tmdb:296436",
+      "title": "The Oblivious Saint Can't Contain Her Power",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 62,
-      "id": "tmdb:312383",
-      "title": "Candy Caries",
+      "id": "tmdb:315816",
+      "title": "Marika's Love Meter Malfunction",
       "anilistId": null,
       "popularity": null
     },
@@ -447,8 +447,8 @@
     },
     {
       "rank": 64,
-      "id": "tmdb:318478",
-      "title": "Beyond Twilight",
+      "id": "tmdb:299962",
+      "title": "Little Mouse's Red Vest",
       "anilistId": null,
       "popularity": null
     },
@@ -461,43 +461,43 @@
     },
     {
       "rank": 66,
-      "id": "tmdb:299962",
-      "title": "Little Mouse's Red Vest",
+      "id": "tmdb:318478",
+      "title": "Beyond Twilight",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 67,
-      "id": "tmdb:242747",
-      "title": "Kumarba",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 68,
       "id": "tmdb:323102",
       "title": "聖闘士星矢",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 68,
+      "id": "tmdb:242747",
+      "title": "Kumarba",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 69,
+      "id": "tmdb:321038",
+      "title": "名侦探柯南剧场版合集",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 70,
       "id": "tmdb:323711",
       "title": "The Bloody Mary",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 70,
+      "rank": 71,
       "id": "tmdb:318460",
       "title": "Pino & Shinoby",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 71,
-      "id": "tmdb:321038",
-      "title": "名侦探柯南剧场版合集",
       "anilistId": null,
       "popularity": null
     },

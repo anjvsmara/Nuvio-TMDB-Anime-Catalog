@@ -370,16 +370,6 @@
       "releaseInfo": "2012"
     },
     {
-      "id": "tmdb:254492",
-      "type": "series",
-      "name": "Hana-Kimi",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
-      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:56559",
       "type": "series",
       "name": "Theatre of Darkness: Yamishibai",
@@ -398,6 +388,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/1uuWlEEAZHnPX1VnwqJc7pfo2YM.jpg",
       "description": "Third-year middle school student Yu-yu Kondo lives in Kanazawa city of the country of Kaga. Being unable to reject requests, Yu-yu often gets caught up in his sister's hobbies. When Yu-yu could no longer bear it and ran away from home, he was saved by Megumi Okura. Megumi invites Yu-yu to the Night Amusement Park \"Wonder Hill\" where her friends gather. The amusement park is where many youths of the Vanguard-centric group \"Team Blackout\" gather. And this is how Yu-yu encounters Vanguard and was drawn in by the appeal of Vanguard and the world and friends he had never seen before.",
       "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:276393",
+      "type": "series",
+      "name": "Tamon's B-Side",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
+      "description": "Utage Kinoshita is a high school girl who works part-time as a housekeeper. She has devoted her life to her favorite idol, Tamon Fukuhara, from the group F/ACE. Then one day, Utage ends up being assigned to Tamon’s house! There she discovers that off-stage, he is nothing like his wild idol persona. A gloomy, introverted boy with no self-confidence, Utage still finds herself falling for him anyway.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:306762",
@@ -420,23 +420,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:276393",
+      "id": "tmdb:254492",
       "type": "series",
-      "name": "Tamon's B-Side",
+      "name": "Hana-Kimi",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
-      "description": "Utage Kinoshita is a high school girl who works part-time as a housekeeper. She has devoted her life to her favorite idol, Tamon Fukuhara, from the group F/ACE. Then one day, Utage ends up being assigned to Tamon’s house! There she discovers that off-stage, he is nothing like his wild idol persona. A gloomy, introverted boy with no self-confidence, Utage still finds herself falling for him anyway.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:288659",
-      "type": "series",
-      "name": "Agents of the Four Seasons Dance of Spring",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dlWRXxIuTLC5zd44itmWuXQp89v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lQcUbt8Rs0TcmIhsVGpoEeqWHwE.jpg",
-      "description": "When the Agent of Spring, Hinagiku Kayo, is abducted, spring itself vanishes—plunging the world into unending winter. Refusing to give up, her devoted guard, Sakura Himedaka, searches for her for years. When Hinagiku suddenly returns, the two set out to restore the lost season, face the past that tore them apart, and reclaim the warmth they refuse to lose again.",
+      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
+      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
       "releaseInfo": "2026"
     },
     {
@@ -447,6 +437,26 @@
       "poster": "https://image.tmdb.org/t/p/w500/qRvICaz6LJXz96DaYcpTjQf6QN8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1nt43fq7CKbqAJAospEo63vYXBV.jpg",
       "description": "Betrayed by his childhood friend and cast out of the Hero Party, Orhun Dura—once their loyal Enchanter—is branded by his former comrades as “a jack-of-all-trades but a master of none.” Alone, he sets out to forge a new path as a solo adventurer. His journey sparks explosive battles, deadly rivals, and unexpected allies—and he’ll rise to shatter every expectation. The ultimate solo comeback begins!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:294280",
+      "type": "series",
+      "name": "The Demon King's Daughter Is Too Kind!!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oit4HWGxF8xncV7DniAfbGUOMVP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7BDhqdsznowpcEDMQ334WAaCPcK.jpg",
+      "description": "Once feared as the ruler of all demons, Demon King Ahriman seeks to conquer the world…until he’s stopped by an unexpected force: his daughter, Dou! Too kind for chaos and too gentle for war, Dou melts the hearts of demons, humans, and even angels. Desperate to restore demon pride, Ahriman’s aide Jahi vows to train Dou to become a proper demon. But is Jahi any match for Dou’s compassion?!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:288659",
+      "type": "series",
+      "name": "Agents of the Four Seasons Dance of Spring",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dlWRXxIuTLC5zd44itmWuXQp89v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lQcUbt8Rs0TcmIhsVGpoEeqWHwE.jpg",
+      "description": "When the Agent of Spring, Hinagiku Kayo, is abducted, spring itself vanishes—plunging the world into unending winter. Refusing to give up, her devoted guard, Sakura Himedaka, searches for her for years. When Hinagiku suddenly returns, the two set out to restore the lost season, face the past that tore them apart, and reclaim the warmth they refuse to lose again.",
       "releaseInfo": "2026"
     },
     {
@@ -480,16 +490,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:294280",
-      "type": "series",
-      "name": "The Demon King's Daughter Is Too Kind!!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oit4HWGxF8xncV7DniAfbGUOMVP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7BDhqdsznowpcEDMQ334WAaCPcK.jpg",
-      "description": "Once feared as the ruler of all demons, Demon King Ahriman seeks to conquer the world…until he’s stopped by an unexpected force: his daughter, Dou! Too kind for chaos and too gentle for war, Dou melts the hearts of demons, humans, and even angels. Desperate to restore demon pride, Ahriman’s aide Jahi vows to train Dou to become a proper demon. But is Jahi any match for Dou’s compassion?!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:300015",
       "type": "series",
       "name": "Ichigo Aika: Strawberry Elegy",
@@ -500,16 +500,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:284880",
-      "type": "series",
-      "name": "Duel Masters LOST",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/i7klsQKCFE9oQ66AnrBY0UGIy6j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vrP1OcW30lspdyd2nAkLwgestGz.jpg",
-      "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
-      "releaseInfo": "2024"
-    },
-    {
       "id": "tmdb:310026",
       "type": "series",
       "name": "Elegy for the Henchmen: Fist of the North Star",
@@ -518,6 +508,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/1YYy81JProstVsNynO465ilMVAx.jpg",
       "description": "A young man named Nobu, who is looking for a job in the post-apocalyptic world, ends up tricked into joining Raoh's Army.",
       "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:284880",
+      "type": "series",
+      "name": "Duel Masters LOST",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/i7klsQKCFE9oQ66AnrBY0UGIy6j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bs3R4rcyOr7fhFMUJFjcBL6wrVh.jpg",
+      "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
+      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:291414",
@@ -540,13 +540,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:287973",
+      "id": "tmdb:309599",
       "type": "series",
-      "name": "Ren Arisugawa Is Actually a Girl",
+      "name": "The Idolm@ster Gakuen: Story of Re;IRIS",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/m9d3D1U9bdzV4vCHvr2PkdCW92z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eu87J5S0N8YpcdL3sl0ltxpXfog.jpg",
-      "description": "Kyohei’s only brush with fame is being the cousin of Japan’s hottest male celebrity, Ren Arisugawa. They haven’t spoken in years until Ren suddenly shows up at Kyohei’s rundown apartment out of the blue! But when Kyohei accidentally discovers Ren’s biggest secret… everything changes.\n\nRen may be the picture of cool confidence on stage, but off-camera, \"he\" is actually a she and surprisingly adorable?!",
+      "poster": "https://image.tmdb.org/t/p/w500/lsBqeTrwdcohE0iySxiE1N38LSx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dloIDcCZh98KAXMdpBI3HoCDCu6.jpg",
+      "description": "The Idolm@ster Gakuen: Story of Re;IRIS is a TV broadcast adaptation and compilation of the Chapter 3 \"Re;IRIS\" story arc from the mobile game Gakuen Idolmaster.The story focus on  following the trio—who initially clashed—as they unite, choose Kotone as their leader due to her maturity, and work alongside the Producer toward their selection exams.",
       "releaseInfo": "2026"
     },
     {
@@ -560,23 +560,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:309599",
+      "id": "tmdb:287973",
       "type": "series",
-      "name": "The Idolm@ster Gakuen: Story of Re;IRIS",
+      "name": "Ren Arisugawa Is Actually a Girl",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lsBqeTrwdcohE0iySxiE1N38LSx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dloIDcCZh98KAXMdpBI3HoCDCu6.jpg",
-      "description": "The Idolm@ster Gakuen: Story of Re;IRIS is a TV broadcast adaptation and compilation of the Chapter 3 \"Re;IRIS\" story arc from the mobile game Gakuen Idolmaster.The story focus on  following the trio—who initially clashed—as they unite, choose Kotone as their leader due to her maturity, and work alongside the Producer toward their selection exams.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:312822",
-      "type": "series",
-      "name": "Playing Sister",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/co2Klo3rcKtkALR15IP0CwOhyjM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7NiF2Fbio0TlZXznmR5zFjjiIFf.jpg",
-      "description": "In the distant future, on the outskirts left behind by the rapid concentration of advanced science and technology in urban areas, lies a remote mountain village known as Kagami Village.\n\n\"Behave yourself, or a Double will come for you.\"\n\nSuch old folklore still lingers in this village.\n\nAkane Higure, a middle school student living in Kagami Village, has been eagerly awaiting the return of her older sister, Sui Higure, who is finally being discharged from the hospital after a year.\n\nHowever, not long after her sister comes home, Akane receives a single phone call.\n\n\"The girl at home with you… isn’t your sister.\"",
+      "poster": "https://image.tmdb.org/t/p/w500/m9d3D1U9bdzV4vCHvr2PkdCW92z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eu87J5S0N8YpcdL3sl0ltxpXfog.jpg",
+      "description": "Kyohei’s only brush with fame is being the cousin of Japan’s hottest male celebrity, Ren Arisugawa. They haven’t spoken in years until Ren suddenly shows up at Kyohei’s rundown apartment out of the blue! But when Kyohei accidentally discovers Ren’s biggest secret… everything changes.\n\nRen may be the picture of cool confidence on stage, but off-camera, \"he\" is actually a she and surprisingly adorable?!",
       "releaseInfo": "2026"
     },
     {
@@ -587,6 +577,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/8myEBNdQ915VnEbRo3sOa4IjIIY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6rhjUZj0PxUwHB1ymb583A1ai9Q.jpg",
       "description": "Gelpiyo and and his friends contain the \"Alpha Gel\" quality that allow them to bounce back after any setback. They are sent out by Alpha Industry to the mysterious Geltown to further the company's plot of world domination. There, they plan to raise trouble, even though they constantly get involved in events in the town.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312822",
+      "type": "series",
+      "name": "Playing Sister",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/co2Klo3rcKtkALR15IP0CwOhyjM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7NiF2Fbio0TlZXznmR5zFjjiIFf.jpg",
+      "description": "In the distant future, on the outskirts left behind by the rapid concentration of advanced science and technology in urban areas, lies a remote mountain village known as Kagami Village.\n\n\"Behave yourself, or a Double will come for you.\"\n\nSuch old folklore still lingers in this village.\n\nAkane Higure, a middle school student living in Kagami Village, has been eagerly awaiting the return of her older sister, Sui Higure, who is finally being discharged from the hospital after a year.\n\nHowever, not long after her sister comes home, Akane receives a single phone call.\n\n\"The girl at home with you… isn’t your sister.\"",
       "releaseInfo": "2026"
     },
     {

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T07:21:27.900Z",
+  "generatedAt": "2026-12-20T18:16:41.777Z",
   "source": "AniList season popularity; TMDB membership retained",
-  "output": 73,
+  "output": 74,
   "matched": 46,
   "rows": [
     {
@@ -9,376 +9,376 @@
       "id": "tmdb:94664",
       "title": "Mushoku Tensei: Jobless Reincarnation",
       "anilistId": 178789,
-      "popularity": 182812
+      "popularity": 183849
     },
     {
       "rank": 2,
       "id": "tmdb:296286",
       "title": "Smoking Behind the Supermarket with You",
       "anilistId": 196187,
-      "popularity": 143037
+      "popularity": 144088
     },
     {
       "rank": 3,
       "id": "tmdb:69346",
       "title": "Saga of Tanya the Evil",
       "anilistId": 135865,
-      "popularity": 102923
+      "popularity": 103352
     },
     {
       "rank": 4,
       "id": "tmdb:312949",
       "title": "Chainsmoker Cat",
       "anilistId": 207141,
-      "popularity": 87850
+      "popularity": 88430
     },
     {
       "rank": 5,
       "id": "tmdb:270603",
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "anilistId": 180136,
-      "popularity": 82276
+      "popularity": 83406
     },
     {
       "rank": 6,
       "id": "tmdb:285993",
       "title": "BLACK TORCH",
       "anilistId": 187538,
-      "popularity": 80107
+      "popularity": 80610
     },
     {
       "rank": 7,
       "id": "tmdb:153217",
       "title": "Sparks of Tomorrow",
       "anilistId": 103303,
-      "popularity": 66157
+      "popularity": 66521
     },
     {
       "rank": 8,
       "id": "tmdb:139512",
       "title": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
       "anilistId": 159309,
-      "popularity": 62631
+      "popularity": 63019
     },
     {
       "rank": 9,
       "id": "tmdb:285574",
       "title": "I Want to Love You Till Your Dying Day",
       "anilistId": 187260,
-      "popularity": 61499
+      "popularity": 61779
     },
     {
       "rank": 10,
       "id": "tmdb:309974",
       "title": "Love Unseen Beneath the Clear Night Sky",
       "anilistId": 202269,
-      "popularity": 60329
+      "popularity": 60995
     },
     {
       "rank": 11,
       "id": "tmdb:255358",
       "title": "THE GHOST IN THE SHELL",
       "anilistId": 177699,
-      "popularity": 58694
+      "popularity": 58952
     },
     {
       "rank": 12,
       "id": "tmdb:286345",
       "title": "Though I Am an Inept Villainess",
       "anilistId": 188139,
-      "popularity": 56545
+      "popularity": 57234
     },
     {
       "rank": 13,
       "id": "tmdb:123528",
       "title": "Skeleton Knight in Another World",
       "anilistId": 185542,
-      "popularity": 55431
+      "popularity": 55712
     },
     {
       "rank": 14,
       "id": "tmdb:258348",
       "title": "Clevatess",
       "anilistId": 198946,
-      "popularity": 53307
+      "popularity": 53628
     },
     {
       "rank": 15,
       "id": "tmdb:260823",
       "title": "From Old Country Bumpkin to Master Swordsman",
       "anilistId": 194829,
-      "popularity": 51244
+      "popularity": 51524
     },
     {
       "rank": 16,
       "id": "tmdb:288971",
       "title": "Jaadugar: A Witch in Mongolia",
       "anilistId": 190569,
-      "popularity": 50374
+      "popularity": 50759
     },
     {
       "rank": 17,
-      "id": "tmdb:312849",
-      "title": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
-      "anilistId": 201514,
-      "popularity": 49406
-    },
-    {
-      "rank": 18,
       "id": "tmdb:280049",
       "title": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing",
       "anilistId": 209983,
-      "popularity": 49399
+      "popularity": 49769
+    },
+    {
+      "rank": 18,
+      "id": "tmdb:312849",
+      "title": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
+      "anilistId": 201514,
+      "popularity": 49660
     },
     {
       "rank": 19,
       "id": "tmdb:79166",
       "title": "Grand Blue Dreaming",
       "anilistId": 199111,
-      "popularity": 47124
+      "popularity": 47423
     },
     {
       "rank": 20,
       "id": "tmdb:250008",
       "title": "Oh Boy, Was I Wrong About Her",
       "anilistId": 169583,
-      "popularity": 46989
+      "popularity": 47327
     },
     {
       "rank": 21,
       "id": "tmdb:308874",
       "title": "KAIJU GIRL CARAMELISE",
       "anilistId": 204466,
-      "popularity": 46106
+      "popularity": 46415
     },
     {
       "rank": 22,
       "id": "tmdb:295071",
       "title": "Goodbye, Lara",
       "anilistId": 177637,
-      "popularity": 38317
+      "popularity": 38536
     },
     {
       "rank": 23,
       "id": "tmdb:300267",
       "title": "The World's Strongest Rearguard",
       "anilistId": 198409,
-      "popularity": 32164
+      "popularity": 32355
     },
     {
       "rank": 24,
       "id": "tmdb:117120",
       "title": "Young Ladies Don't Play Fighting Games",
       "anilistId": 128757,
-      "popularity": 31669
+      "popularity": 31833
     },
     {
       "rank": 25,
       "id": "tmdb:312266",
       "title": "Hanaori-san Still Wants to Fight in the Next Life",
       "anilistId": 199066,
-      "popularity": 31477
+      "popularity": 31715
     },
     {
       "rank": 26,
       "id": "tmdb:222623",
       "title": "The Elusive Samurai",
       "anilistId": 182616,
-      "popularity": 31257
+      "popularity": 31441
     },
     {
       "rank": 27,
       "id": "tmdb:284581",
       "title": "The Insipid Prince's Furtive Grab for the Throne",
       "anilistId": 169582,
-      "popularity": 29674
+      "popularity": 29836
     },
     {
       "rank": 28,
       "id": "tmdb:298831",
       "title": "A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires",
       "anilistId": 199408,
-      "popularity": 29070
+      "popularity": 29250
     },
     {
       "rank": 29,
       "id": "tmdb:293489",
       "title": "The Ogre's Bride",
       "anilistId": 194219,
-      "popularity": 27263
+      "popularity": 27499
     },
     {
       "rank": 30,
       "id": "tmdb:325158",
       "title": "The Forsaken Saintess and Her Foodie Road Trip in Another World",
       "anilistId": 209504,
-      "popularity": 17800
+      "popularity": 17907
     },
     {
       "rank": 31,
       "id": "tmdb:312507",
       "title": "Dara-san of Reiwa",
       "anilistId": 203880,
-      "popularity": 17329
+      "popularity": 17457
     },
     {
       "rank": 32,
       "id": "tmdb:307585",
       "title": "Please Excuse My Younger Brothers",
       "anilistId": 203490,
-      "popularity": 14795
+      "popularity": 15101
     },
     {
       "rank": 33,
       "id": "tmdb:315054",
       "title": "The Duke's Son Claims He Won't Love Me Yet Showers Me with Adoration",
       "anilistId": 208225,
-      "popularity": 14701
+      "popularity": 14800
     },
     {
       "rank": 34,
       "id": "tmdb:287028",
       "title": "Draw This, Then Die!",
       "anilistId": 188525,
-      "popularity": 14655
+      "popularity": 14792
     },
     {
       "rank": 35,
       "id": "tmdb:298103",
       "title": "My Stepmother and Stepsisters Aren't Wicked",
       "anilistId": 196356,
-      "popularity": 14266
+      "popularity": 14342
     },
     {
       "rank": 36,
       "id": "tmdb:308403",
       "title": "Iron Wok Jan",
       "anilistId": 204060,
-      "popularity": 13129
+      "popularity": 13202
     },
     {
       "rank": 37,
       "id": "tmdb:314054",
       "title": "Red River",
       "anilistId": 207809,
-      "popularity": 12583
+      "popularity": 12717
     },
     {
       "rank": 38,
       "id": "tmdb:296101",
       "title": "Grow Up Show",
       "anilistId": 196017,
-      "popularity": 11276
+      "popularity": 11332
     },
     {
       "rank": 39,
       "id": "tmdb:287075",
       "title": "Magical Girl Lyrical NANOHA EXCEEDS Gun Blaze Vengeance",
       "anilistId": 185875,
-      "popularity": 10903
+      "popularity": 10954
     },
     {
       "rank": 40,
       "id": "tmdb:300112",
       "title": "BanG Dream! YUME∞MITA",
       "anilistId": 198376,
-      "popularity": 8937
+      "popularity": 8983
     },
     {
       "rank": 41,
       "id": "tmdb:98865",
       "title": "MEBIUS DUST",
       "anilistId": 108992,
-      "popularity": 8237
+      "popularity": 8259
     },
     {
       "rank": 42,
       "id": "tmdb:240576",
       "title": "Magilumiere Magical Girls Inc.",
       "anilistId": 185692,
-      "popularity": 7930
+      "popularity": 7964
     },
     {
       "rank": 43,
       "id": "tmdb:324335",
       "title": "Recommendations from Iwamoto-Senpai",
       "anilistId": 206249,
-      "popularity": 7053
+      "popularity": 7085
     },
     {
       "rank": 44,
       "id": "tmdb:302824",
       "title": "Let's go KAIKIGUMI",
       "anilistId": 200230,
-      "popularity": 6700
+      "popularity": 6742
     },
     {
       "rank": 45,
       "id": "tmdb:326119",
       "title": "Thunder 3",
       "anilistId": 207254,
-      "popularity": 2330
+      "popularity": 2335
     },
     {
       "rank": 46,
       "id": "tmdb:295840",
       "title": "Flaming Dodgeball Girl Danko",
       "anilistId": 195833,
-      "popularity": 2313
+      "popularity": 2321
     },
     {
       "rank": 47,
-      "id": "tmdb:254492",
-      "title": "Hana-Kimi",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 48,
       "id": "tmdb:56559",
       "title": "Theatre of Darkness: Yamishibai",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 49,
-      "id": "tmdb:302519",
-      "title": "Victoria of Many Faces",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 50,
-      "id": "tmdb:219816",
-      "title": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 51,
+      "rank": 48,
       "id": "tmdb:302051",
       "title": "I Became a Legend After My 10 Year-Long Last Stand",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 52,
+      "rank": 49,
       "id": "tmdb:298994",
       "title": "The Villager of Level 999",
       "anilistId": null,
       "popularity": null
     },
     {
+      "rank": 50,
+      "id": "tmdb:284029",
+      "title": "The Cat and the Dragon",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 51,
+      "id": "tmdb:219816",
+      "title": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 52,
+      "id": "tmdb:254492",
+      "title": "Hana-Kimi",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
       "rank": 53,
-      "id": "tmdb:212385",
-      "title": "Umayuru",
+      "id": "tmdb:302519",
+      "title": "Victoria of Many Faces",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 54,
-      "id": "tmdb:289324",
-      "title": "Star Wars: Visions Presents - The Ninth Jedi",
+      "id": "tmdb:212385",
+      "title": "Umayuru",
       "anilistId": null,
       "popularity": null
     },
@@ -391,43 +391,43 @@
     },
     {
       "rank": 56,
-      "id": "tmdb:312020",
-      "title": "The World Is Dancing",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 57,
-      "id": "tmdb:284029",
-      "title": "The Cat and the Dragon",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 58,
       "id": "tmdb:109805",
       "title": "Anime AzurLane: Slow Ahead!",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 59,
-      "id": "tmdb:296437",
-      "title": "The Frontier Lord Begins with Zero Subjects",
+      "rank": 57,
+      "id": "tmdb:289324",
+      "title": "Star Wars: Visions Presents - The Ninth Jedi",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 60,
+      "rank": 58,
       "id": "tmdb:325052",
       "title": "KAMUI: He's Behind You",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 61,
+      "rank": 59,
+      "id": "tmdb:312020",
+      "title": "The World Is Dancing",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 60,
       "id": "tmdb:314554",
       "title": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 61,
+      "id": "tmdb:296437",
+      "title": "The Frontier Lord Begins with Zero Subjects",
       "anilistId": null,
       "popularity": null
     },
@@ -440,8 +440,8 @@
     },
     {
       "rank": 63,
-      "id": "tmdb:317256",
-      "title": "Cyborg 009 Nemesis",
+      "id": "tmdb:326697",
+      "title": "Chikyuu Daisuki! Kikkun",
       "anilistId": null,
       "popularity": null
     },
@@ -454,29 +454,29 @@
     },
     {
       "rank": 65,
-      "id": "tmdb:326697",
-      "title": "Chikyuu Daisuki! Kikkun",
+      "id": "tmdb:317256",
+      "title": "Cyborg 009 Nemesis",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 66,
+      "id": "tmdb:334103",
+      "title": "Ghost Meets Gal!",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 67,
       "id": "tmdb:336685",
       "title": "RAKURAKU HANTEN",
       "anilistId": null,
       "popularity": null
     },
     {
-      "rank": 67,
+      "rank": 68,
       "id": "tmdb:314561",
       "title": "Perfect Addiction",
-      "anilistId": null,
-      "popularity": null
-    },
-    {
-      "rank": 68,
-      "id": "tmdb:334103",
-      "title": "Ghost Meets Gal!",
       "anilistId": null,
       "popularity": null
     },
@@ -496,15 +496,15 @@
     },
     {
       "rank": 71,
-      "id": "tmdb:327228",
-      "title": "Babies of Bread",
+      "id": "tmdb:336630",
+      "title": "Delivery Kitten Unyan",
       "anilistId": null,
       "popularity": null
     },
     {
       "rank": 72,
-      "id": "tmdb:336630",
-      "title": "Delivery Kitten Unyan",
+      "id": "tmdb:327228",
+      "title": "Babies of Bread",
       "anilistId": null,
       "popularity": null
     },
@@ -512,6 +512,13 @@
       "rank": 73,
       "id": "tmdb:329057",
       "title": "角醒ハンター オメガホーン",
+      "anilistId": null,
+      "popularity": null
+    },
+    {
+      "rank": 74,
+      "id": "tmdb:346104",
+      "title": "Super no Ura de Yani Sū Futari",
       "anilistId": null,
       "popularity": null
     }
