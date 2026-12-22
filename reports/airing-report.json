@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T11:16:08.000Z",
-  "active": 54,
-  "output": 39,
-  "scheduled": 38,
+  "generatedAt": "2026-12-22T12:21:49.000Z",
+  "active": 53,
+  "output": 38,
+  "scheduled": 37,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -206,16 +206,6 @@
       "rank": 18
     },
     {
-      "id": 335788,
-      "anilistId": 216895,
-      "title": "Welsh & Shedar",
-      "episode": 12,
-      "airingAt": 1797596700,
-      "popularity": 6388,
-      "tmdbTitle": "Welsh & Shedar",
-      "rank": 19
-    },
-    {
       "id": 200777,
       "anilistId": 212503,
       "title": "The Iceblade Sorcerer Shall Rule the World II",
@@ -223,7 +213,7 @@
       "airingAt": 1797524880,
       "popularity": 27370,
       "tmdbTitle": "The Iceblade Sorcerer Shall Rule the World",
-      "rank": 20
+      "rank": 19
     },
     {
       "id": 270603,
@@ -233,7 +223,7 @@
       "airingAt": 1797521160,
       "popularity": 83700,
       "tmdbTitle": "The Exiled Heavy Knight Knows How to Game the System",
-      "rank": 21
+      "rank": 20
     },
     {
       "id": 302020,
@@ -243,7 +233,7 @@
       "airingAt": 1797519600,
       "popularity": 4930,
       "tmdbTitle": "TETSURYO! Meet with Tetsudou Musume",
-      "rank": 22
+      "rank": 21
     },
     {
       "id": 283428,
@@ -253,7 +243,7 @@
       "airingAt": 1797519360,
       "popularity": 48147,
       "tmdbTitle": "The Ramparts of Ice",
-      "rank": 23
+      "rank": 22
     },
     {
       "id": 230050,
@@ -263,7 +253,7 @@
       "airingAt": 1797435900,
       "popularity": 40453,
       "tmdbTitle": "A Returner's Magic Should Be Special",
-      "rank": 24
+      "rank": 23
     },
     {
       "id": 323937,
@@ -273,7 +263,7 @@
       "airingAt": 1797435000,
       "popularity": 4105,
       "tmdbTitle": "Dandivine",
-      "rank": 25
+      "rank": 24
     },
     {
       "id": 205493,
@@ -283,7 +273,7 @@
       "airingAt": 1797433200,
       "popularity": 1774,
       "tmdbTitle": "The Prince of Tennis II U-17 WORLD CUP",
-      "rank": 26
+      "rank": 25
     },
     {
       "id": 321518,
@@ -293,7 +283,7 @@
       "airingAt": 1797426000,
       "popularity": 28192,
       "tmdbTitle": "The World's Strongest Witch",
-      "rank": 27
+      "rank": 26
     },
     {
       "id": 206630,
@@ -303,7 +293,7 @@
       "airingAt": 1797426000,
       "popularity": 18198,
       "tmdbTitle": "Sasaki and Peeps",
-      "rank": 28
+      "rank": 27
     },
     {
       "id": 117061,
@@ -313,7 +303,7 @@
       "airingAt": 1797424200,
       "popularity": 28982,
       "tmdbTitle": "The Detective Is Already Dead",
-      "rank": 29
+      "rank": 28
     },
     {
       "id": 306565,
@@ -323,7 +313,7 @@
       "airingAt": 1797353100,
       "popularity": 3974,
       "tmdbTitle": "DARK MACHINE THE ANIMATION",
-      "rank": 30
+      "rank": 29
     },
     {
       "id": 313346,
@@ -333,7 +323,7 @@
       "airingAt": 1797346800,
       "popularity": 64569,
       "tmdbTitle": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "rank": 31
+      "rank": 30
     },
     {
       "id": 285710,
@@ -343,7 +333,7 @@
       "airingAt": 1797345000,
       "popularity": 8732,
       "tmdbTitle": "Suikoden: The Anime",
-      "rank": 32
+      "rank": 31
     },
     {
       "id": 261343,
@@ -353,7 +343,7 @@
       "airingAt": 1797343200,
       "popularity": 19349,
       "tmdbTitle": "Chitose Is in the Ramune Bottle",
-      "rank": 33
+      "rank": 32
     },
     {
       "id": 327765,
@@ -363,7 +353,7 @@
       "airingAt": 1797343200,
       "popularity": 8726,
       "tmdbTitle": "Super Psychic Policeman Chojo",
-      "rank": 34
+      "rank": 33
     },
     {
       "id": 316551,
@@ -373,7 +363,7 @@
       "airingAt": 1797343200,
       "popularity": 2236,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
-      "rank": 35
+      "rank": 34
     },
     {
       "id": 316891,
@@ -383,7 +373,7 @@
       "airingAt": 1797339600,
       "popularity": 27810,
       "tmdbTitle": "The Cold Sato-san Is Only Sweet to Me",
-      "rank": 36
+      "rank": 35
     },
     {
       "id": 312850,
@@ -393,7 +383,7 @@
       "airingAt": 1797337500,
       "popularity": 38379,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
-      "rank": 37
+      "rank": 36
     },
     {
       "id": 303272,
@@ -403,7 +393,7 @@
       "airingAt": 1796827500,
       "popularity": 13628,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 38
+      "rank": 37
     },
     {
       "id": 37854,
@@ -413,7 +403,7 @@
       "airingAt": 0,
       "popularity": 779440,
       "tmdbTitle": "One Piece",
-      "rank": 39
+      "rank": 38
     }
   ]
 }
