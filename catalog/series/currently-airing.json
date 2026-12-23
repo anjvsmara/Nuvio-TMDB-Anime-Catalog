@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:306565",
-      "type": "series",
-      "name": "DARK MACHINE THE ANIMATION",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fvzlpOEJS2eIPtcIwQi4oYcBwdh.jpg",
-      "description": "“Find Senki,” those were the final words of Kairi’s grandfather and now his mission. DARK MACHINE, a new and captivating eSport game, transformed Japan’s economy. The most powerful player controls it with the title Senki. Now, on the seventh Senki, Kairi plays to finally meet them and ultimately take claim. Will he be able to hold his own, though?",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:285710",
       "type": "series",
       "name": "Suikoden: The Anime",
