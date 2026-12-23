@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:16:07.000Z",
+  "generatedAt": "2026-12-23T11:16:09.000Z",
   "active": 48,
   "output": 33,
   "scheduled": 32,
@@ -31,7 +31,7 @@
       "title": "Suikoden",
       "episode": 12,
       "airingAt": 1797949800,
-      "popularity": 8732,
+      "popularity": 8769,
       "tmdbTitle": "Suikoden: The Anime",
       "rank": 1
     },
@@ -41,7 +41,7 @@
       "title": "Battle Spirits [Re] Zekkai No Ku",
       "episode": 11,
       "airingAt": 1797948000,
-      "popularity": 2236,
+      "popularity": 2248,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
       "rank": 2
     },
@@ -51,7 +51,7 @@
       "title": "Nia Liston: The Merciless Maiden",
       "episode": 12,
       "airingAt": 1797942300,
-      "popularity": 38379,
+      "popularity": 38687,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
       "rank": 3
     },
@@ -61,7 +61,7 @@
       "title": "PSYREN",
       "episode": 9,
       "airingAt": 1797861600,
-      "popularity": 27756,
+      "popularity": 27890,
       "tmdbTitle": "PSYREN",
       "rank": 4
     },
@@ -71,7 +71,7 @@
       "title": "From Far Away",
       "episode": 12,
       "airingAt": 1797778800,
-      "popularity": 7170,
+      "popularity": 7190,
       "tmdbTitle": "From Far Away",
       "rank": 5
     },
@@ -81,7 +81,7 @@
       "title": "HOTEL INHUMANS Season 2",
       "episode": 12,
       "airingAt": 1797777900,
-      "popularity": 4340,
+      "popularity": 4352,
       "tmdbTitle": "Hotel Inhumans",
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "episode": 11,
       "airingAt": 1797777000,
-      "popularity": 31745,
+      "popularity": 31965,
       "tmdbTitle": "Full Clearing Another World Under a Goddess with Zero Believers",
       "rank": 7
     },
@@ -101,7 +101,7 @@
       "title": "Dragon Ball Super: Beerus",
       "episode": 11,
       "airingAt": 1797776100,
-      "popularity": 35673,
+      "popularity": 35741,
       "tmdbTitle": "Dragon Ball Super: Beerus",
       "rank": 8
     },
@@ -111,7 +111,7 @@
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "episode": 12,
       "airingAt": 1797769800,
-      "popularity": 37434,
+      "popularity": 37588,
       "tmdbTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "rank": 9
     },
@@ -121,7 +121,7 @@
       "title": "Ace of the Diamond act II -Second Season-",
       "episode": 11,
       "airingAt": 1797755400,
-      "popularity": 5579,
+      "popularity": 5598,
       "tmdbTitle": "Ace of the Diamond",
       "rank": 10
     },
@@ -131,7 +131,7 @@
       "title": "Mission: Yozakura Family Season 2 Part 2",
       "episode": 11,
       "airingAt": 1797753600,
-      "popularity": 12378,
+      "popularity": 12416,
       "tmdbTitle": "Mission: Yozakura Family",
       "rank": 11
     },
@@ -141,7 +141,7 @@
       "title": "Blue Box Season 2",
       "episode": 11,
       "airingAt": 1797751800,
-      "popularity": 59190,
+      "popularity": 59346,
       "tmdbTitle": "Blue Box",
       "rank": 12
     },
@@ -151,7 +151,7 @@
       "title": "Even the Student Council Has Its Holes!",
       "episode": 11,
       "airingAt": 1797694200,
-      "popularity": 67543,
+      "popularity": 67860,
       "tmdbTitle": "Even the Student Council Has Its Holes!",
       "rank": 13
     },
@@ -161,7 +161,7 @@
       "title": "HORROR COLLECTOR",
       "episode": 11,
       "airingAt": 1797691500,
-      "popularity": 8420,
+      "popularity": 8437,
       "tmdbTitle": "HORROR COLLECTOR",
       "rank": 14
     },
@@ -171,7 +171,7 @@
       "title": "#I'm Looking For a Zombie",
       "episode": 11,
       "airingAt": 1797690600,
-      "popularity": 13814,
+      "popularity": 13835,
       "tmdbTitle": "#I'm Looking for a Zombie",
       "rank": 15
     },
@@ -181,7 +181,7 @@
       "title": "Black Clover Season 2",
       "episode": 12,
       "airingAt": 1797688800,
-      "popularity": 122914,
+      "popularity": 123212,
       "tmdbTitle": "Black Clover",
       "rank": 16
     },
@@ -191,7 +191,7 @@
       "title": "The Seven Knights of the Marronnier Kingdom",
       "episode": 11,
       "airingAt": 1797672300,
-      "popularity": 8871,
+      "popularity": 8897,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
       "rank": 17
     },
@@ -201,7 +201,7 @@
       "title": "The Vermilion Mask",
       "episode": 11,
       "airingAt": 1797669000,
-      "popularity": 21559,
+      "popularity": 21605,
       "tmdbTitle": "The Vermilion Mask",
       "rank": 18
     },
@@ -211,7 +211,7 @@
       "title": "Tokyo Revengers: War of the Three Titans Arc",
       "episode": 12,
       "airingAt": 1797610980,
-      "popularity": 44430,
+      "popularity": 44534,
       "tmdbTitle": "Tokyo Revengers",
       "rank": 19
     },
@@ -221,7 +221,7 @@
       "title": "Firefly Wedding",
       "episode": 11,
       "airingAt": 1797604200,
-      "popularity": 71484,
+      "popularity": 71838,
       "tmdbTitle": "Firefly Wedding",
       "rank": 20
     },
@@ -231,7 +231,7 @@
       "title": "A Certain Dark Item",
       "episode": 10,
       "airingAt": 1797600600,
-      "popularity": 20290,
+      "popularity": 20334,
       "tmdbTitle": "A Certain Dark Item",
       "rank": 21
     },
@@ -241,7 +241,7 @@
       "title": "The Iceblade Sorcerer Shall Rule the World II",
       "episode": 11,
       "airingAt": 1797524880,
-      "popularity": 27370,
+      "popularity": 27418,
       "tmdbTitle": "The Iceblade Sorcerer Shall Rule the World",
       "rank": 22
     },
@@ -251,7 +251,7 @@
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "episode": 25,
       "airingAt": 1797521160,
-      "popularity": 83700,
+      "popularity": 83824,
       "tmdbTitle": "The Exiled Heavy Knight Knows How to Game the System",
       "rank": 23
     },
@@ -261,7 +261,7 @@
       "title": "TETSURYO! Meet With Tetsudou Musume",
       "episode": 11,
       "airingAt": 1797519600,
-      "popularity": 4930,
+      "popularity": 4936,
       "tmdbTitle": "TETSURYO! Meet with Tetsudou Musume",
       "rank": 24
     },
@@ -271,7 +271,7 @@
       "title": "The Ramparts of Ice Season 2",
       "episode": 12,
       "airingAt": 1797519360,
-      "popularity": 48147,
+      "popularity": 48367,
       "tmdbTitle": "The Ramparts of Ice",
       "rank": 25
     },
@@ -281,7 +281,7 @@
       "title": "A Returner's Magic Should be Special Season 2",
       "episode": 11,
       "airingAt": 1797435900,
-      "popularity": 40453,
+      "popularity": 40555,
       "tmdbTitle": "A Returner's Magic Should Be Special",
       "rank": 26
     },
@@ -291,7 +291,7 @@
       "title": "Dandivine",
       "episode": 11,
       "airingAt": 1797435000,
-      "popularity": 4105,
+      "popularity": 4109,
       "tmdbTitle": "Dandivine",
       "rank": 27
     },
@@ -301,7 +301,7 @@
       "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
       "episode": 12,
       "airingAt": 1797433200,
-      "popularity": 1774,
+      "popularity": 1776,
       "tmdbTitle": "The Prince of Tennis II U-17 WORLD CUP",
       "rank": 28
     },
@@ -311,7 +311,7 @@
       "title": "The World's Strongest Witch",
       "episode": 11,
       "airingAt": 1797426000,
-      "popularity": 28192,
+      "popularity": 28288,
       "tmdbTitle": "The World's Strongest Witch",
       "rank": 29
     },
@@ -321,7 +321,7 @@
       "title": "Sasaki and Peeps Season 2",
       "episode": 11,
       "airingAt": 1797426000,
-      "popularity": 18198,
+      "popularity": 18222,
       "tmdbTitle": "Sasaki and Peeps",
       "rank": 30
     },
@@ -331,7 +331,7 @@
       "title": "The Detective Is Already Dead Season 2",
       "episode": 11,
       "airingAt": 1797424200,
-      "popularity": 28982,
+      "popularity": 29013,
       "tmdbTitle": "The Detective Is Already Dead",
       "rank": 31
     },
@@ -341,7 +341,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": 10,
       "airingAt": 1796827500,
-      "popularity": 13628,
+      "popularity": 13644,
       "tmdbTitle": "Magic Knight Rayearth",
       "rank": 32
     },
@@ -351,7 +351,7 @@
       "title": "ONE PIECE",
       "episode": null,
       "airingAt": 0,
-      "popularity": 779440,
+      "popularity": 779667,
       "tmdbTitle": "One Piece",
       "rank": 33
     }
