@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:323937",
-      "type": "series",
-      "name": "Dandivine",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hQQ3kZQxPC7Y2m6jEfDYhoIOgVY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v4HLZ8FsBeYPjMBQZ1JFgrhkhG8.jpg",
-      "description": "Twenty years have passed since the combining robot Dandivine repelled the mysterious enemy known as the Aposdoll. The world was at peace, but the toy manufacturer Kasuga, which once took the world by storm through its Dandivine toy line, was in a steady decline due to an over-reliance on the franchise. Genjuro Shijima, the president of Kasga, now yearns for the resurrection of Dandivine, even if it means disturbing the peace of the world. As if his desire reached the heavens, an Aposdoll appears in Tokyo once again.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:117061",
       "type": "series",
       "name": "The Detective Is Already Dead",
