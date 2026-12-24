@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T14:16:29.000Z",
-  "active": 43,
-  "output": 28,
-  "scheduled": 27,
+  "generatedAt": "2026-12-24T17:16:09.000Z",
+  "active": 39,
+  "output": 25,
+  "scheduled": 24,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -19,7 +19,6 @@
     312123
   ],
   "excludedAniList": [
-    188034,
     2406,
     209709,
     201910
@@ -256,36 +255,6 @@
       "rank": 23
     },
     {
-      "id": 270603,
-      "anilistId": 180136,
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "episode": 25,
-      "airingAt": 1797521160,
-      "popularity": 83950,
-      "tmdbTitle": "The Exiled Heavy Knight Knows How to Game the System",
-      "rank": 24
-    },
-    {
-      "id": 302020,
-      "anilistId": 199594,
-      "title": "TETSURYO! Meet With Tetsudou Musume",
-      "episode": 11,
-      "airingAt": 1797519600,
-      "popularity": 4953,
-      "tmdbTitle": "TETSURYO! Meet with Tetsudou Musume",
-      "rank": 25
-    },
-    {
-      "id": 283428,
-      "anilistId": 213805,
-      "title": "The Ramparts of Ice Season 2",
-      "episode": 12,
-      "airingAt": 1797519360,
-      "popularity": 48591,
-      "tmdbTitle": "The Ramparts of Ice",
-      "rank": 26
-    },
-    {
       "id": 303272,
       "anilistId": 178868,
       "title": "Magic Knight Rayearth (2026)",
@@ -293,7 +262,7 @@
       "airingAt": 1796827500,
       "popularity": 13661,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 27
+      "rank": 24
     },
     {
       "id": 37854,
@@ -303,7 +272,7 @@
       "airingAt": 0,
       "popularity": 779930,
       "tmdbTitle": "One Piece",
-      "rank": 28
+      "rank": 25
     }
   ]
 }
