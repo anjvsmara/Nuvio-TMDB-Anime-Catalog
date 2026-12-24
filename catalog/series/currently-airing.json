@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tmdb:200777",
+      "type": "series",
+      "name": "The Iceblade Sorcerer Shall Rule the World",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
+      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tmdb:117061",
       "type": "series",
       "name": "The Detective Is Already Dead",
@@ -219,16 +229,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
       "description": "In Academy City, psychic powers promise a brighter future. But beneath the city's peaceful surface lurks a merciless dark side. ITEM, an elite team of four girls with deadly abilities, carries out dangerous missions that can never see the light of day. When a fifth girl enters their lives, ITEM is drawn deeper into a world of violence, brutality, and moral corruption.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:200777",
-      "type": "series",
-      "name": "The Iceblade Sorcerer Shall Rule the World",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
-      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
-      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:303272",
