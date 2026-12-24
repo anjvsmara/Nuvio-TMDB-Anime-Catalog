@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:200777",
-      "type": "series",
-      "name": "The Iceblade Sorcerer Shall Rule the World",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
-      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:117061",
       "type": "series",
       "name": "The Detective Is Already Dead",

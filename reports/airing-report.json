@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T17:30:15.000Z",
-  "active": 39,
-  "output": 25,
-  "scheduled": 24,
+  "generatedAt": "2026-12-24T20:16:06.000Z",
+  "active": 38,
+  "output": 24,
+  "scheduled": 23,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -25,16 +25,6 @@
   ],
   "rows": [
     {
-      "id": 200777,
-      "anilistId": 212503,
-      "title": "The Iceblade Sorcerer Shall Rule the World II",
-      "episode": 12,
-      "airingAt": 1798133280,
-      "popularity": 27466,
-      "tmdbTitle": "The Iceblade Sorcerer Shall Rule the World",
-      "rank": 1
-    },
-    {
       "id": 117061,
       "anilistId": 152677,
       "title": "The Detective Is Already Dead Season 2",
@@ -42,7 +32,7 @@
       "airingAt": 1798029000,
       "popularity": 29105,
       "tmdbTitle": "The Detective Is Already Dead",
-      "rank": 2
+      "rank": 1
     },
     {
       "id": 285710,
@@ -52,7 +42,7 @@
       "airingAt": 1797949800,
       "popularity": 8789,
       "tmdbTitle": "Suikoden: The Anime",
-      "rank": 3
+      "rank": 2
     },
     {
       "id": 316551,
@@ -62,7 +52,7 @@
       "airingAt": 1797948000,
       "popularity": 2251,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
-      "rank": 4
+      "rank": 3
     },
     {
       "id": 312850,
@@ -72,7 +62,7 @@
       "airingAt": 1797942300,
       "popularity": 38892,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
-      "rank": 5
+      "rank": 4
     },
     {
       "id": 297903,
@@ -82,7 +72,7 @@
       "airingAt": 1797861600,
       "popularity": 27973,
       "tmdbTitle": "PSYREN",
-      "rank": 6
+      "rank": 5
     },
     {
       "id": 329096,
@@ -92,7 +82,7 @@
       "airingAt": 1797778800,
       "popularity": 7205,
       "tmdbTitle": "From Far Away",
-      "rank": 7
+      "rank": 6
     },
     {
       "id": 276288,
@@ -102,7 +92,7 @@
       "airingAt": 1797777900,
       "popularity": 4362,
       "tmdbTitle": "Hotel Inhumans",
-      "rank": 8
+      "rank": 7
     },
     {
       "id": 288588,
@@ -112,7 +102,7 @@
       "airingAt": 1797777000,
       "popularity": 32130,
       "tmdbTitle": "Full Clearing Another World Under a Goddess with Zero Believers",
-      "rank": 9
+      "rank": 8
     },
     {
       "id": 312359,
@@ -122,7 +112,7 @@
       "airingAt": 1797776100,
       "popularity": 35807,
       "tmdbTitle": "Dragon Ball Super: Beerus",
-      "rank": 10
+      "rank": 9
     },
     {
       "id": 283692,
@@ -132,7 +122,7 @@
       "airingAt": 1797769800,
       "popularity": 37731,
       "tmdbTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "rank": 11
+      "rank": 10
     },
     {
       "id": 60761,
@@ -142,7 +132,7 @@
       "airingAt": 1797755400,
       "popularity": 5606,
       "tmdbTitle": "Ace of the Diamond",
-      "rank": 12
+      "rank": 11
     },
     {
       "id": 216467,
@@ -152,7 +142,7 @@
       "airingAt": 1797753600,
       "popularity": 12453,
       "tmdbTitle": "Mission: Yozakura Family",
-      "rank": 13
+      "rank": 12
     },
     {
       "id": 207347,
@@ -162,7 +152,7 @@
       "airingAt": 1797751800,
       "popularity": 59443,
       "tmdbTitle": "Blue Box",
-      "rank": 14
+      "rank": 13
     },
     {
       "id": 283938,
@@ -172,7 +162,7 @@
       "airingAt": 1797694200,
       "popularity": 68104,
       "tmdbTitle": "Even the Student Council Has Its Holes!",
-      "rank": 15
+      "rank": 14
     },
     {
       "id": 307903,
@@ -182,7 +172,7 @@
       "airingAt": 1797691500,
       "popularity": 8445,
       "tmdbTitle": "HORROR COLLECTOR",
-      "rank": 16
+      "rank": 15
     },
     {
       "id": 301139,
@@ -192,7 +182,7 @@
       "airingAt": 1797690600,
       "popularity": 13852,
       "tmdbTitle": "#I'm Looking for a Zombie",
-      "rank": 17
+      "rank": 16
     },
     {
       "id": 73223,
@@ -202,7 +192,7 @@
       "airingAt": 1797688800,
       "popularity": 123488,
       "tmdbTitle": "Black Clover",
-      "rank": 18
+      "rank": 17
     },
     {
       "id": 324326,
@@ -212,7 +202,7 @@
       "airingAt": 1797672300,
       "popularity": 8930,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
-      "rank": 19
+      "rank": 18
     },
     {
       "id": 295420,
@@ -222,7 +212,7 @@
       "airingAt": 1797669000,
       "popularity": 21685,
       "tmdbTitle": "The Vermilion Mask",
-      "rank": 20
+      "rank": 19
     },
     {
       "id": 105009,
@@ -232,7 +222,7 @@
       "airingAt": 1797610980,
       "popularity": 44621,
       "tmdbTitle": "Tokyo Revengers",
-      "rank": 21
+      "rank": 20
     },
     {
       "id": 320909,
@@ -242,7 +232,7 @@
       "airingAt": 1797604200,
       "popularity": 72185,
       "tmdbTitle": "Firefly Wedding",
-      "rank": 22
+      "rank": 21
     },
     {
       "id": 284580,
@@ -252,7 +242,7 @@
       "airingAt": 1797600600,
       "popularity": 20383,
       "tmdbTitle": "A Certain Dark Item",
-      "rank": 23
+      "rank": 22
     },
     {
       "id": 303272,
@@ -262,7 +252,7 @@
       "airingAt": 1796827500,
       "popularity": 13661,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 24
+      "rank": 23
     },
     {
       "id": 37854,
@@ -272,7 +262,7 @@
       "airingAt": 0,
       "popularity": 779930,
       "tmdbTitle": "One Piece",
-      "rank": 25
+      "rank": 24
     }
   ]
 }
