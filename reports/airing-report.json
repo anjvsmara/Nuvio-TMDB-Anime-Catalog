@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T14:16:07.000Z",
-  "active": 37,
-  "output": 23,
-  "scheduled": 22,
+  "generatedAt": "2026-12-25T17:16:09.000Z",
+  "active": 35,
+  "output": 21,
+  "scheduled": 20,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -215,26 +215,6 @@
       "rank": 19
     },
     {
-      "id": 105009,
-      "anilistId": 178083,
-      "title": "Tokyo Revengers: War of the Three Titans Arc",
-      "episode": 12,
-      "airingAt": 1797610980,
-      "popularity": 44712,
-      "tmdbTitle": "Tokyo Revengers",
-      "rank": 20
-    },
-    {
-      "id": 320909,
-      "anilistId": 205909,
-      "title": "Firefly Wedding",
-      "episode": 11,
-      "airingAt": 1797604200,
-      "popularity": 72505,
-      "tmdbTitle": "Firefly Wedding",
-      "rank": 21
-    },
-    {
       "id": 303272,
       "anilistId": 178868,
       "title": "Magic Knight Rayearth (2026)",
@@ -242,7 +222,7 @@
       "airingAt": 1796827500,
       "popularity": 13684,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 22
+      "rank": 20
     },
     {
       "id": 37854,
@@ -252,7 +232,7 @@
       "airingAt": 0,
       "popularity": 780116,
       "tmdbTitle": "One Piece",
-      "rank": 23
+      "rank": 21
     }
   ]
 }
