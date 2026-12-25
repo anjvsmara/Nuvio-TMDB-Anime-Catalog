@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T11:16:07.000Z",
-  "active": 38,
-  "output": 24,
-  "scheduled": 23,
+  "generatedAt": "2026-12-25T14:16:07.000Z",
+  "active": 37,
+  "output": 23,
+  "scheduled": 22,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -235,16 +235,6 @@
       "rank": 21
     },
     {
-      "id": 284580,
-      "anilistId": 186742,
-      "title": "A Certain Dark Item",
-      "episode": 10,
-      "airingAt": 1797600600,
-      "popularity": 20430,
-      "tmdbTitle": "A Certain Dark Item",
-      "rank": 22
-    },
-    {
       "id": 303272,
       "anilistId": 178868,
       "title": "Magic Knight Rayearth (2026)",
@@ -252,7 +242,7 @@
       "airingAt": 1796827500,
       "popularity": 13684,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 23
+      "rank": 22
     },
     {
       "id": 37854,
@@ -262,7 +252,7 @@
       "airingAt": 0,
       "popularity": 780116,
       "tmdbTitle": "One Piece",
-      "rank": 24
+      "rank": 23
     }
   ]
 }
