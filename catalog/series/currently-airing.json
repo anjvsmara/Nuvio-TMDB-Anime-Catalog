@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:307903",
-      "type": "series",
-      "name": "HORROR COLLECTOR",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/pDVlDfr5RxSltpU2RMKV1ugAQRk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9SR35fCLp6VmuPPxRjfPQLucyU5.jpg",
-      "description": "Not all urban legends are myths. Some are real, and they’re coming to life. Fushigi roams Japan in a red hood, sealing them inside his magical notebook, with Jimmy, his human-faced dog, by his side. Each phenomenon brings him one step closer to capturing Himitsu, the girl responsible for manifesting the supernatural beings.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:324326",
       "type": "series",
       "name": "The Seven Knights of the Marronnier Kingdom",
