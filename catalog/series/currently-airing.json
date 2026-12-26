@@ -171,16 +171,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:73223",
-      "type": "series",
-      "name": "Black Clover",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-      "description": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
-      "releaseInfo": "2017"
-    },
-    {
       "id": "tmdb:303272",
       "type": "series",
       "name": "Magic Knight Rayearth",

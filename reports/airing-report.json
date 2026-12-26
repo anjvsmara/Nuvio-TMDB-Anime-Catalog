@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T11:16:05.000Z",
-  "active": 34,
-  "output": 20,
-  "scheduled": 19,
+  "generatedAt": "2026-12-26T14:16:08.000Z",
+  "active": 33,
+  "output": 19,
+  "scheduled": 18,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -195,16 +195,6 @@
       "rank": 17
     },
     {
-      "id": 73223,
-      "anilistId": 195604,
-      "title": "Black Clover Season 2",
-      "episode": 12,
-      "airingAt": 1797688800,
-      "popularity": 123997,
-      "tmdbTitle": "Black Clover",
-      "rank": 18
-    },
-    {
       "id": 303272,
       "anilistId": 178868,
       "title": "Magic Knight Rayearth (2026)",
@@ -212,7 +202,7 @@
       "airingAt": 1796827500,
       "popularity": 13696,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 19
+      "rank": 18
     },
     {
       "id": 37854,
@@ -222,7 +212,7 @@
       "airingAt": 0,
       "popularity": 780356,
       "tmdbTitle": "One Piece",
-      "rank": 20
+      "rank": 19
     }
   ]
 }
