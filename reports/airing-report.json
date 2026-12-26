@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T08:01:55.000Z",
-  "active": 35,
-  "output": 21,
-  "scheduled": 20,
+  "generatedAt": "2026-12-26T11:16:05.000Z",
+  "active": 34,
+  "output": 20,
+  "scheduled": 19,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -25,14 +25,24 @@
   ],
   "rows": [
     {
+      "id": 324326,
+      "anilistId": 212799,
+      "title": "The Seven Knights of the Marronnier Kingdom",
+      "episode": 12,
+      "airingAt": 1798277100,
+      "popularity": 8992,
+      "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
+      "rank": 1
+    },
+    {
       "id": 117061,
       "anilistId": 152677,
       "title": "The Detective Is Already Dead Season 2",
       "episode": 12,
       "airingAt": 1798029000,
-      "popularity": 29173,
+      "popularity": 29218,
       "tmdbTitle": "The Detective Is Already Dead",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": 285710,
@@ -40,9 +50,9 @@
       "title": "Suikoden",
       "episode": 12,
       "airingAt": 1797949800,
-      "popularity": 8795,
+      "popularity": 8808,
       "tmdbTitle": "Suikoden: The Anime",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": 316551,
@@ -50,9 +60,9 @@
       "title": "Battle Spirits [Re] Zekkai No Ku",
       "episode": 11,
       "airingAt": 1797948000,
-      "popularity": 2257,
+      "popularity": 2264,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 312850,
@@ -60,9 +70,9 @@
       "title": "Nia Liston: The Merciless Maiden",
       "episode": 12,
       "airingAt": 1797942300,
-      "popularity": 39011,
+      "popularity": 39159,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 297903,
@@ -70,9 +80,9 @@
       "title": "PSYREN",
       "episode": 9,
       "airingAt": 1797861600,
-      "popularity": 28046,
+      "popularity": 28109,
       "tmdbTitle": "PSYREN",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 329096,
@@ -80,9 +90,9 @@
       "title": "From Far Away",
       "episode": 12,
       "airingAt": 1797778800,
-      "popularity": 7213,
+      "popularity": 7225,
       "tmdbTitle": "From Far Away",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 276288,
@@ -90,9 +100,9 @@
       "title": "HOTEL INHUMANS Season 2",
       "episode": 12,
       "airingAt": 1797777900,
-      "popularity": 4369,
+      "popularity": 4371,
       "tmdbTitle": "Hotel Inhumans",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 288588,
@@ -100,9 +110,9 @@
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "episode": 11,
       "airingAt": 1797777000,
-      "popularity": 32274,
+      "popularity": 32410,
       "tmdbTitle": "Full Clearing Another World Under a Goddess with Zero Believers",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 312359,
@@ -110,9 +120,9 @@
       "title": "Dragon Ball Super: Beerus",
       "episode": 11,
       "airingAt": 1797776100,
-      "popularity": 35882,
+      "popularity": 35960,
       "tmdbTitle": "Dragon Ball Super: Beerus",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 283692,
@@ -120,9 +130,9 @@
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "episode": 12,
       "airingAt": 1797769800,
-      "popularity": 37863,
+      "popularity": 37991,
       "tmdbTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 60761,
@@ -130,9 +140,9 @@
       "title": "Ace of the Diamond act II -Second Season-",
       "episode": 11,
       "airingAt": 1797755400,
-      "popularity": 5619,
+      "popularity": 5637,
       "tmdbTitle": "Ace of the Diamond",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 216467,
@@ -140,9 +150,9 @@
       "title": "Mission: Yozakura Family Season 2 Part 2",
       "episode": 11,
       "airingAt": 1797753600,
-      "popularity": 12479,
+      "popularity": 12509,
       "tmdbTitle": "Mission: Yozakura Family",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 207347,
@@ -150,9 +160,9 @@
       "title": "Blue Box Season 2",
       "episode": 11,
       "airingAt": 1797751800,
-      "popularity": 59578,
+      "popularity": 59698,
       "tmdbTitle": "Blue Box",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 283938,
@@ -160,9 +170,9 @@
       "title": "Even the Student Council Has Its Holes!",
       "episode": 11,
       "airingAt": 1797694200,
-      "popularity": 68347,
+      "popularity": 68632,
       "tmdbTitle": "Even the Student Council Has Its Holes!",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 307903,
@@ -170,9 +180,9 @@
       "title": "HORROR COLLECTOR",
       "episode": 11,
       "airingAt": 1797691500,
-      "popularity": 8451,
+      "popularity": 8465,
       "tmdbTitle": "HORROR COLLECTOR",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 301139,
@@ -180,9 +190,9 @@
       "title": "#I'm Looking For a Zombie",
       "episode": 11,
       "airingAt": 1797690600,
-      "popularity": 13885,
+      "popularity": 13905,
       "tmdbTitle": "#I'm Looking for a Zombie",
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 73223,
@@ -190,29 +200,9 @@
       "title": "Black Clover Season 2",
       "episode": 12,
       "airingAt": 1797688800,
-      "popularity": 123727,
+      "popularity": 123997,
       "tmdbTitle": "Black Clover",
-      "rank": 17
-    },
-    {
-      "id": 324326,
-      "anilistId": 212799,
-      "title": "The Seven Knights of the Marronnier Kingdom",
-      "episode": 11,
-      "airingAt": 1797672300,
-      "popularity": 8957,
-      "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
       "rank": 18
-    },
-    {
-      "id": 295420,
-      "anilistId": 195571,
-      "title": "The Vermilion Mask",
-      "episode": 11,
-      "airingAt": 1797669000,
-      "popularity": 21731,
-      "tmdbTitle": "The Vermilion Mask",
-      "rank": 19
     },
     {
       "id": 303272,
@@ -220,9 +210,9 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": 10,
       "airingAt": 1796827500,
-      "popularity": 13684,
+      "popularity": 13696,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 20
+      "rank": 19
     },
     {
       "id": 37854,
@@ -230,9 +220,9 @@
       "title": "ONE PIECE",
       "episode": null,
       "airingAt": 0,
-      "popularity": 780116,
+      "popularity": 780356,
       "tmdbTitle": "One Piece",
-      "rank": 21
+      "rank": 20
     }
   ]
 }
