@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T14:16:08.000Z",
-  "active": 33,
-  "output": 19,
-  "scheduled": 18,
+  "generatedAt": "2026-12-26T16:45:39.000Z",
+  "active": 31,
+  "output": 17,
+  "scheduled": 16,
   "missing": [],
   "ambiguous": [],
   "excluded": [
@@ -25,6 +25,16 @@
   ],
   "rows": [
     {
+      "id": 307903,
+      "anilistId": 203473,
+      "title": "HORROR COLLECTOR",
+      "episode": 12,
+      "airingAt": 1798296300,
+      "popularity": 8465,
+      "tmdbTitle": "HORROR COLLECTOR",
+      "rank": 1
+    },
+    {
       "id": 324326,
       "anilistId": 212799,
       "title": "The Seven Knights of the Marronnier Kingdom",
@@ -32,7 +42,7 @@
       "airingAt": 1798277100,
       "popularity": 8992,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": 117061,
@@ -42,7 +52,7 @@
       "airingAt": 1798029000,
       "popularity": 29218,
       "tmdbTitle": "The Detective Is Already Dead",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": 285710,
@@ -52,7 +62,7 @@
       "airingAt": 1797949800,
       "popularity": 8808,
       "tmdbTitle": "Suikoden: The Anime",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 316551,
@@ -62,7 +72,7 @@
       "airingAt": 1797948000,
       "popularity": 2264,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 312850,
@@ -72,7 +82,7 @@
       "airingAt": 1797942300,
       "popularity": 39159,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 297903,
@@ -82,7 +92,7 @@
       "airingAt": 1797861600,
       "popularity": 28109,
       "tmdbTitle": "PSYREN",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 329096,
@@ -92,7 +102,7 @@
       "airingAt": 1797778800,
       "popularity": 7225,
       "tmdbTitle": "From Far Away",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 276288,
@@ -102,7 +112,7 @@
       "airingAt": 1797777900,
       "popularity": 4371,
       "tmdbTitle": "Hotel Inhumans",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 288588,
@@ -112,7 +122,7 @@
       "airingAt": 1797777000,
       "popularity": 32410,
       "tmdbTitle": "Full Clearing Another World Under a Goddess with Zero Believers",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 312359,
@@ -122,7 +132,7 @@
       "airingAt": 1797776100,
       "popularity": 35960,
       "tmdbTitle": "Dragon Ball Super: Beerus",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 283692,
@@ -132,7 +142,7 @@
       "airingAt": 1797769800,
       "popularity": 37991,
       "tmdbTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 60761,
@@ -142,7 +152,7 @@
       "airingAt": 1797755400,
       "popularity": 5637,
       "tmdbTitle": "Ace of the Diamond",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 216467,
@@ -152,7 +162,7 @@
       "airingAt": 1797753600,
       "popularity": 12509,
       "tmdbTitle": "Mission: Yozakura Family",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 207347,
@@ -162,37 +172,7 @@
       "airingAt": 1797751800,
       "popularity": 59698,
       "tmdbTitle": "Blue Box",
-      "rank": 14
-    },
-    {
-      "id": 283938,
-      "anilistId": 191656,
-      "title": "Even the Student Council Has Its Holes!",
-      "episode": 11,
-      "airingAt": 1797694200,
-      "popularity": 68632,
-      "tmdbTitle": "Even the Student Council Has Its Holes!",
       "rank": 15
-    },
-    {
-      "id": 307903,
-      "anilistId": 203473,
-      "title": "HORROR COLLECTOR",
-      "episode": 11,
-      "airingAt": 1797691500,
-      "popularity": 8465,
-      "tmdbTitle": "HORROR COLLECTOR",
-      "rank": 16
-    },
-    {
-      "id": 301139,
-      "anilistId": 199007,
-      "title": "#I'm Looking For a Zombie",
-      "episode": 11,
-      "airingAt": 1797690600,
-      "popularity": 13905,
-      "tmdbTitle": "#I'm Looking for a Zombie",
-      "rank": 17
     },
     {
       "id": 303272,
@@ -202,7 +182,7 @@
       "airingAt": 1796827500,
       "popularity": 13696,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 18
+      "rank": 16
     },
     {
       "id": 37854,
@@ -212,7 +192,7 @@
       "airingAt": 0,
       "popularity": 780356,
       "tmdbTitle": "One Piece",
-      "rank": 19
+      "rank": 17
     }
   ]
 }
