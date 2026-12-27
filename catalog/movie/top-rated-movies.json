@@ -5,8 +5,8 @@
       "type": "movie",
       "name": "Chainsaw Man - The Movie: Reze Arc",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
       "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
       "releaseInfo": "2025"
     },
@@ -95,8 +95,8 @@
       "type": "movie",
       "name": "Look Back",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/4f2EcNkp1Mvp9wE5w7HKxcmACWg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2okfik8YwzSfdETpT5cUClSiGFO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/AgBNLcHFEXCRFZuKv0H8RWMxNAJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1MzBCKjwDyQg2Cu8XJR8Ox59sWY.jpg",
       "description": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
       "releaseInfo": "2024"
     },
@@ -136,7 +136,7 @@
       "name": "Perfect Blue",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wqNks7mG1SR8FXQyFnoCW9WksP8.jpg",
       "description": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia.",
       "releaseInfo": "1998"
     },
@@ -226,7 +226,7 @@
       "name": "Wolf Children",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/vHMvBkr42Gh3OORcnmfCFfqJ1E.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oMqgJMCaNIqeJtilc71D4nRqdmt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Aa7iOVpdLgtwwtKXN6AfBQ57iHj.jpg",
       "description": "After her werewolf lover unexpectedly dies in an accident, a woman must find a way to raise the son and daughter that she had with him. However, their inheritance of their father's traits prove to be a challenge for her.",
       "releaseInfo": "2012"
     },
@@ -506,7 +506,7 @@
       "name": "SPY x FAMILY CODE: White",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/xlIQf4y9eB14iYzNN142tROIWON.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zVDJ4cRgSpHlILSm7kGiklHQ6O7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/18LFBhs0ZUM68BscioitOxr3HQ5.jpg",
       "description": "While under the guise of taking his family on a weekend winter getaway, Loid's attempt to make progress on his current mission Operation Strix proves difficult when Anya mistakenly gets involved and triggers events that threaten world peace.",
       "releaseInfo": "2023"
     },
@@ -633,7 +633,7 @@
     {
       "id": "tmdb:460399",
       "type": "movie",
-      "name": "Love, Chunibyo & Other Delusions! Take On Me",
+      "name": "Love, Chunibyo & Other Delusions! Take on Me",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/kGceYWj3oKCfEiMdaYbwovgvOnY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m5DxRZhJO7aluDyHW40M8cEBZAv.jpg",
@@ -709,16 +709,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/uQL0xJ7zDE7pHUpidQv7IdPBfgj.jpg",
       "description": "Six months after the events of Magical Girl Lyrical Nanoha: The Movie 1st, Fate has returned to Uminari City with Lindy as her legal guardian and is living the life of a normal elementary schoolgirl along with Nanoha and her friends. The reunion between the two new-found friends is cut short, however, when they are assaulted by four ancient magic users who identify themselves as the Wolkenritter. As the motives behind the actions of the Wolkenritter become clear, Nanoha and Fate find themselves in a race against time to stop the reactivation of a highly dangerous artifact known as the Book of Darkness.",
       "releaseInfo": "2012"
-    },
-    {
-      "id": "tmdb:903939",
-      "type": "movie",
-      "name": "Detective Conan: The Bride of Halloween",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/zfsLhI6yAHH9pdhY6EConmUCumX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ypxG3qTIUSYKvobIZzvkoWR0aCt.jpg",
-      "description": "Shibuya, Tokyo, is bustling with the Halloween season. A wedding is being held at Shibuya Hikarie, where Detective Miwako Sato of the Metropolitan Police Department is dressed in a wedding dress. While Conan and the other invited guests are watching, an assailant suddenly bursts in, and Detective Wataru Takagi, who was trying to protect Sato, is injured. Takagi survived and the situation was settled, but in Sato's eyes, the image of the grim reaper that she had seen when Detective Matsuda, the man she had been in love with, had been killed in a series of bombings three years ago, overlapped with Takagi's.",
-      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:808604",
@@ -841,6 +831,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:903939",
+      "type": "movie",
+      "name": "Detective Conan: The Bride of Halloween",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zfsLhI6yAHH9pdhY6EConmUCumX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ypxG3qTIUSYKvobIZzvkoWR0aCt.jpg",
+      "description": "Shibuya, Tokyo, is bustling with the Halloween season. A wedding is being held at Shibuya Hikarie, where Detective Miwako Sato of the Metropolitan Police Department is dressed in a wedding dress. While Conan and the other invited guests are watching, an assailant suddenly bursts in, and Detective Wataru Takagi, who was trying to protect Sato, is injured. Takagi survived and the situation was settled, but in Sato's eyes, the image of the grim reaper that she had seen when Detective Matsuda, the man she had been in love with, had been killed in a series of bombings three years ago, overlapped with Takagi's.",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tmdb:726550",
       "type": "movie",
       "name": "Aria the Crepuscolo",
@@ -961,16 +961,6 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:44729",
-      "type": "movie",
-      "name": "One Piece: Baron Omatsuri and the Secret Island",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ueIR4LM4k8eKhSB8gGT9NMhCwGW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xGJBLsiY0quc2pOcCH1MdnF5P8.jpg",
-      "description": "The Straw Hats visit a recreational island, run by Baron Omatsuri, who asks them to complete a series of ordeals if they wish to stay on the island. Luffy accepts and the Straw Hats work together to complete them, but as the island's mysteries unfold, their lives and friendships are put to the test. It's up to Luffy to stop the Baron's plot and keep his crew together.",
-      "releaseInfo": "2005"
-    },
-    {
       "id": "tmdb:1014505",
       "type": "movie",
       "name": "OVERLORD: The Sacred Kingdom",
@@ -979,6 +969,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/hkJhGayONXn96CqIRM9GhWKnlCf.jpg",
       "description": "Facing possible annihilation by the Demon Emperor's demi-human army, the Sacred Kingdom reluctantly seeks aid from the feared, undead Sorcerer King Ainz.",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:44729",
+      "type": "movie",
+      "name": "One Piece: Baron Omatsuri and the Secret Island",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ueIR4LM4k8eKhSB8gGT9NMhCwGW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xGJBLsiY0quc2pOcCH1MdnF5P8.jpg",
+      "description": "The Straw Hats visit a recreational island, run by Baron Omatsuri, who asks them to complete a series of ordeals if they wish to stay on the island. Luffy accepts and the Straw Hats work together to complete them, but as the island's mysteries unfold, their lives and friendships are put to the test. It's up to Luffy to stop the Baron's plot and keep his crew together.",
+      "releaseInfo": "2005"
     },
     {
       "id": "tmdb:685274",
@@ -1231,16 +1231,6 @@
       "releaseInfo": "2019"
     },
     {
-      "id": "tmdb:645439",
-      "type": "movie",
-      "name": "Revue Starlight: Rondo Rondo Rondo",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/aThbMkFyjAwT0CQreu9sxSkiBcv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b22fc5hsaRqT8KPHoEnCkP1zvZ4.jpg",
-      "description": "The franchise centers on \"Starlight,\" a dance and dance troupe beloved the world over. Karen and Hikari promised each other when they were little that one day they would perform together on that stage. Time passes and now they are both 16 years old. Karen is very excited about the dance lessons she takes every day, keeping her promise close to her heart. Hikari changed schools and now lives far away from Karen. But the gears of fate bring them together again, destined to meet again. The two, along with other hopefuls, will compete in a mysterious audition to become part of this great company.",
-      "releaseInfo": "2020"
-    },
-    {
       "id": "tmdb:1598785",
       "type": "movie",
       "name": "Milky☆Subway: The Galactic Limited Express - the Movie",
@@ -1441,6 +1431,16 @@
       "releaseInfo": "2021"
     },
     {
+      "id": "tmdb:645439",
+      "type": "movie",
+      "name": "Revue Starlight: Rondo Rondo Rondo",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/aThbMkFyjAwT0CQreu9sxSkiBcv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b22fc5hsaRqT8KPHoEnCkP1zvZ4.jpg",
+      "description": "The franchise centers on \"Starlight,\" a dance and dance troupe beloved the world over. Karen and Hikari promised each other when they were little that one day they would perform together on that stage. Time passes and now they are both 16 years old. Karen is very excited about the dance lessons she takes every day, keeping her promise close to her heart. Hikari changed schools and now lives far away from Karen. But the gears of fate bring them together again, destined to meet again. The two, along with other hopefuls, will compete in a mysterious audition to become part of this great company.",
+      "releaseInfo": "2020"
+    },
+    {
       "id": "tmdb:1542877",
       "type": "movie",
       "name": "Assassination Classroom the Movie: Our Time",
@@ -1525,20 +1525,10 @@
       "type": "movie",
       "name": "Sing a Bit of Harmony",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/fKUsPOcpFQpdZYsmro4bVAonp93.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5N9a7bkt3cldZps5Zal3lN4dgy7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2hkyfxdJkBRR75msNs6V7Y9hd8k.jpg",
       "description": "Satomi is fine being alone until an AI named Shion joins her class with a song and a promise to make her happy. While Shion’s musical numbers and princess gowns don’t quite pass as human, her antics bring Satomi closer to four other classmates. Together, they make memories worth saving, but even our most precious data can be erased.",
       "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:122583",
-      "type": "movie",
-      "name": "Detective Conan: The Eleventh Striker",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/9wUk85WRQrAxTOgxjdPwrmVQ2Se.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3O9mTh4gtFe4hBE4xNMdjQDkZ7.jpg",
-      "description": "Kogoro's detective agency receives a mysterious phone call. Someone on the other end warns about a bomb and leaves behind a code, which if Conan can decipher the riddle, he can stop the bomb. An adventure begins for Conan and the Detective Boys, taking place at a soccer match between Hideo Akagi of the Tokyo Spirits and Ryusuke Higo of Big Osaka.",
-      "releaseInfo": "2012"
     },
     {
       "id": "tmdb:41066",
@@ -1569,6 +1559,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/a68COsb7PvpEUIBa9vA3mvZMS3I.jpg",
       "description": "Welcome to the Hokkyoku Department Store! This unusual shop caters exclusively to animals, furry and feathered alike. Akino is a new concierge in training and she's quickly realizing the high demands of her customers—especially those on the extinct species list. From a sea mink searching for a special gift to a laughing owl looking to please his wife, can she fulfill every request?",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:547912",
+      "type": "movie",
+      "name": "Magical Girl Lyrical Nanoha: Detonation",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fnt35Jce9OZGzryi8bMxI9P1cJP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iNN28X86F0GhlyWWaKLzILf0hPE.jpg",
+      "description": "As the conflict that began in Magical Girl Lyrical Nanoha: Reflection continues to escalate, Nanoha and her allies soon find out the troubled history between Iris and Yuri, which is related to the tragedy of Eltoria's \"Planet Reclamation Committee\".",
+      "releaseInfo": "2018"
     },
     {
       "id": "tmdb:693853",
@@ -1631,16 +1631,6 @@
       "releaseInfo": "2017"
     },
     {
-      "id": "tmdb:433422",
-      "type": "movie",
-      "name": "Fairy Tail: Dragon Cry",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/9SJFMVWiuJV55yLbPpWhHZ9MgHn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7IMcSsxWfHkO0mdYMU2NcwLmgD1.jpg",
-      "description": "Dragon Cry is a magical artifact of deadly power, formed into a staff by the fury and despair of dragons long gone. Now, this power has been stolen from the hands of the Fiore kingdom by the nefarious traitor Zash Caine, who flees with it to the small island nation of Stella. Frightened that the power has fallen into the wrong hands, the King of Fiore hastily sends Fairy Tail to retrieve the staff. But this task proves frightening as a shadowy secret lies in the heart of the kingdom of Stella. Dragon Cry follows their story as they muster up all their strength to recover the stolen staff and save both kingdoms.",
-      "releaseInfo": "2017"
-    },
-    {
       "id": "tmdb:73245",
       "type": "movie",
       "name": "Bleach the Movie: Hell Verse",
@@ -1649,6 +1639,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/nuQSpGRKJkxnLOMWzZD8UZ6E92B.jpg",
       "description": "Hell – A place where beings that have committed mortal sins during their lifetime are sent. It is a realm where even Soul Reapers are forbidden to interfere. When a group of vicious Sinners plot to escape from this eternal prison, they discover that Substitute Soul Reaper Ichigo Kurosaki is the key to their freedom.",
       "releaseInfo": "2010"
+    },
+    {
+      "id": "tmdb:433422",
+      "type": "movie",
+      "name": "Fairy Tail: Dragon Cry",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9SJFMVWiuJV55yLbPpWhHZ9MgHn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7IMcSsxWfHkO0mdYMU2NcwLmgD1.jpg",
+      "description": "Dragon Cry is a magical artifact of deadly power, formed into a staff by the fury and despair of dragons long gone. Now, this power has been stolen from the hands of the Fiore kingdom by the nefarious traitor Zash Caine, who flees with it to the small island nation of Stella. Frightened that the power has fallen into the wrong hands, the King of Fiore hastily sends Fairy Tail to retrieve the staff. But this task proves frightening as a shadowy secret lies in the heart of the kingdom of Stella. Dragon Cry follows their story as they muster up all their strength to recover the stolen staff and save both kingdoms.",
+      "releaseInfo": "2017"
     },
     {
       "id": "tmdb:874743",
@@ -1691,12 +1691,22 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:122583",
+      "type": "movie",
+      "name": "Detective Conan: The Eleventh Striker",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9wUk85WRQrAxTOgxjdPwrmVQ2Se.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3O9mTh4gtFe4hBE4xNMdjQDkZ7.jpg",
+      "description": "Kogoro's detective agency receives a mysterious phone call. Someone on the other end warns about a bomb and leaves behind a code, which if Conan can decipher the riddle, he can stop the bomb. An adventure begins for Conan and the Detective Boys, taking place at a soccer match between Hideo Akagi of the Tokyo Spirits and Ryusuke Higo of Big Osaka.",
+      "releaseInfo": "2012"
+    },
+    {
       "id": "tmdb:14087",
       "type": "movie",
       "name": "Barefoot Gen",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/kVqQToQ47e27b9uoryttWgTPiik.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bWui2Vgxp4f3REKQZcwwWAA5Pd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iql29GYQmrAxcsOLOO8a9vJJg5K.jpg",
       "description": "A story about the effect of the atomic bombing of Hiroshima on a boy's life and the lives of the Japanese people.",
       "releaseInfo": "1983"
     },
@@ -1749,16 +1759,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/pAsOHBxDazz9BTqigU0pRg2PkoG.jpg",
       "description": "Three decades after the great war between the humans and the Zentradi, the U.N. government is developing new technologies to use in their transforming fighter aircraft by running tests on the colony planet Eden. Military test pilots and former childhood friends, loose cannon Isamu Alva Dyson and the Zentradi mixed race Guld Goa Bowman, are selected to each pilot a new aircraft (Shinsei Industries' YF-19 & General Galaxy's YF-21) for Project Super Nova, to choose the newest successor to the VF-11 Thunderbolt variable fighter which is currently still in use by the U.N. Spacy military forces. Their own personal grudges end up disrupting the tests, and begin to wreak havoc on the program.",
       "releaseInfo": "1995"
-    },
-    {
-      "id": "tmdb:547912",
-      "type": "movie",
-      "name": "Magical Girl Lyrical Nanoha: Detonation",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/fnt35Jce9OZGzryi8bMxI9P1cJP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iNN28X86F0GhlyWWaKLzILf0hPE.jpg",
-      "description": "As the conflict that began in Magical Girl Lyrical Nanoha: Reflection continues to escalate, Nanoha and her allies soon find out the troubled history between Iris and Yuri, which is related to the tragedy of Eltoria's \"Planet Reclamation Committee\".",
-      "releaseInfo": "2018"
     },
     {
       "id": "tmdb:48661",

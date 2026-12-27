@@ -65,7 +65,7 @@
       "type": "series",
       "name": "Steins;Gate",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/96R4bV7dB8ramaWceNKsxvJgCUd.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cBDp3fzX7HhoPxGvKjDrjIwYWJC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/36Ech63X2KU8JUXIBAo167kIC2k.jpg",
       "description": "A group of friends have customized their microwave so that it can send text messages to the past. As they perform different experiments, an organization named SERN who has been doing their own research on time travel tracks them down and now the characters have to find a way to avoid being captured by them.",
       "releaseInfo": "2011"
@@ -186,7 +186,7 @@
       "name": "One Piece",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
       "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
       "releaseInfo": "1999"
     },
@@ -227,7 +227,7 @@
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/Af4tZ3eKjKWXG4vfiQ8R1NJomAP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/riRJGnbb18zVBEXpov8GJKnBczj.jpg",
-      "description": "Hitori Gotoh, a shy, awkward, and lonely high school student dreams of being in a band despite her doubts and worries, but when she is recruited to be the guitarist of a group looking to make it big, she realises her dream may be able to be fulfilled and come true.",
+      "description": "Hitori Gotoh, nicknamed \"Bocchi-chan,\" is an extremely shy, introverted girl who starts every conversation with \"Ah...\" Hoping to join a band where even someone like her could shine, she picks up the guitar. Because she has no friends, though, she spends middle school practicing alone for six hours a day. She gets good enough to upload guitar videos online as \"guitarhero\" and daydreams about starring in a cultural festival gig. Before she knows it, she has entered high school without any bandmates or a single friend. She is one step away from becoming a shut-in when Nijika Ijichi, the drummer of Kessoku Band, approaches her one day. From there, Hitori's everyday life begins to change, little by little.",
       "releaseInfo": "2022"
     },
     {
@@ -296,7 +296,7 @@
       "name": "JUJUTSU KAISEN",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qpin8cASXEVtwhzNsprHYFiOAGk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
       "description": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
       "releaseInfo": "2020"
     },
@@ -389,6 +389,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/kCqOvdTazSJYorYTZMJUrbzcdxW.jpg",
       "description": "Unbeknownst to those around her, the staggering potential of this ashen-haired “Beast” will soon catapult her to the national stage—and down the path of a legend.",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:283428",
+      "type": "series",
+      "name": "The Ramparts of Ice",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:46437",
@@ -711,14 +721,14 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:283428",
+      "id": "tmdb:126437",
       "type": "series",
-      "name": "The Ramparts of Ice",
+      "name": "Aoashi",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
-      "releaseInfo": "2026"
+      "poster": "https://image.tmdb.org/t/p/w500/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+      "description": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
+      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:83097",
@@ -776,7 +786,7 @@
       "name": "Assassination Classroom",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/62pIwEsYX2dtlyMJjDSM6zpDTU2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8RCV0YwnmtG0VRX1fZwvFn5e6yv.jpg",
       "description": "The students of Class 3-E have a mission: kill their teacher before graduation. He has already destroyed the moon, and has promised to destroy the Earth if he can not be killed within a year. But how can this class of misfits kill a tentacled monster, capable of reaching Mach 20 speed, who may be the best teacher any of them have ever had?",
       "releaseInfo": "2015"
     },
@@ -1011,6 +1021,16 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tmdb:60761",
+      "type": "series",
+      "name": "Ace of the Diamond",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wh9dA4w0iUMVpY7htFSiLDhLTYJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
+      "description": "Scouted for his potential, brash left-handed pitcher Eijun Sawamura joins baseball powerhouse Seido High to become the undisputed ace of the team.",
+      "releaseInfo": "2013"
+    },
+    {
       "id": "tmdb:63926",
       "type": "series",
       "name": "One-Punch Man",
@@ -1231,16 +1251,6 @@
       "releaseInfo": "2010"
     },
     {
-      "id": "tmdb:30983",
-      "type": "series",
-      "name": "Detective Conan",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
-      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
-      "releaseInfo": "1996"
-    },
-    {
       "id": "tmdb:82739",
       "type": "series",
       "name": "Rascal Does Not Dream of Bunny Girl Senpai",
@@ -1299,16 +1309,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/o5P2aI2MKuMYZIP5YO3ahVMBaOh.jpg",
       "description": "Space Dandy is a dandy in space! This dreamy adventurer with a to-die-for pompadour travels across the galaxy in search of aliens no one has ever laid eyes on. Each new species he discovers earns him a hefty reward, but this dandy has to be quick on his feet because it’s first come – first served! Accompanied by his sidekicks, a rundown robot named QT and Meow the cat-looking space alien, Dandy bravely explores unknown worlds inhabited by a variety aliens. Join the best dressed alien hunter in all of space and time as he embarks on an adventure that ends at the edge of the universe!",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:60761",
-      "type": "series",
-      "name": "Ace of the Diamond",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/wh9dA4w0iUMVpY7htFSiLDhLTYJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
-      "description": "Scouted for his potential, brash left-handed pitcher Eijun Sawamura joins baseball powerhouse Seido High to become the undisputed ace of the team.",
-      "releaseInfo": "2013"
     },
     {
       "id": "tmdb:61628",
@@ -1379,16 +1379,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/ks0KMwgv05PLZW95H8u1zji9BC5.jpg",
       "description": "Honda Goro the son of a famous baseball player loves nothing more than baseball itself. His biggest dream is to show his father that he can become the best pitcher in the world despite all the hardships he had to endure he keeps on running towards his goal at full speed.",
       "releaseInfo": "2004"
-    },
-    {
-      "id": "tmdb:126437",
-      "type": "series",
-      "name": "Aoashi",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-      "description": "Ashito Aoi is a young, aspiring soccer player from a backwater town in Japan. His hopes of getting into a high school with a good soccer club are dashed when he causes an incident during a critical match for his team, which results in their loss and elimination from the tournament. Nevertheless, he catches the eye of someone important who happened to be visiting from Tokyo. How will things turn out for Ashito?",
-      "releaseInfo": "2022"
     },
     {
       "id": "tmdb:65249",
@@ -1671,6 +1661,16 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tmdb:30983",
+      "type": "series",
+      "name": "Detective Conan",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+      "description": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+      "releaseInfo": "1996"
+    },
+    {
       "id": "tmdb:30977",
       "type": "series",
       "name": "A Certain Scientific Railgun",
@@ -1865,7 +1865,7 @@
       "type": "series",
       "name": "Serial Experiments Lain",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3MQo7PPuntw8GaZrsBPZcJLJity.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/93M6d0pAqVQySKrp43LfBYDTvZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nSyGCMkmahgCeMdfKFqfz9pJ2LQ.jpg",
       "description": "Lain—driven by the abrupt suicide of a classmate—logs on to the Wired and promptly loses herself in a twisted mass of hallucinations, memories, and interconnected-psyches.",
       "releaseInfo": "1998"
@@ -1921,16 +1921,6 @@
       "releaseInfo": "2006"
     },
     {
-      "id": "tmdb:53052",
-      "type": "series",
-      "name": "From the New World",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ywghUXAMWJ2uY43bPUgRCPnusJF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xuBJ149u5JBaguceowuEf0so1y8.jpg",
-      "description": "Born into a world 1000 years in our future, Saki and her friends live in utopia. Not only is their idyllic community overflowing with resources, but technology is obsolete, thanks to a magical power that grants the ability to materialize anything. However, when Saki discovers a lost artifact, the facade is shattered! Faced with a startling truth about their town, Saki and her companions face dangers they never knew existed, and their choices may change the fate of everyone.",
-      "releaseInfo": "2012"
-    },
-    {
       "id": "tmdb:241535",
       "type": "series",
       "name": "Makeine: Too Many Losing Heroines!",
@@ -1939,6 +1929,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/7mjnk0QfutRJgHKpz9yyyqI62wo.jpg",
       "description": "Meet the girls on the losing side of romance! First is Anna Yanami, the girl-next-door type who can’t say no to delicious food. Then there’s Lemon Yakishio, a beautiful and spirited athlete. Last but not least is Chika Komari, the cute yet shy heroine with gentle charm. Together, they navigate awkward setbacks hoping to finally find love!",
       "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:53052",
+      "type": "series",
+      "name": "From the New World",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ywghUXAMWJ2uY43bPUgRCPnusJF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xuBJ149u5JBaguceowuEf0so1y8.jpg",
+      "description": "Born into a world 1000 years in our future, Saki and her friends live in utopia. Not only is their idyllic community overflowing with resources, but technology is obsolete, thanks to a magical power that grants the ability to materialize anything. However, when Saki discovers a lost artifact, the facade is shattered! Faced with a startling truth about their town, Saki and her companions face dangers they never knew existed, and their choices may change the fate of everyone.",
+      "releaseInfo": "2012"
     },
     {
       "id": "tmdb:249907",
