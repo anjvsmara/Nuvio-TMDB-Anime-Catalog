@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T14:16:09.000Z",
-  "active": 27,
-  "output": 12,
-  "scheduled": 11,
+  "generatedAt": "2026-12-27T17:16:08.000Z",
+  "active": 26,
+  "output": 11,
+  "scheduled": 10,
   "missing": [
     {
       "anilistId": 219548,
@@ -30,6 +30,16 @@
   ],
   "rows": [
     {
+      "id": 276288,
+      "anilistId": 199426,
+      "title": "HOTEL INHUMANS Season 2",
+      "episode": 13,
+      "airingAt": 1798382700,
+      "popularity": 4381,
+      "tmdbTitle": "Hotel Inhumans",
+      "rank": 1
+    },
+    {
       "id": 312359,
       "anilistId": 206814,
       "title": "Dragon Ball Super: Beerus",
@@ -37,7 +47,7 @@
       "airingAt": 1798380900,
       "popularity": 36027,
       "tmdbTitle": "Dragon Ball Super: Beerus",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": 324326,
@@ -47,7 +57,7 @@
       "airingAt": 1798277100,
       "popularity": 9079,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": 117061,
@@ -57,7 +67,7 @@
       "airingAt": 1798029000,
       "popularity": 29256,
       "tmdbTitle": "The Detective Is Already Dead",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 285710,
@@ -67,7 +77,7 @@
       "airingAt": 1797949800,
       "popularity": 8829,
       "tmdbTitle": "Suikoden: The Anime",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 316551,
@@ -77,7 +87,7 @@
       "airingAt": 1797948000,
       "popularity": 2267,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 312850,
@@ -87,7 +97,7 @@
       "airingAt": 1797942300,
       "popularity": 39302,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 297903,
@@ -97,7 +107,7 @@
       "airingAt": 1797861600,
       "popularity": 28193,
       "tmdbTitle": "PSYREN",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 329096,
@@ -107,27 +117,7 @@
       "airingAt": 1797778800,
       "popularity": 7240,
       "tmdbTitle": "From Far Away",
-      "rank": 8
-    },
-    {
-      "id": 276288,
-      "anilistId": 199426,
-      "title": "HOTEL INHUMANS Season 2",
-      "episode": 12,
-      "airingAt": 1797777900,
-      "popularity": 4381,
-      "tmdbTitle": "Hotel Inhumans",
       "rank": 9
-    },
-    {
-      "id": 288588,
-      "anilistId": 205896,
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "episode": 11,
-      "airingAt": 1797777000,
-      "popularity": 32574,
-      "tmdbTitle": "Full Clearing Another World Under a Goddess with Zero Believers",
-      "rank": 10
     },
     {
       "id": 303272,
@@ -137,7 +127,7 @@
       "airingAt": 1796827500,
       "popularity": 13712,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 11
+      "rank": 10
     },
     {
       "id": 37854,
@@ -147,7 +137,7 @@
       "airingAt": 0,
       "popularity": 780625,
       "tmdbTitle": "One Piece",
-      "rank": 12
+      "rank": 11
     }
   ]
 }
