@@ -380,26 +380,6 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:106301",
-      "type": "series",
-      "name": "CARDFIGHT!! VANGUARD",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/arGGGiyE2CK4CJ0hPfoyR0Knkvh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1uuWlEEAZHnPX1VnwqJc7pfo2YM.jpg",
-      "description": "Third-year middle school student Yu-yu Kondo lives in Kanazawa city of the country of Kaga. Being unable to reject requests, Yu-yu often gets caught up in his sister's hobbies. When Yu-yu could no longer bear it and ran away from home, he was saved by Megumi Okura. Megumi invites Yu-yu to the Night Amusement Park \"Wonder Hill\" where her friends gather. The amusement park is where many youths of the Vanguard-centric group \"Team Blackout\" gather. And this is how Yu-yu encounters Vanguard and was drawn in by the appeal of Vanguard and the world and friends he had never seen before.",
-      "releaseInfo": "2021"
-    },
-    {
-      "id": "tmdb:276393",
-      "type": "series",
-      "name": "Tamon's B-Side",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
-      "description": "Utage Kinoshita is a high school girl who works part-time as a housekeeper. She has devoted her life to her favorite idol, Tamon Fukuhara, from the group F/ACE. Then one day, Utage ends up being assigned to Tamon’s house! There she discovers that off-stage, he is nothing like his wild idol persona. A gloomy, introverted boy with no self-confidence, Utage still finds herself falling for him anyway.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:306762",
       "type": "series",
       "name": "Love Through a Prism",
@@ -420,14 +400,14 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:254492",
+      "id": "tmdb:106301",
       "type": "series",
-      "name": "Hana-Kimi",
+      "name": "CARDFIGHT!! VANGUARD",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
-      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
-      "releaseInfo": "2026"
+      "poster": "https://image.tmdb.org/t/p/w500/arGGGiyE2CK4CJ0hPfoyR0Knkvh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1uuWlEEAZHnPX1VnwqJc7pfo2YM.jpg",
+      "description": "Third-year middle school student Yu-yu Kondo lives in Kanazawa city of the country of Kaga. Being unable to reject requests, Yu-yu often gets caught up in his sister's hobbies. When Yu-yu could no longer bear it and ran away from home, he was saved by Megumi Okura. Megumi invites Yu-yu to the Night Amusement Park \"Wonder Hill\" where her friends gather. The amusement park is where many youths of the Vanguard-centric group \"Team Blackout\" gather. And this is how Yu-yu encounters Vanguard and was drawn in by the appeal of Vanguard and the world and friends he had never seen before.",
+      "releaseInfo": "2021"
     },
     {
       "id": "tmdb:285166",
@@ -437,16 +417,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/qRvICaz6LJXz96DaYcpTjQf6QN8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1nt43fq7CKbqAJAospEo63vYXBV.jpg",
       "description": "Betrayed by his childhood friend and cast out of the Hero Party, Orhun Dura—once their loyal Enchanter—is branded by his former comrades as “a jack-of-all-trades but a master of none.” Alone, he sets out to forge a new path as a solo adventurer. His journey sparks explosive battles, deadly rivals, and unexpected allies—and he’ll rise to shatter every expectation. The ultimate solo comeback begins!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:294280",
-      "type": "series",
-      "name": "The Demon King's Daughter Is Too Kind!!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oit4HWGxF8xncV7DniAfbGUOMVP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7BDhqdsznowpcEDMQ334WAaCPcK.jpg",
-      "description": "Once feared as the ruler of all demons, Demon King Ahriman seeks to conquer the world…until he’s stopped by an unexpected force: his daughter, Dou! Too kind for chaos and too gentle for war, Dou melts the hearts of demons, humans, and even angels. Desperate to restore demon pride, Ahriman’s aide Jahi vows to train Dou to become a proper demon. But is Jahi any match for Dou’s compassion?!",
       "releaseInfo": "2026"
     },
     {
@@ -460,6 +430,16 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:254492",
+      "type": "series",
+      "name": "Hana-Kimi",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
+      "description": "Mizuki Ashiya is on a mission: disguise herself as a boy and enroll in a male boarding school to meet her idol, high jump star Izumi Sano. But after successfully infiltrating the school, she discovers he’s suddenly quit the sport! Now Mizuki must dodge suspicion, protect her cover, and somehow reach the boy she came all this way for—all while surviving the chaos of an all-boys dorm!",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:288589",
       "type": "series",
       "name": "Easygoing Territory Defense by the Optimistic Lord",
@@ -467,16 +447,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/2ctXv1LyyVad5VLToS1t2ZqSCQa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zwdmHsZIbFu9Bia6EvXMbG1lBBt.jpg",
       "description": "Reborn as a marquis’ fourth son, Van was once hailed as a genius prodigy until he’s exiled to a nameless frontier village for possessing Production Magic, a useless type of magic in this world.\n\nBut when he uses his “useless” power to craft weapons, tools, and wonders beyond imagination, the village begins to thrive! What began as exile is now the start of a new life and a world-changing adventure!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:281161",
-      "type": "series",
-      "name": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/zaZpbXyvH4M2Y6ICDuMtvVQyHwd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wThJAr5CYaLXH5qNhleCfbNrNSE.jpg",
-      "description": "Noa’s past life as a young adult villager was nothing to write home about. But now he’s reborn as the 13th prince of an empire! His stats screen reveal that he’ll grow stronger proportionately to the number of people serving under him. To gain ultimate power, he’ll do whatever it takes to make sure that those who serve him shall serve him for life!",
       "releaseInfo": "2026"
     },
     {
@@ -490,34 +460,24 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:300015",
+      "id": "tmdb:281161",
       "type": "series",
-      "name": "Ichigo Aika: Strawberry Elegy",
+      "name": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/fjKOO6PBLwLG3ViyvrIL9oZUmbU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bFdIuq0tWRSeYENCf1i3ZQWY8iF.jpg",
-      "description": "The story centers on a pair of stepsiblings. When Kōta's father gets remarried, Kōta's first impression of his new stepsister Aika is that she is beautiful, but that image is shattered pretty quickly. His new stepsister is a super sassy and foul-mouthed gyaru who behaves uncontrollably while their parents are away, making Kōta's life a living hell. However, their relationship begins to change when Aika gradually warms up to Kōta's caring older-brother nature.",
+      "poster": "https://image.tmdb.org/t/p/w500/zaZpbXyvH4M2Y6ICDuMtvVQyHwd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wThJAr5CYaLXH5qNhleCfbNrNSE.jpg",
+      "description": "Noa’s past life as a young adult villager was nothing to write home about. But now he’s reborn as the 13th prince of an empire! His stats screen reveal that he’ll grow stronger proportionately to the number of people serving under him. To gain ultimate power, he’ll do whatever it takes to make sure that those who serve him shall serve him for life!",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:310026",
+      "id": "tmdb:276393",
       "type": "series",
-      "name": "Elegy for the Henchmen: Fist of the North Star",
+      "name": "Tamon's B-Side",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/76VzGj5JENehcjWV4wK0LQKarhv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1YYy81JProstVsNynO465ilMVAx.jpg",
-      "description": "A young man named Nobu, who is looking for a job in the post-apocalyptic world, ends up tricked into joining Raoh's Army.",
+      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
+      "description": "Utage Kinoshita is a high school girl who works part-time as a housekeeper. She has devoted her life to her favorite idol, Tamon Fukuhara, from the group F/ACE. Then one day, Utage ends up being assigned to Tamon’s house! There she discovers that off-stage, he is nothing like his wild idol persona. A gloomy, introverted boy with no self-confidence, Utage still finds herself falling for him anyway.",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:284880",
-      "type": "series",
-      "name": "Duel Masters LOST",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/i7klsQKCFE9oQ66AnrBY0UGIy6j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bs3R4rcyOr7fhFMUJFjcBL6wrVh.jpg",
-      "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
-      "releaseInfo": "2024"
     },
     {
       "id": "tmdb:291414",
@@ -530,33 +490,23 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:304023",
+      "id": "tmdb:300015",
       "type": "series",
-      "name": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
+      "name": "Ichigo Aika: Strawberry Elegy",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mvh4P253MjQ9T46hfTrMy1CN6B7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vYCCqokQu4maSSDF5l586NaUDax.jpg",
-      "description": "Alba has been reincarnated as the son of an impoverished noble family. When his mother remarried into a dukedom, he was introduced to his stepbrother, Orsis, his \"favorite person\" from his previous life. “Does this mean my favorite is now my stepbrother?” he thought joyfully, But he suddenly remembers that he was the reason his beloved stepbrother lost his smile… To avoid his impending fate, and continue loving his favorite, Alba will do everything in his power to twist fate! This popular series, which has sold over 170,000 copies, brings you a warm and touching story story of a boy's reincarnated life in another world!",
+      "poster": "https://image.tmdb.org/t/p/w500/fjKOO6PBLwLG3ViyvrIL9oZUmbU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bFdIuq0tWRSeYENCf1i3ZQWY8iF.jpg",
+      "description": "The story centers on a pair of stepsiblings. When Kōta's father gets remarried, Kōta's first impression of his new stepsister Aika is that she is beautiful, but that image is shattered pretty quickly. His new stepsister is a super sassy and foul-mouthed gyaru who behaves uncontrollably while their parents are away, making Kōta's life a living hell. However, their relationship begins to change when Aika gradually warms up to Kōta's caring older-brother nature.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:309599",
+      "id": "tmdb:294280",
       "type": "series",
-      "name": "The Idolm@ster Gakuen: Story of Re;IRIS",
+      "name": "The Demon King's Daughter Is Too Kind!!",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lsBqeTrwdcohE0iySxiE1N38LSx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dloIDcCZh98KAXMdpBI3HoCDCu6.jpg",
-      "description": "The Idolm@ster Gakuen: Story of Re;IRIS is a TV broadcast adaptation and compilation of the Chapter 3 \"Re;IRIS\" story arc from the mobile game Gakuen Idolmaster.The story focus on  following the trio—who initially clashed—as they unite, choose Kotone as their leader due to her maturity, and work alongside the Producer toward their selection exams.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:308828",
-      "type": "series",
-      "name": "CHOPPER's",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ypd37d9Q89Q8l86r3D8hh8WJnIn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o2FLPhVdkjrxUUEeuGsCHk9Fjeb.jpg",
-      "description": "The mini anime will follow Chopper's daily life set in the real world.",
+      "poster": "https://image.tmdb.org/t/p/w500/oit4HWGxF8xncV7DniAfbGUOMVP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7BDhqdsznowpcEDMQ334WAaCPcK.jpg",
+      "description": "Once feared as the ruler of all demons, Demon King Ahriman seeks to conquer the world…until he’s stopped by an unexpected force: his daughter, Dou! Too kind for chaos and too gentle for war, Dou melts the hearts of demons, humans, and even angels. Desperate to restore demon pride, Ahriman’s aide Jahi vows to train Dou to become a proper demon. But is Jahi any match for Dou’s compassion?!",
       "releaseInfo": "2026"
     },
     {
@@ -580,6 +530,26 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:304023",
+      "type": "series",
+      "name": "I'll Live a Long Life to Dote on My Favorite Stepbrother!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/mvh4P253MjQ9T46hfTrMy1CN6B7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vYCCqokQu4maSSDF5l586NaUDax.jpg",
+      "description": "Alba has been reincarnated as the son of an impoverished noble family. When his mother remarried into a dukedom, he was introduced to his stepbrother, Orsis, his \"favorite person\" from his previous life. “Does this mean my favorite is now my stepbrother?” he thought joyfully, But he suddenly remembers that he was the reason his beloved stepbrother lost his smile… To avoid his impending fate, and continue loving his favorite, Alba will do everything in his power to twist fate! This popular series, which has sold over 170,000 copies, brings you a warm and touching story story of a boy's reincarnated life in another world!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:308828",
+      "type": "series",
+      "name": "CHOPPER's",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ypd37d9Q89Q8l86r3D8hh8WJnIn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o2FLPhVdkjrxUUEeuGsCHk9Fjeb.jpg",
+      "description": "The mini anime will follow Chopper's daily life set in the real world.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:312822",
       "type": "series",
       "name": "Playing Sister",
@@ -587,6 +557,36 @@
       "poster": "https://image.tmdb.org/t/p/w500/co2Klo3rcKtkALR15IP0CwOhyjM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7NiF2Fbio0TlZXznmR5zFjjiIFf.jpg",
       "description": "In the distant future, on the outskirts left behind by the rapid concentration of advanced science and technology in urban areas, lies a remote mountain village known as Kagami Village.\n\n\"Behave yourself, or a Double will come for you.\"\n\nSuch old folklore still lingers in this village.\n\nAkane Higure, a middle school student living in Kagami Village, has been eagerly awaiting the return of her older sister, Sui Higure, who is finally being discharged from the hospital after a year.\n\nHowever, not long after her sister comes home, Akane receives a single phone call.\n\n\"The girl at home with you… isn’t your sister.\"",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:310026",
+      "type": "series",
+      "name": "Elegy for the Henchmen: Fist of the North Star",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/76VzGj5JENehcjWV4wK0LQKarhv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1YYy81JProstVsNynO465ilMVAx.jpg",
+      "description": "A young man named Nobu, who is looking for a job in the post-apocalyptic world, ends up tricked into joining Raoh's Army.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:284880",
+      "type": "series",
+      "name": "Duel Masters LOST",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/i7klsQKCFE9oQ66AnrBY0UGIy6j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bs3R4rcyOr7fhFMUJFjcBL6wrVh.jpg",
+      "description": "Duel Masters LOST is an alternative take on the 2022 Duel Masters WIN anime series that explores what would have happened if the protagonist, Win Kirifuda, had been defeated and lost his memories in the process. Set in Shinjuku against the backdrop of a series of mysterious disappearances, Win's stagnant daily life begins to change with the arrival of a mysterious new transfer student named Crysta...",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tmdb:309599",
+      "type": "series",
+      "name": "The Idolm@ster Gakuen: Story of Re;IRIS",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/lsBqeTrwdcohE0iySxiE1N38LSx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dloIDcCZh98KAXMdpBI3HoCDCu6.jpg",
+      "description": "The Idolm@ster Gakuen: Story of Re;IRIS is a TV broadcast adaptation and compilation of the Chapter 3 \"Re;IRIS\" story arc from the mobile game Gakuen Idolmaster.The story focus on  following the trio—who initially clashed—as they unite, choose Kotone as their leader due to her maturity, and work alongside the Producer toward their selection exams.",
       "releaseInfo": "2026"
     },
     {

@@ -146,7 +146,7 @@
       "name": "From Old Country Bumpkin to Master Swordsman",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/ujQp5egkJOkDHx4TehlgHePFcRv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sEagMcuLL3beaHc3ToiZicMuYSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rBjp68y8Su2KTMH8TiPKnLJawKm.jpg",
       "description": "Beryl Gardenant, a middle-aged swordsman running a dojo in the backwaters, lives a quiet life, until Allucia, former student and Commander of the Royal Order of Knights, appears! Beryl’s life is about to change dramatically! City life. Old students. New friends and formidable foes. It’s all too much. But after years of training, he has mad skills, and he’s been dubbed “the backwater swordmaster.”",
       "releaseInfo": "2025"
     },
@@ -321,16 +321,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:315054",
-      "type": "series",
-      "name": "The Duke's Son Claims He Won't Love Me Yet Showers Me with Adoration",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5b1N0m30WUmRtjZEs0UWjllVvhA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fbn801LwOIQ04eFvPT2VNVAgZRc.jpg",
-      "description": "An arranged marriage. Two complete strangers. One adorable romance! When cheerful noblewoman Elsa is suddenly wed to the reserved duke-to-be Julius, neither expects their political marriage to spark something more. As awkward misunderstandings, sweet gestures, and growing feelings pile up, these newlyweds discover that falling in love might be the easiest—and hardest—part of married life.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:287028",
       "type": "series",
       "name": "Draw This, Then Die!",
@@ -338,6 +328,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/ugfkqXyGYaUH9kNSwbBHwsEbiqJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6szuXVEj9zQtsu3RyWn9SnclIgB.jpg",
       "description": "First-year high school student Ai Yasumi lives on the island of Izu Oshima and loves reading manga. But after a certain turning point, she sets her sights on creating stories of her own! As she dives into the world of manga-making, Ai faces challenges, growth, and the excitement of chasing her creative dreams. Where will her creative journey take her?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:315054",
+      "type": "series",
+      "name": "The Duke's Son Claims He Won't Love Me Yet Showers Me with Adoration",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5b1N0m30WUmRtjZEs0UWjllVvhA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fbn801LwOIQ04eFvPT2VNVAgZRc.jpg",
+      "description": "An arranged marriage. Two complete strangers. One adorable romance! When cheerful noblewoman Elsa is suddenly wed to the reserved duke-to-be Julius, neither expects their political marriage to spark something more. As awkward misunderstandings, sweet gestures, and growing feelings pile up, these newlyweds discover that falling in love might be the easiest—and hardest—part of married life.",
       "releaseInfo": "2026"
     },
     {
@@ -441,16 +441,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:326119",
-      "type": "series",
-      "name": "Thunder 3",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/sAWjEgblLSXWHMKJCKC0UYjK5AN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg",
-      "description": "Unremarkably ordinary middle schoolers, Pyontaro, Hiroshi and Tsubame, wander into an extraordinary adventure when Pyontaro's little sister goes missing.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:295840",
       "type": "series",
       "name": "Flaming Dodgeball Girl Danko",
@@ -458,6 +448,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/4xVWpYkfnVnfFtmqIcdLYGEhC1X.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xjDKg2sVGJ8gjmp7dIIqWL2iM8I.jpg",
       "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:326119",
+      "type": "series",
+      "name": "Thunder 3",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/sAWjEgblLSXWHMKJCKC0UYjK5AN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg",
+      "description": "Unremarkably ordinary middle schoolers, Pyontaro, Hiroshi and Tsubame, wander into an extraordinary adventure when Pyontaro's little sister goes missing.",
       "releaseInfo": "2026"
     },
     {
@@ -471,13 +471,33 @@
       "releaseInfo": "2013"
     },
     {
-      "id": "tmdb:302051",
+      "id": "tmdb:312020",
       "type": "series",
-      "name": "I Became a Legend After My 10 Year-Long Last Stand",
+      "name": "The World Is Dancing",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/4LaPshxWTFcBhc5ib8xOfYeD9tH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ttcHr50V6A4JNKUlkIhhLsX9c04.jpg",
-      "description": "Luck, an S-rank mage in the hero's party, makes a last stand against the Demon King to save his companions. When he finally returns victorious, ten years have passed, and the world praises him as a legendary hero who died in battle. Unable to reclaim his former life, Luck conceals his identity and begins again as \"Lock,\" an F-rank adventurer forging a future in a world that moved on without him.",
+      "poster": "https://image.tmdb.org/t/p/w500/swh5mYGuqixQYwkrfDXfOcltRcl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yAjGiVs1W5PdkNgJAc7kyVvCTqU.jpg",
+      "description": "In 1374, amid the turmoil of the Northern and Southern Courts' long running conflict, a boy named Oniyasha is born into a family of sarugaku theater performers. He spends his days in a kind of quiet gloom, haunted by a simple but persistent question: Why do people dance? Then, one day, he witnesses a dance that he feels to be “good”—and everything begins to change. This is the story of the beautiful young boy who would one day shape the art of Noh and be remembered as Zeami.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:110837",
+      "type": "series",
+      "name": "Bungo Stray Dogs Wan!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hKzlq3HeaIK4NThC146aRe89fJT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ydejGXU3BZZWIPWyWIEannRQFdx.jpg",
+      "description": "The peaceful days of the very popular work Bungou Stray Dogs are here. The characters of the Armed Detective Agency and the Mafia are in miniature form?! Due to Atsushi and co. becoming cute, this is a different experience to the original work—a pleasant gag manga!",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tmdb:302519",
+      "type": "series",
+      "name": "Victoria of Many Faces",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7Wci7R75gJDzVugs3EzHKGDhPLE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/az2Y3Cfy3JcDUuCicU2u3MnNUo4.jpg",
+      "description": "Betrayed by her own organization, Chloe flees her life as a spy and starts over under the new identity of Victoria in the Kingdom of Ashberry. Victoria wants a simple civilian life, but the locals have other plans, becoming enmeshed with an abandoned girl and a knight. As the trio bonds and Victoria’s past catches up to her, the skills she perfected as a spy prove useful in her new life.",
       "releaseInfo": "2026"
     },
     {
@@ -491,26 +511,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:284029",
-      "type": "series",
-      "name": "The Cat and the Dragon",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
-      "description": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:219816",
-      "type": "series",
-      "name": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hKlys6GllFBL2Wdo1TKD9P40pfP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n6uozB4OnJ571yjsgPFcDqqF3nL.jpg",
-      "description": "The slapstick comedy manga follows humanity's last Master Ritsuka Fujimaru. Fujimaru played a large part in restoring humanity, but his flaw is said to be his meekness.",
-      "releaseInfo": "2023"
-    },
-    {
       "id": "tmdb:254492",
       "type": "series",
       "name": "Hana-Kimi",
@@ -521,13 +521,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:302519",
+      "id": "tmdb:284029",
       "type": "series",
-      "name": "Victoria of Many Faces",
+      "name": "The Cat and the Dragon",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/7Wci7R75gJDzVugs3EzHKGDhPLE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/az2Y3Cfy3JcDUuCicU2u3MnNUo4.jpg",
-      "description": "Betrayed by her own organization, Chloe flees her life as a spy and starts over under the new identity of Victoria in the Kingdom of Ashberry. Victoria wants a simple civilian life, but the locals have other plans, becoming enmeshed with an abandoned girl and a knight. As the trio bonds and Victoria’s past catches up to her, the skills she perfected as a spy prove useful in her new life.",
+      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
+      "description": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale.",
       "releaseInfo": "2026"
     },
     {
@@ -541,14 +541,14 @@
       "releaseInfo": "2022"
     },
     {
-      "id": "tmdb:110837",
+      "id": "tmdb:289324",
       "type": "series",
-      "name": "Bungo Stray Dogs Wan!",
+      "name": "Star Wars: Visions Presents - The Ninth Jedi",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hKzlq3HeaIK4NThC146aRe89fJT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ydejGXU3BZZWIPWyWIEannRQFdx.jpg",
-      "description": "The peaceful days of the very popular work Bungou Stray Dogs are here. The characters of the Armed Detective Agency and the Mafia are in miniature form?! Due to Atsushi and co. becoming cute, this is a different experience to the original work—a pleasant gag manga!",
-      "releaseInfo": "2021"
+      "poster": "https://image.tmdb.org/t/p/w500/AthqHRKJFOIbLa459I3D5yHdrQL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8ln6DSOJKJUSt1IETsfHkFj6rMY.jpg",
+      "description": "Kara and her ragtag Jedi crew seek out to find worthy Jedi to fight against an increasingly powerful warlord.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:109805",
@@ -561,13 +561,13 @@
       "releaseInfo": "2021"
     },
     {
-      "id": "tmdb:289324",
+      "id": "tmdb:314554",
       "type": "series",
-      "name": "Star Wars: Visions Presents - The Ninth Jedi",
+      "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/AthqHRKJFOIbLa459I3D5yHdrQL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8ln6DSOJKJUSt1IETsfHkFj6rMY.jpg",
-      "description": "Kara and her ragtag Jedi crew seek out to find worthy Jedi to fight against an increasingly powerful warlord.",
+      "poster": "https://image.tmdb.org/t/p/w500/p4TE3kK2iyuADfDYIRDTxjahdNa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
+      "description": "The great sage Ephtal dies in despair after failing to reach the peak of magic—but 400 years later, he’s reborn with all his memories and power intact! In a world where magic has decayed and ancient spells are treated as miracles, Ephtal storms into a prestigious magic academy to reclaim the true art of sorcery. As his power shakes the world, long-forgotten legends begin to awaken!",
       "releaseInfo": "2026"
     },
     {
@@ -581,26 +581,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:312020",
-      "type": "series",
-      "name": "The World Is Dancing",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/swh5mYGuqixQYwkrfDXfOcltRcl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yAjGiVs1W5PdkNgJAc7kyVvCTqU.jpg",
-      "description": "In 1374, amid the turmoil of the Northern and Southern Courts' long running conflict, a boy named Oniyasha is born into a family of sarugaku theater performers. He spends his days in a kind of quiet gloom, haunted by a simple but persistent question: Why do people dance? Then, one day, he witnesses a dance that he feels to be “good”—and everything begins to change. This is the story of the beautiful young boy who would one day shape the art of Noh and be remembered as Zeami.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:314554",
-      "type": "series",
-      "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/p4TE3kK2iyuADfDYIRDTxjahdNa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
-      "description": "The great sage Ephtal dies in despair after failing to reach the peak of magic—but 400 years later, he’s reborn with all his memories and power intact! In a world where magic has decayed and ancient spells are treated as miracles, Ephtal storms into a prestigious magic academy to reclaim the true art of sorcery. As his power shakes the world, long-forgotten legends begin to awaken!",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:296437",
       "type": "series",
       "name": "The Frontier Lord Begins with Zero Subjects",
@@ -611,24 +591,24 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:286346",
+      "id": "tmdb:302051",
       "type": "series",
-      "name": "Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)!",
+      "name": "I Became a Legend After My 10 Year-Long Last Stand",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/hEczt3q4aLcacC3QJaaj2CG9VsP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v1ZsaSBECadPO4Ix496VGSXudHk.jpg",
-      "description": "Melody may be the heroine and saint destined to save the world from a rising demon king–but all she wants to do is become a perfect maid! Reincarnated in a story-based video game, Melody veers off the set story path, refusing to heed the call to action and instead using her powers to clean. Her new world becomes increasingly chaotic, and the story? Totally unhinged and unpredictable.",
+      "poster": "https://image.tmdb.org/t/p/w500/4LaPshxWTFcBhc5ib8xOfYeD9tH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ttcHr50V6A4JNKUlkIhhLsX9c04.jpg",
+      "description": "Luck, an S-rank mage in the hero's party, makes a last stand against the Demon King to save his companions. When he finally returns victorious, ten years have passed, and the world praises him as a legendary hero who died in battle. Unable to reclaim his former life, Luck conceals his identity and begins again as \"Lock,\" an F-rank adventurer forging a future in a world that moved on without him.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:326697",
+      "id": "tmdb:219816",
       "type": "series",
-      "name": "Chikyuu Daisuki! Kikkun",
+      "name": "Fate/Grand Order: You've Lost Ritsuka Fujimaru",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5DeX1qTH98C52Tmlxc0QxFVPwyp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uTKlQPzUP4DK0fFuFJcB2UUkN81.jpg",
-      "description": "The anime centers on Kikkun, an extraterrestrial life form who came from a distant planet to invade Earth. But the invasion team members assigned in Japan finds the country comfortable, and now wants to protect Japan and Earth, forgetting their original motive.",
-      "releaseInfo": "2026"
+      "poster": "https://image.tmdb.org/t/p/w500/hKlys6GllFBL2Wdo1TKD9P40pfP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n6uozB4OnJ571yjsgPFcDqqF3nL.jpg",
+      "description": "The slapstick comedy manga follows humanity's last Master Ritsuka Fujimaru. Fujimaru played a large part in restoring humanity, but his flaw is said to be his meekness.",
+      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:326191",
@@ -651,23 +631,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:334103",
+      "id": "tmdb:286346",
       "type": "series",
-      "name": "Ghost Meets Gal!",
+      "name": "Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)!",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lmckivRH2w5KDzCaX3jc9EWAFPj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tRKExfBgUi4LzZ4z1bZ0W7RRg6w.jpg",
-      "description": "Cardfight!! Vanguard spin-off centered on two girls aiming to become idols.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:336685",
-      "type": "series",
-      "name": "RAKURAKU HANTEN",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/bDKV8blXyHLJyIlx6UYdmxnGQNA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oJQHZNjQtlAgVDu8qVryhIeeidS.jpg",
-      "description": "",
+      "poster": "https://image.tmdb.org/t/p/w500/hEczt3q4aLcacC3QJaaj2CG9VsP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v1ZsaSBECadPO4Ix496VGSXudHk.jpg",
+      "description": "Melody may be the heroine and saint destined to save the world from a rising demon king–but all she wants to do is become a perfect maid! Reincarnated in a story-based video game, Melody veers off the set story path, refusing to heed the call to action and instead using her powers to clean. Her new world becomes increasingly chaotic, and the story? Totally unhinged and unpredictable.",
       "releaseInfo": "2026"
     },
     {
@@ -681,13 +651,23 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:328237",
+      "id": "tmdb:334103",
       "type": "series",
-      "name": "Plannosaurus: Serious Paleontology Club",
+      "name": "Ghost Meets Gal!",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/v7boMqycsIjOn3IQBPSFTLfwU1n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mXQxUOdMqNZczWcajPbz4wkWxLx.jpg",
-      "description": "Kanna, a second-year middle school student aiming to become an idol, goes to the paleontology club to complain about noise. There, she's forcibly challenged to a quiz battle by Tetori, a paleontology otaku, with her club membership as the stake! Did Tyrannosaurus Rex stand up like that monster? Or did it have feathers? What are the secrets of dinosaurs whose appearance changed with time!?",
+      "poster": "https://image.tmdb.org/t/p/w500/lmckivRH2w5KDzCaX3jc9EWAFPj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tRKExfBgUi4LzZ4z1bZ0W7RRg6w.jpg",
+      "description": "Cardfight!! Vanguard spin-off centered on two girls aiming to become idols.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:326697",
+      "type": "series",
+      "name": "Chikyuu Daisuki! Kikkun",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5DeX1qTH98C52Tmlxc0QxFVPwyp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uTKlQPzUP4DK0fFuFJcB2UUkN81.jpg",
+      "description": "The anime centers on Kikkun, an extraterrestrial life form who came from a distant planet to invade Earth. But the invasion team members assigned in Japan finds the country comfortable, and now wants to protect Japan and Earth, forgetting their original motive.",
       "releaseInfo": "2026"
     },
     {
@@ -699,6 +679,26 @@
       "background": "https://image.tmdb.org/t/p/w1280/ednbj8nPU6Ugnzh0uNR7TOVZuOt.jpg",
       "description": "",
       "releaseInfo": "2025"
+    },
+    {
+      "id": "tmdb:336685",
+      "type": "series",
+      "name": "RAKURAKU HANTEN",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bDKV8blXyHLJyIlx6UYdmxnGQNA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oJQHZNjQtlAgVDu8qVryhIeeidS.jpg",
+      "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:328237",
+      "type": "series",
+      "name": "Plannosaurus: Serious Paleontology Club",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/v7boMqycsIjOn3IQBPSFTLfwU1n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mXQxUOdMqNZczWcajPbz4wkWxLx.jpg",
+      "description": "Kanna, a second-year middle school student aiming to become an idol, goes to the paleontology club to complain about noise. There, she's forcibly challenged to a quiz battle by Tetori, a paleontology otaku, with her club membership as the stake! Did Tyrannosaurus Rex stand up like that monster? Or did it have feathers? What are the secrets of dinosaurs whose appearance changed with time!?",
+      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:336630",
@@ -721,12 +721,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:329057",
+      "id": "tmdb:331216",
       "type": "series",
-      "name": "角醒ハンター オメガホーン",
+      "name": "Onaji Zemi no Someya-san ga Sexy Joyuu Datta Hanashi",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/tb0a6I6AQF4lGq2yZaVWi5gScRd.jpg",
-      "description": "Shout of Flame (Sei Narahara), a treasure hunter well-versed in ancient scripts, spends his days deciphering ancient manuscripts, setting off on expeditions and unearthing ancient artefacts. One day, whilst at an ancient ruin, Shout discovers the ‘Horn Awakener: Omega Horn’ and ‘Egorgia’. Although puzzled by the Omega Horn—which differs from the Horn Awakener used by modern hunters—he tries setting the Egorgia into it, only for a gigantic horned beast, the Flamehorn, to appear!\n\nThe Flamehorn recognises the qualities of a ‘King’ in Shout’s ego (i.e. his unwavering resolve to follow his own path), takes the name ‘Captain Omega Horn’, and demands that Shout fight alongside him…!?",
+      "poster": "https://image.tmdb.org/t/p/w500/kAbfVvb6UPkfOvcYYx80d9i5zBK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qiE3bHWP7PQndFLKMhbx8UrV7Ky.jpg",
+      "description": "College student Ryosuke Kamiya discovers an adult video featuring a performer named Haruna Aine who looks remarkably like Ruka Someya, the popular girl he secretly admires from his university seminar. Unable to ignore his suspicions, Ryosuke eventually confronts Someya about her apparent secret. His discovery leads to an unexpected arrangement that brings the two closer together than he ever imagined, as they begin living together and navigate their increasingly intimate relationship.",
       "releaseInfo": "2026"
     },
     {
@@ -736,6 +737,15 @@
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/gae2iZEOUFf5sNPa6BdihScjhJE.jpg",
       "description": "",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:329057",
+      "type": "series",
+      "name": "角醒ハンター オメガホーン",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tb0a6I6AQF4lGq2yZaVWi5gScRd.jpg",
+      "description": "Shout of Flame (Sei Narahara), a treasure hunter well-versed in ancient scripts, spends his days deciphering ancient manuscripts, setting off on expeditions and unearthing ancient artefacts. One day, whilst at an ancient ruin, Shout discovers the ‘Horn Awakener: Omega Horn’ and ‘Egorgia’. Although puzzled by the Omega Horn—which differs from the Horn Awakener used by modern hunters—he tries setting the Egorgia into it, only for a gigantic horned beast, the Flamehorn, to appear!\n\nThe Flamehorn recognises the qualities of a ‘King’ in Shout’s ego (i.e. his unwavering resolve to follow his own path), takes the name ‘Captain Omega Horn’, and demands that Shout fight alongside him…!?",
       "releaseInfo": "2026"
     }
   ]
