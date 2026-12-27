@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:276288",
-      "type": "series",
-      "name": "Hotel Inhumans",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/v5yGyhPWoOhFfm4jhQrh6u6kknc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1Ik6i72QjVRNQ3N475uxiFxRrv9.jpg",
-      "description": "The best hotels must meet certain standards, including the finest cuisine, ways to relax, and entertainment. Of course, they also need the best selection of weapons, reliable ways to falsify one's identity, and ways to dispose of evidence. In this hotel at the border of death stand two concierges, Ikuro Hoshi and Sara Haizaki. What kinds of requests will the assassins have for them next?",
-      "releaseInfo": "2025"
-    },
-    {
       "id": "tmdb:312359",
       "type": "series",
       "name": "Dragon Ball Super: Beerus",
