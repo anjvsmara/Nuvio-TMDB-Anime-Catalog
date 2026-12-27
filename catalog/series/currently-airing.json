@@ -111,16 +111,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:60761",
-      "type": "series",
-      "name": "Ace of the Diamond",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/wh9dA4w0iUMVpY7htFSiLDhLTYJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg",
-      "description": "Scouted for his potential, brash left-handed pitcher Eijun Sawamura joins baseball powerhouse Seido High to become the undisputed ace of the team.",
-      "releaseInfo": "2013"
-    },
-    {
       "id": "tmdb:303272",
       "type": "series",
       "name": "Magic Knight Rayearth",
