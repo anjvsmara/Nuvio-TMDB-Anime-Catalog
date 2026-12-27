@@ -26,7 +26,7 @@
       "name": "JUJUTSU KAISEN",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qpin8cASXEVtwhzNsprHYFiOAGk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
       "description": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
       "releaseInfo": "2020"
     },
@@ -76,7 +76,7 @@
       "name": "One Piece",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
       "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
       "releaseInfo": "1999"
     },
@@ -166,7 +166,7 @@
       "name": "Assassination Classroom",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/62pIwEsYX2dtlyMJjDSM6zpDTU2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8RCV0YwnmtG0VRX1fZwvFn5e6yv.jpg",
       "description": "The students of Class 3-E have a mission: kill their teacher before graduation. He has already destroyed the moon, and has promised to destroy the Earth if he can not be killed within a year. But how can this class of misfits kill a tentacled monster, capable of reaching Mach 20 speed, who may be the best teacher any of them have ever had?",
       "releaseInfo": "2015"
     },
@@ -215,7 +215,7 @@
       "type": "series",
       "name": "Steins;Gate",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/96R4bV7dB8ramaWceNKsxvJgCUd.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cBDp3fzX7HhoPxGvKjDrjIwYWJC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/36Ech63X2KU8JUXIBAo167kIC2k.jpg",
       "description": "A group of friends have customized their microwave so that it can send text messages to the past. As they perform different experiments, an organization named SERN who has been doing their own research on time travel tracks them down and now the characters have to find a way to avoid being captured by them.",
       "releaseInfo": "2011"
@@ -546,7 +546,7 @@
       "name": "Angel Beats!",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/wz1PuXrg5ERQvyXKex3cGDie2hj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4zeG5WpY0vp62OyRZMOoPouGuME.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lV5n3E6GkHHEIBClkett0hSyqo.jpg",
       "description": "Angel Beats takes place in the afterlife and focuses on Otonashi, a boy who lost his memories of his life after dying. He is enrolled into the afterlife school and meets a girl named Yuri who invites him to join the Afterlife Battlefront — an organization she leads which fights against God. The Battlefront fight against the student council president Angel, a girl with supernatural powers.",
       "releaseInfo": "2010"
     },
@@ -1001,16 +1001,6 @@
       "releaseInfo": "2020"
     },
     {
-      "id": "tmdb:57041",
-      "type": "series",
-      "name": "Gintama",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/f7vK8pzZIqhyA8sYmBpWmp9Ae7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3gVl0IvJMbhOnAvH9V0Q1Y1HnXE.jpg",
-      "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions.",
-      "releaseInfo": "2006"
-    },
-    {
       "id": "tmdb:204832",
       "type": "series",
       "name": "MASHLE: MAGIC AND MUSCLES",
@@ -1019,6 +1009,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/p1swd15DRtCnNj20U904dbXeVsi.jpg",
       "description": "This is a world of magic where magic is used for everything. But deep in the forest exists a young man who spends his time training and bulking up. He can't use magic, but he enjoys a peaceful life with his father. But one day, his life is put in danger! Will his muscular body protect him from the magic users who are out to get him? Powerfully trained muscles crush magic as this abnormal magical fantasy begins!",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:57041",
+      "type": "series",
+      "name": "Gintama",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/f7vK8pzZIqhyA8sYmBpWmp9Ae7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3gVl0IvJMbhOnAvH9V0Q1Y1HnXE.jpg",
+      "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions.",
+      "releaseInfo": "2006"
     },
     {
       "id": "tmdb:42410",
@@ -1051,16 +1051,6 @@
       "releaseInfo": "2024"
     },
     {
-      "id": "tmdb:65648",
-      "type": "series",
-      "name": "Maid Sama!",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/q7Wrrzy8rZ6GZ7ZLwpNuN59HmLb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a6nXWwfnzHa7cr51ZuAOE6dg417.jpg",
-      "description": "Misaki Ayuzawa is the first female student council president at a once all-boys school turned co-ed. She rules the school with strict discipline demeanor. But she has a secret, she works at a maid cafe due to her families circumstances. One day the popular A-student and notorious heart breaker Takumi Usui finds out her secret and makes a deal with her to keep it hush from the school in exchange for spending some time with him.",
-      "releaseInfo": "2010"
-    },
-    {
       "id": "tmdb:138357",
       "type": "series",
       "name": "Call of the Night",
@@ -1069,6 +1059,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/ohgC4YPhYO4mjTW64JRK0abx6lQ.jpg",
       "description": "Ko's new companion, Nazuna, could offer him dark gifts and a vampire's immortality. But there are conditions that Ko must meet before he can sink his teeth into vampirism, and he'll discover just how far he's willing to go to satisfy his desires.",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tmdb:65648",
+      "type": "series",
+      "name": "Maid Sama!",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/q7Wrrzy8rZ6GZ7ZLwpNuN59HmLb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a6nXWwfnzHa7cr51ZuAOE6dg417.jpg",
+      "description": "Misaki Ayuzawa is the first female student council president at a once all-boys school turned co-ed. She rules the school with strict discipline demeanor. But she has a secret, she works at a maid cafe due to her families circumstances. One day the popular A-student and notorious heart breaker Takumi Usui finds out her secret and makes a deal with her to keep it hush from the school in exchange for spending some time with him.",
+      "releaseInfo": "2010"
     },
     {
       "id": "tmdb:45783",
@@ -1167,7 +1167,7 @@
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/Af4tZ3eKjKWXG4vfiQ8R1NJomAP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/riRJGnbb18zVBEXpov8GJKnBczj.jpg",
-      "description": "Hitori Gotoh, a shy, awkward, and lonely high school student dreams of being in a band despite her doubts and worries, but when she is recruited to be the guitarist of a group looking to make it big, she realises her dream may be able to be fulfilled and come true.",
+      "description": "Hitori Gotoh, nicknamed \"Bocchi-chan,\" is an extremely shy, introverted girl who starts every conversation with \"Ah...\" Hoping to join a band where even someone like her could shine, she picks up the guitar. Because she has no friends, though, she spends middle school practicing alone for six hours a day. She gets good enough to upload guitar videos online as \"guitarhero\" and daydreams about starring in a cultural festival gig. Before she knows it, she has entered high school without any bandmates or a single friend. She is one step away from becoming a shut-in when Nijika Ijichi, the drummer of Kessoku Band, approaches her one day. From there, Hitori's everyday life begins to change, little by little.",
       "releaseInfo": "2022"
     },
     {
@@ -1306,7 +1306,7 @@
       "name": "BEASTARS",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/Ac60Pi9UsVirPE8vt2lrVckR2tr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oU6akWOEEvdoaaK9Sdpzowmi2gR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/11Pfh4yqjKbOgn5vY3AQD9VU4Vc.jpg",
       "description": "In a world where beasts of all kinds coexist, a gentle wolf awakens to his own predatory urges as his school deals with a murder within its midst.",
       "releaseInfo": "2019"
     },
@@ -1315,7 +1315,7 @@
       "type": "series",
       "name": "Serial Experiments Lain",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3MQo7PPuntw8GaZrsBPZcJLJity.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/93M6d0pAqVQySKrp43LfBYDTvZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nSyGCMkmahgCeMdfKFqfz9pJ2LQ.jpg",
       "description": "Lain—driven by the abrupt suicide of a classmate—logs on to the Wired and promptly loses herself in a twisted mass of hallucinations, memories, and interconnected-psyches.",
       "releaseInfo": "1998"
@@ -1411,16 +1411,6 @@
       "releaseInfo": "2017"
     },
     {
-      "id": "tmdb:62602",
-      "type": "series",
-      "name": "Blue Spring Ride",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dJbG3paFR4TeCENN7ognYyZ2Xhy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r2oitpwUihLdHQncsL7kmvIZnBS.jpg",
-      "description": "At the end of her first year of high school, Futaba Yoshioka suddenly has a chance encounter with her first love, Kou Tanaka. Three years ago, he transferred schools before she was able to say how she felt about him. After meeting each other again, Futaba realizes that he has gone through many changes. He acts more cool and even had his last name changed to Mabuchi. Gradually the two rekindle their love while piecing together what had happened in the time that they were apart.",
-      "releaseInfo": "2014"
-    },
-    {
       "id": "tmdb:217766",
       "type": "series",
       "name": "Zom 100: Bucket List of the Dead",
@@ -1429,6 +1419,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/90b5d67rcpYfh5aVOwfd9jrbnfL.jpg",
       "description": "An overworked 24-year-old finally decides to live a little and create a bucket list, when a zombie outbreak hits the country.",
       "releaseInfo": "2023"
+    },
+    {
+      "id": "tmdb:62602",
+      "type": "series",
+      "name": "Blue Spring Ride",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dJbG3paFR4TeCENN7ognYyZ2Xhy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r2oitpwUihLdHQncsL7kmvIZnBS.jpg",
+      "description": "At the end of her first year of high school, Futaba Yoshioka suddenly has a chance encounter with her first love, Kou Tanaka. Three years ago, he transferred schools before she was able to say how she felt about him. After meeting each other again, Futaba realizes that he has gone through many changes. He acts more cool and even had his last name changed to Mabuchi. Gradually the two rekindle their love while piecing together what had happened in the time that they were apart.",
+      "releaseInfo": "2014"
     },
     {
       "id": "tmdb:44684",
@@ -1741,16 +1741,6 @@
       "releaseInfo": "2023"
     },
     {
-      "id": "tmdb:88040",
-      "type": "series",
-      "name": "given",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/lTP5yFKt2wzv8vM4EheNgIejEVu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k76NuWGNLInN9WjhH7zhAcXBxvX.jpg",
-      "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them.",
-      "releaseInfo": "2019"
-    },
-    {
       "id": "tmdb:56568",
       "type": "series",
       "name": "NANA",
@@ -1759,6 +1749,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/oDjjcXWIWBbeb6hDE28y4LpTaJd.jpg",
       "description": "Nana Osaki and Nana Komatsu meet while traveling to Tokyo in pursuit of their respective dreams, and decide to be roommates. Although drastically different people, the two become very close and together they find out if their biggest dreams have room for their best friend.",
       "releaseInfo": "2006"
+    },
+    {
+      "id": "tmdb:88040",
+      "type": "series",
+      "name": "given",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/lTP5yFKt2wzv8vM4EheNgIejEVu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k76NuWGNLInN9WjhH7zhAcXBxvX.jpg",
+      "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them.",
+      "releaseInfo": "2019"
     },
     {
       "id": "tmdb:118821",
@@ -1801,16 +1801,6 @@
       "releaseInfo": "2006"
     },
     {
-      "id": "tmdb:65950",
-      "type": "series",
-      "name": "Kiznaiver",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/wk0zTNzmB8L2cR1lkvDMMFGAqvJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wosCqZNuCSP7MnNRJOy665yXs4Z.jpg",
-      "description": "The anime's setting is a fictional Japanese city named Sugomori City. One day, Noriko Sonosaki tells her classmate Katsuhira Agata, \"You have been selected to be a Kiznaiver.\" The Kizuna System, which allows Katsuhira to share his wounds, connects him to the classmates whose lives and personalities completely differ from his. The Kizuna System is an incomplete system for the implementation of world peace that connects people through wounds. All those who are connected to this system are called Kiznaivers. When one Kiznaiver is wounded, the system divides and transmits the wound among the other Kiznaivers. Sugomori City is built on reclaimed land, but as the years go by, the city's population is decreasing. The story is set in this town where Katsuhira and the others live.",
-      "releaseInfo": "2016"
-    },
-    {
       "id": "tmdb:70637",
       "type": "series",
       "name": "Akashic Records of Bastard Magic Instructor",
@@ -1819,6 +1809,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/fgO75CVntyrDD0BnfQZat0Q2uiU.jpg",
       "description": "The Alzano Imperial Magic Academy is located in the southern part of the Alzano Empire and is among most prominent magic schools in the world, where students can learn the highest forms of magic. All those who strive to learn magic dream of studying at this academy, and its students as well as its teachers are proud to be a part of its 400-year history. Glenn Radars is a new instructor who has suddenly been appointed to teach part-time at this highly respected academy. The previously unheard-of lessons of this man known as a good-for-nothing bastard are about to begin.",
       "releaseInfo": "2017"
+    },
+    {
+      "id": "tmdb:65950",
+      "type": "series",
+      "name": "Kiznaiver",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wk0zTNzmB8L2cR1lkvDMMFGAqvJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wosCqZNuCSP7MnNRJOy665yXs4Z.jpg",
+      "description": "The anime's setting is a fictional Japanese city named Sugomori City. One day, Noriko Sonosaki tells her classmate Katsuhira Agata, \"You have been selected to be a Kiznaiver.\" The Kizuna System, which allows Katsuhira to share his wounds, connects him to the classmates whose lives and personalities completely differ from his. The Kizuna System is an incomplete system for the implementation of world peace that connects people through wounds. All those who are connected to this system are called Kiznaivers. When one Kiznaiver is wounded, the system divides and transmits the wound among the other Kiznaivers. Sugomori City is built on reclaimed land, but as the years go by, the city's population is decreasing. The story is set in this town where Katsuhira and the others live.",
+      "releaseInfo": "2016"
     },
     {
       "id": "tmdb:93256",
@@ -1861,6 +1861,16 @@
       "releaseInfo": "2015"
     },
     {
+      "id": "tmdb:205050",
+      "type": "series",
+      "name": "Shangri-La Frontier",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/aCGdpgNkgz66R1winFkTFsMAhlC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xcgdODcDuzngTXRtV7AtnAFpWzu.jpg",
+      "description": "Rakuro Hizutome only cares about one thing: beating crappy VR games. He devotes his entire life to these buggy games and could clear them all in his sleep. One day, he decides to challenge himself and play a popular god-tier game called Shangri-La Frontier. But he quickly learns just how difficult it is. Will his expert skills be enough to uncover its hidden secrets?",
+      "releaseInfo": "2023"
+    },
+    {
       "id": "tmdb:67043",
       "type": "series",
       "name": "91 Days",
@@ -1879,16 +1889,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/rXWbob80oIGs9pvO2K5k7XNVEhk.jpg",
       "description": "In this \"romantic comedy but sometime serious magical school story,\" life as Arata Kasuga knows it is wiped out by a bizarre incident known as \"Collapse Phenomenon,\" which causes worldwide destruction and takes his cousin Hijiri Kasuga to the next world. To resolve the \"Collapse Phenomenon\" and bring back Hijiri, Arata enrolls in the Royal Biblia Academy. Waiting in the school are seven beautiful female magic users — the Trinity Seven.",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tmdb:205050",
-      "type": "series",
-      "name": "Shangri-La Frontier",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/aCGdpgNkgz66R1winFkTFsMAhlC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xcgdODcDuzngTXRtV7AtnAFpWzu.jpg",
-      "description": "Rakuro Hizutome only cares about one thing: beating crappy VR games. He devotes his entire life to these buggy games and could clear them all in his sleep. One day, he decides to challenge himself and play a popular god-tier game called Shangri-La Frontier. But he quickly learns just how difficult it is. Will his expert skills be enough to uncover its hidden secrets?",
-      "releaseInfo": "2023"
     },
     {
       "id": "tmdb:65945",
@@ -1961,16 +1961,6 @@
       "releaseInfo": "2008"
     },
     {
-      "id": "tmdb:65944",
-      "type": "series",
-      "name": "Haven't You Heard? I'm Sakamoto",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rzWTW9DSToU7mW5RPos91fJSbBV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/svFsmvxGw0IvdYsSSrhwbxwJSEK.jpg",
-      "description": "Sakamoto is not a normal high schooler. He’s smart, he’s dashing, he’s popular with girls. Much to the dislike of the male population of his school, who tries every trick in the book to mess Sakamoto up. But in the end, Sakamoto comes out of every trap with style and makes himself look cooler. Does he do this for popularity? Is this just who he is? No one really knows, but haven’t you heard? He’s Sakamoto!",
-      "releaseInfo": "2016"
-    },
-    {
       "id": "tmdb:62568",
       "type": "series",
       "name": "Yamada-kun and the Seven Witches",
@@ -1979,6 +1969,16 @@
       "background": "https://image.tmdb.org/t/p/w1280/udCwCPDlWTfKDxXIqMNqxXcibfu.jpg",
       "description": "One day, high-school boy Yamada bumps into the beautiful girl Shiraishi on the stairs (literally), and their lips touch as they fall. When they regain their wits, they realize that they have swapped bodies. As time progresses, the two realize that this is not the only mysterious happening in the school.",
       "releaseInfo": "2015"
+    },
+    {
+      "id": "tmdb:65944",
+      "type": "series",
+      "name": "Haven't You Heard? I'm Sakamoto",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rzWTW9DSToU7mW5RPos91fJSbBV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/svFsmvxGw0IvdYsSSrhwbxwJSEK.jpg",
+      "description": "Sakamoto is not a normal high schooler. He’s smart, he’s dashing, he’s popular with girls. Much to the dislike of the male population of his school, who tries every trick in the book to mess Sakamoto up. But in the end, Sakamoto comes out of every trap with style and makes himself look cooler. Does he do this for popularity? Is this just who he is? No one really knows, but haven’t you heard? He’s Sakamoto!",
+      "releaseInfo": "2016"
     },
     {
       "id": "tmdb:45807",
