@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T11:16:25.000Z",
-  "active": 25,
-  "output": 10,
-  "scheduled": 9,
+  "generatedAt": "2026-12-28T14:16:37.000Z",
+  "active": 24,
+  "output": 9,
+  "scheduled": 8,
   "missing": [
     {
       "anilistId": 219548,
@@ -90,16 +90,6 @@
       "rank": 6
     },
     {
-      "id": 297903,
-      "anilistId": 204011,
-      "title": "PSYREN",
-      "episode": 9,
-      "airingAt": 1797861600,
-      "popularity": 28193,
-      "tmdbTitle": "PSYREN",
-      "rank": 7
-    },
-    {
       "id": 329096,
       "anilistId": 209463,
       "title": "From Far Away",
@@ -107,7 +97,7 @@
       "airingAt": 1797778800,
       "popularity": 7240,
       "tmdbTitle": "From Far Away",
-      "rank": 8
+      "rank": 7
     },
     {
       "id": 303272,
@@ -117,7 +107,7 @@
       "airingAt": 1796827500,
       "popularity": 13712,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 9
+      "rank": 8
     },
     {
       "id": 37854,
@@ -127,7 +117,7 @@
       "airingAt": 0,
       "popularity": 780625,
       "tmdbTitle": "One Piece",
-      "rank": 10
+      "rank": 9
     }
   ]
 }
