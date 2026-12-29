@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:16:15.000Z",
+  "generatedAt": "2026-12-29T11:16:08.000Z",
   "active": 24,
   "output": 9,
   "scheduled": 8,
@@ -35,7 +35,7 @@
       "title": "Dragon Ball Super: Beerus",
       "episode": 12,
       "airingAt": 1798380900,
-      "popularity": 36027,
+      "popularity": 36287,
       "tmdbTitle": "Dragon Ball Super: Beerus",
       "rank": 1
     },
@@ -45,7 +45,7 @@
       "title": "The Seven Knights of the Marronnier Kingdom",
       "episode": 12,
       "airingAt": 1798277100,
-      "popularity": 9079,
+      "popularity": 9200,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
       "rank": 2
     },
@@ -55,7 +55,7 @@
       "title": "The Detective Is Already Dead Season 2",
       "episode": 12,
       "airingAt": 1798029000,
-      "popularity": 29256,
+      "popularity": 29355,
       "tmdbTitle": "The Detective Is Already Dead",
       "rank": 3
     },
@@ -65,7 +65,7 @@
       "title": "Suikoden",
       "episode": 12,
       "airingAt": 1797949800,
-      "popularity": 8829,
+      "popularity": 8864,
       "tmdbTitle": "Suikoden: The Anime",
       "rank": 4
     },
@@ -75,7 +75,7 @@
       "title": "Battle Spirits [Re] Zekkai No Ku",
       "episode": 11,
       "airingAt": 1797948000,
-      "popularity": 2267,
+      "popularity": 2284,
       "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
       "rank": 5
     },
@@ -85,7 +85,7 @@
       "title": "Nia Liston: The Merciless Maiden",
       "episode": 12,
       "airingAt": 1797942300,
-      "popularity": 39302,
+      "popularity": 39624,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
       "rank": 6
     },
@@ -95,7 +95,7 @@
       "title": "From Far Away",
       "episode": 12,
       "airingAt": 1797778800,
-      "popularity": 7240,
+      "popularity": 7285,
       "tmdbTitle": "From Far Away",
       "rank": 7
     },
@@ -105,7 +105,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": 10,
       "airingAt": 1796827500,
-      "popularity": 13712,
+      "popularity": 13753,
       "tmdbTitle": "Magic Knight Rayearth",
       "rank": 8
     },
@@ -115,7 +115,7 @@
       "title": "ONE PIECE",
       "episode": null,
       "airingAt": 0,
-      "popularity": 780625,
+      "popularity": 781153,
       "tmdbTitle": "One Piece",
       "rank": 9
     }
