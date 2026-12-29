@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T13:15:31.000Z",
-  "active": 24,
-  "output": 9,
-  "scheduled": 8,
+  "generatedAt": "2026-12-29T14:16:08.000Z",
+  "active": 23,
+  "output": 8,
+  "scheduled": 7,
   "missing": [
     {
       "anilistId": 219548,
@@ -70,16 +70,6 @@
       "rank": 4
     },
     {
-      "id": 316551,
-      "anilistId": 187990,
-      "title": "Battle Spirits [Re] Zekkai No Ku",
-      "episode": 11,
-      "airingAt": 1797948000,
-      "popularity": 2284,
-      "tmdbTitle": "Battle Spirits [Re] ZEKKAI NO KU",
-      "rank": 5
-    },
-    {
       "id": 312850,
       "anilistId": 206949,
       "title": "Nia Liston: The Merciless Maiden",
@@ -87,7 +77,7 @@
       "airingAt": 1797942300,
       "popularity": 39624,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
-      "rank": 6
+      "rank": 5
     },
     {
       "id": 329096,
@@ -97,7 +87,7 @@
       "airingAt": 1797778800,
       "popularity": 7285,
       "tmdbTitle": "From Far Away",
-      "rank": 7
+      "rank": 6
     },
     {
       "id": 303272,
@@ -107,7 +97,7 @@
       "airingAt": 1796827500,
       "popularity": 13753,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 8
+      "rank": 7
     },
     {
       "id": 37854,
@@ -117,7 +107,7 @@
       "airingAt": 0,
       "popularity": 781153,
       "tmdbTitle": "One Piece",
-      "rank": 9
+      "rank": 8
     }
   ]
 }
