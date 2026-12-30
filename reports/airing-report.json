@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:16:11.000Z",
+  "generatedAt": "2026-12-30T11:16:10.000Z",
   "active": 23,
   "output": 8,
   "scheduled": 7,
@@ -35,7 +35,7 @@
       "title": "Dragon Ball Super: Beerus",
       "episode": 12,
       "airingAt": 1798380900,
-      "popularity": 36287,
+      "popularity": 36377,
       "tmdbTitle": "Dragon Ball Super: Beerus",
       "rank": 1
     },
@@ -45,7 +45,7 @@
       "title": "The Seven Knights of the Marronnier Kingdom",
       "episode": 12,
       "airingAt": 1798277100,
-      "popularity": 9200,
+      "popularity": 9238,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
       "rank": 2
     },
@@ -55,7 +55,7 @@
       "title": "The Detective Is Already Dead Season 2",
       "episode": 12,
       "airingAt": 1798029000,
-      "popularity": 29355,
+      "popularity": 29402,
       "tmdbTitle": "The Detective Is Already Dead",
       "rank": 3
     },
@@ -65,7 +65,7 @@
       "title": "Suikoden",
       "episode": 12,
       "airingAt": 1797949800,
-      "popularity": 8864,
+      "popularity": 8881,
       "tmdbTitle": "Suikoden: The Anime",
       "rank": 4
     },
@@ -75,7 +75,7 @@
       "title": "Nia Liston: The Merciless Maiden",
       "episode": 12,
       "airingAt": 1797942300,
-      "popularity": 39624,
+      "popularity": 39816,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
       "rank": 5
     },
@@ -85,7 +85,7 @@
       "title": "From Far Away",
       "episode": 12,
       "airingAt": 1797778800,
-      "popularity": 7285,
+      "popularity": 7299,
       "tmdbTitle": "From Far Away",
       "rank": 6
     },
@@ -95,7 +95,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": 10,
       "airingAt": 1796827500,
-      "popularity": 13753,
+      "popularity": 13793,
       "tmdbTitle": "Magic Knight Rayearth",
       "rank": 7
     },
@@ -105,7 +105,7 @@
       "title": "ONE PIECE",
       "episode": null,
       "airingAt": 0,
-      "popularity": 781153,
+      "popularity": 781430,
       "tmdbTitle": "One Piece",
       "rank": 8
     }
