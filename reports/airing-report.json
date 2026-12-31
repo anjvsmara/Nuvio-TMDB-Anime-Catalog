@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:16:05.000Z",
+  "generatedAt": "2026-12-31T11:16:12.000Z",
   "active": 22,
   "output": 7,
   "scheduled": 6,
@@ -35,7 +35,7 @@
       "title": "Dragon Ball Super: Beerus",
       "episode": 12,
       "airingAt": 1798380900,
-      "popularity": 36377,
+      "popularity": 36456,
       "tmdbTitle": "Dragon Ball Super: Beerus",
       "rank": 1
     },
@@ -45,7 +45,7 @@
       "title": "The Seven Knights of the Marronnier Kingdom",
       "episode": 12,
       "airingAt": 1798277100,
-      "popularity": 9238,
+      "popularity": 9276,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
       "rank": 2
     },
@@ -55,7 +55,7 @@
       "title": "Suikoden",
       "episode": 12,
       "airingAt": 1797949800,
-      "popularity": 8881,
+      "popularity": 8898,
       "tmdbTitle": "Suikoden: The Anime",
       "rank": 3
     },
@@ -65,7 +65,7 @@
       "title": "Nia Liston: The Merciless Maiden",
       "episode": 12,
       "airingAt": 1797942300,
-      "popularity": 39816,
+      "popularity": 40011,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
       "rank": 4
     },
@@ -75,7 +75,7 @@
       "title": "From Far Away",
       "episode": 12,
       "airingAt": 1797778800,
-      "popularity": 7299,
+      "popularity": 7326,
       "tmdbTitle": "From Far Away",
       "rank": 5
     },
@@ -85,7 +85,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": 10,
       "airingAt": 1796827500,
-      "popularity": 13793,
+      "popularity": 13822,
       "tmdbTitle": "Magic Knight Rayearth",
       "rank": 6
     },
@@ -95,7 +95,7 @@
       "title": "ONE PIECE",
       "episode": null,
       "airingAt": 0,
-      "popularity": 781430,
+      "popularity": 781727,
       "tmdbTitle": "One Piece",
       "rank": 7
     }
