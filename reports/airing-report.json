@@ -1,12 +1,16 @@
 {
-  "generatedAt": "2027-01-01T14:16:02.000Z",
-  "active": 23,
+  "generatedAt": "2027-01-01T17:16:03.000Z",
+  "active": 24,
   "output": 8,
   "scheduled": 7,
   "missing": [
     {
       "anilistId": 219548,
       "title": "Spirit Circle"
+    },
+    {
+      "anilistId": 174427,
+      "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
     }
   ],
   "ambiguous": [],
