@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T13:22:06.000Z",
-  "active": 22,
-  "output": 7,
-  "scheduled": 6,
+  "generatedAt": "2027-01-01T14:16:02.000Z",
+  "active": 23,
+  "output": 8,
+  "scheduled": 7,
   "missing": [
     {
       "anilistId": 219548,
@@ -30,6 +30,16 @@
   ],
   "rows": [
     {
+      "id": 336994,
+      "anilistId": 207782,
+      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "episode": 1,
+      "airingAt": 1798810200,
+      "popularity": 6497,
+      "tmdbTitle": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "rank": 1
+    },
+    {
       "id": 312359,
       "anilistId": 206814,
       "title": "Dragon Ball Super: Beerus",
@@ -37,7 +47,7 @@
       "airingAt": 1798380900,
       "popularity": 36539,
       "tmdbTitle": "Dragon Ball Super: Beerus",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": 324326,
@@ -47,7 +57,7 @@
       "airingAt": 1798277100,
       "popularity": 9309,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": 285710,
@@ -57,7 +67,7 @@
       "airingAt": 1797949800,
       "popularity": 8909,
       "tmdbTitle": "Suikoden: The Anime",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 312850,
@@ -67,7 +77,7 @@
       "airingAt": 1797942300,
       "popularity": 40170,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 329096,
@@ -77,7 +87,7 @@
       "airingAt": 1797778800,
       "popularity": 7344,
       "tmdbTitle": "From Far Away",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 303272,
@@ -87,7 +97,7 @@
       "airingAt": 1796827500,
       "popularity": 13849,
       "tmdbTitle": "Magic Knight Rayearth",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 37854,
@@ -97,7 +107,7 @@
       "airingAt": 0,
       "popularity": 781916,
       "tmdbTitle": "One Piece",
-      "rank": 7
+      "rank": 8
     }
   ]
 }
