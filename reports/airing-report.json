@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T08:16:02.000Z",
-  "active": 24,
+  "generatedAt": "2027-01-02T11:16:05.000Z",
+  "active": 23,
   "output": 8,
   "scheduled": 7,
   "missing": [
@@ -29,8 +29,7 @@
   ],
   "excludedAniList": [
     2406,
-    209709,
-    201910
+    209709
   ],
   "rows": [
     {
@@ -39,7 +38,7 @@
       "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "episode": 1,
       "airingAt": 1798810200,
-      "popularity": 6497,
+      "popularity": 9693,
       "tmdbTitle": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "rank": 1
     },
@@ -49,7 +48,7 @@
       "title": "Dragon Ball Super: Beerus",
       "episode": 12,
       "airingAt": 1798380900,
-      "popularity": 36539,
+      "popularity": 36644,
       "tmdbTitle": "Dragon Ball Super: Beerus",
       "rank": 2
     },
@@ -59,7 +58,7 @@
       "title": "The Seven Knights of the Marronnier Kingdom",
       "episode": 12,
       "airingAt": 1798277100,
-      "popularity": 9309,
+      "popularity": 9350,
       "tmdbTitle": "The Seven Knights of the Marronnier Kingdom",
       "rank": 3
     },
@@ -69,7 +68,7 @@
       "title": "Suikoden",
       "episode": 12,
       "airingAt": 1797949800,
-      "popularity": 8909,
+      "popularity": 8925,
       "tmdbTitle": "Suikoden: The Anime",
       "rank": 4
     },
@@ -79,7 +78,7 @@
       "title": "Nia Liston: The Merciless Maiden",
       "episode": 12,
       "airingAt": 1797942300,
-      "popularity": 40170,
+      "popularity": 40343,
       "tmdbTitle": "Nia Liston: The Merciless Maiden",
       "rank": 5
     },
@@ -89,7 +88,7 @@
       "title": "From Far Away",
       "episode": 12,
       "airingAt": 1797778800,
-      "popularity": 7344,
+      "popularity": 7380,
       "tmdbTitle": "From Far Away",
       "rank": 6
     },
@@ -99,7 +98,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": 10,
       "airingAt": 1796827500,
-      "popularity": 13849,
+      "popularity": 13868,
       "tmdbTitle": "Magic Knight Rayearth",
       "rank": 7
     },
